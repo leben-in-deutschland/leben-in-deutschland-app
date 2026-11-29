@@ -3888,7 +3888,7 @@
         "a": "секретна служба в \"Третьому Рейху\"",
         "b": "відомий німецький меморіал",
         "c": "секретна служба НДР",
-        "d": "— німецький спортивний клуб під час Другої світової війни",
+        "d": "німецький спортивний клуб під час Другої світової війни",
         "context": "«Штазі», офіційно відома як Міністерство державної безпеки, була секретною службою НДР (Німецької Демократичної Республіки). Вона була заснована в 1950 році і відігравала центральну роль у спостереженні та контролі за населенням НДР. Штазі була відома своєю широкомасштабною діяльністю зі спостереження та шпигунства, під час якої систематично шпигували за численними громадянами. Він мав вирішальне значення для забезпечення влади уряду НДР і зараз вважається символом гноблення і зловживання державною владою в цей час."
       },
       "hi": {
@@ -10693,7 +10693,7 @@
       },
       "ar": {
         "question": "على أي أساس قانوني تأسست دولة إسرائيل؟",
-        "a": "(أ) قرار من الأمم المتحدة",
+        "a": "قرار من الأمم المتحدة",
         "b": "قرار من المؤتمر الصهيوني",
         "c": "اقتراح من الحكومة الاتحادية",
         "d": "اقتراح من الاتحاد السوفياتي",
@@ -18543,7 +18543,7 @@
       "en": {
         "question": "What is the youth welfare office allowed to do in Germany?",
         "a": "It decides which school the child attends.",
-        "b": "It can take a child who is beaten or starving from the family.",
+        "b": "It can take a child who is beaten or has to go hungry out of the family.",
         "c": "It pays the child benefit to the parents.",
         "d": "It checks whether the child attends a kindergarten.",
         "context": "The Youth Welfare Office is a German authority that ensures the protection of the child's best interests. It intervenes when a child's well-being is at risk. In doing so, it can remove children from an unsafe environment to ensure their protection (answer b). Tasks such as monitoring kindergarten attendance (answer d) or deciding on school choice (answer a) are not part of its functions. Child benefit is not paid by the youth welfare office, but by the family benefits office (answer c). The youth welfare office is therefore mainly responsible for the protection and support of children at risk."
@@ -18551,7 +18551,7 @@
       "tr": {
         "question": "Almanya'da Gençlik Dairesi ne yapabilir?",
         "a": "Çocuğun hangi okula gideceğine karar verir.",
-        "b": "Aileden dövülen veya açlıktan ölen bir çocuğu alabilir.",
+        "b": "Dövülen veya aç kalmak zorunda olan bir çocuğu aileden alabilir.",
         "c": "Çocuk parasını anne ve babaya öder.",
         "d": "Çocuğun bir anaokuluna devam edip etmediğini kontrol eder.",
         "context": "Gençlik Dairesi, çocuğun yüksek yararının korunmasını sağlayan bir Alman makamıdır. Bir çocuğun refahı risk altında olduğunda müdahale eder. Bunu yaparken, korunmalarını sağlamak için çocukları güvenli olmayan bir ortamdan uzaklaştırabilir (cevap b). Anaokuluna katılımın izlenmesi (cevap d) veya okul seçimine karar verilmesi (cevap a) gibi görevler işlevlerinin bir parçası değildir. Çocuk parası gençlik dairesi tarafından değil, aile yardımı dairesi tarafından ödenir (cevap c). Bu nedenle gençlik dairesi esas olarak risk altındaki çocukların korunması ve desteklenmesinden sorumludur."
@@ -18567,7 +18567,7 @@
       "fr": {
         "question": "Que peut faire le bureau d’aide à la jeunesse en Allemagne ?",
         "a": "Il décide de l’école que fréquente l’enfant.",
-        "b": "Il peut s’agir d’un enfant battu ou affamé de la famille.",
+        "b": "Il peut retirer de sa famille un enfant qui est battu ou qui souffre de la faim.",
         "c": "Elle verse les allocations familiales aux parents.",
         "d": "Il vérifie si l’enfant fréquente un jardin d’enfants.",
         "context": "L’Office d’aide à la jeunesse est une autorité allemande qui veille à la protection de l’intérêt supérieur de l’enfant. Il intervient lorsque le bien-être d’un enfant est en danger. Ce faisant, il peut retirer les enfants d’un environnement dangereux pour assurer leur protection (réponse b). Des tâches telles que le suivi de la fréquentation de la maternelle (réponse d) ou la décision sur le choix de l’école (réponse a) ne font pas partie de ses fonctions. Les allocations familiales ne sont pas versées par l’office d’aide à la jeunesse, mais par l’office d’allocations familiales (réponse c). C’est pourquoi l’office de protection de la jeunesse est principalement responsable de la protection et de l’accompagnement des enfants à risque."
@@ -18575,7 +18575,7 @@
       "ar": {
         "question": "ما الذي يسمح لمكتب رعاية الشباب بالقيام به في ألمانيا؟",
         "a": "يقرر المدرسة التي يلتحق بها الطفل.",
-        "b": "يمكن أن يستغرق الأمر طفلا يتعرض للضرب أو يتضور جوعا من الأسرة.",
+        "b": "يمكنه أن يخرج من الأسرة طفلا يتعرض للضرب أو يعاني من الجوع.",
         "c": "يدفع استحقاقات الطفل للوالدين.",
         "d": "يتحقق مما إذا كان الطفل يذهب إلى روضة الأطفال.",
         "context": "مكتب رعاية الشباب هو سلطة ألمانية تضمن حماية مصالح الطفل الفضلى. يتدخل عندما تكون رفاهية الطفل في خطر. من خلال القيام بذلك ، يمكن أن يخرج الأطفال من بيئة غير آمنة لضمان حمايتهم (الإجابة ب). مهام مثل مراقبة الحضور في رياض الأطفال (الإجابة د) أو اتخاذ قرار بشأن اختيار المدرسة (الإجابة أ) ليست جزءا من وظائفها. لا يتم دفع مخصصات الطفل من قبل مكتب رعاية الشباب، ولكن من قبل مكتب استحقاقات الأسرة (الإجابة ج). ولذلك فإن مكتب رعاية الشباب مسؤول بشكل أساسي عن حماية ودعم الأطفال المعرضين للخطر."
@@ -18583,7 +18583,7 @@
       "uk": {
         "question": "Що дозволено робити відомству у справах молоді в Німеччині?",
         "a": "Він вирішує, в яку школу піде дитина.",
-        "b": "Це може зайняти дитину, яка побита або голодує з сім'ї.",
+        "b": "Він може забрати із сім'ї дитину, яку б'ють або яка голодує.",
         "c": "Він виплачує допомогу на дитину батькам.",
         "d": "Він перевіряє, чи відвідує дитина дитячий садок.",
         "context": "Відомство у справах молоді – це німецький орган, який забезпечує захист найкращих інтересів дитини. Він втручається, коли благополуччя дитини знаходиться під загрозою. Роблячи це, він може вивести дітей з небезпечного середовища, щоб забезпечити їх захист (відповідь б). Такі завдання, як моніторинг відвідуваності дитячого садка (відповідь d) або прийняття рішення про вибір школи (відповідь a), не входять до його функцій. Допомога на дитину виплачується не відомством у справах молоді, а відомством з питань сімейних виплат (відповідь в). Тому відомство у справах молоді в основному відповідає за захист і підтримку дітей із груп ризику."
@@ -18591,7 +18591,7 @@
       "hi": {
         "question": "जर्मनी में युवा कल्याण कार्यालय को क्या करने की अनुमति है?",
         "a": "यह तय करता है कि बच्चा किस स्कूल में जाता है।",
-        "b": "यह एक बच्चे को ले सकता है जो परिवार से पीटा गया है या भूख से मर रहा है।",
+        "b": "यह ऐसे बच्चे को परिवार से अलग कर सकता है जिसे पीटा जाता है या जिसे भूखा रहना पड़ता है।",
         "c": "यह माता-पिता को बच्चे के लाभ का भुगतान करता है।",
         "d": "यह जांचता है कि बच्चा बालवाड़ी में जाता है या नहीं।",
         "context": "युवा कल्याण कार्यालय एक जर्मन प्राधिकरण है जो बच्चे के सर्वोत्तम हितों की सुरक्षा सुनिश्चित करता है। यह हस्तक्षेप करता है जब एक बच्चे की भलाई जोखिम में होती है। ऐसा करने में, यह बच्चों को उनकी सुरक्षा सुनिश्चित करने के लिए असुरक्षित वातावरण से हटा सकता है (उत्तर बी)। बालवाड़ी उपस्थिति (उत्तर डी) की निगरानी या स्कूल की पसंद (उत्तर ए) पर निर्णय लेने जैसे कार्य इसके कार्यों का हिस्सा नहीं हैं। बाल लाभ का भुगतान युवा कल्याण कार्यालय द्वारा नहीं, बल्कि परिवार लाभ कार्यालय द्वारा किया जाता है (उत्तर सी)। इसलिए युवा कल्याण कार्यालय मुख्य रूप से जोखिम वाले बच्चों की सुरक्षा और समर्थन के लिए जिम्मेदार है।"
