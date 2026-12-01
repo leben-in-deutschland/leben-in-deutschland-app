@@ -2220,10 +2220,10 @@
       },
       "tr": {
         "question": "Almanya'daki sözde \"Stolpersteine\" bize neyi hatırlatıyor?",
-        "a": "ünlü Alman politikacılara",
+        "a": "Ünlü Alman politikacılara",
         "b": "Nasyonal Sosyalizmin kurbanlarına",
-        "c": "trafik ölümlerinin sayısı",
-        "d": "tanınmış Yahudi müzisyenlere",
+        "c": "Trafik kazalarında ölenlere",
+        "d": "Tanınmış Yahudi müzisyenlere",
         "context": "Soru, Nasyonal Sosyalizmin kurbanlarını anmak için kaldırımlara yerleştirilen küçük pirinç plakalar olan \"Stolpersteine\" ile ilgilidir. Tökezleyen taşlar, sanatçı Gunter Demnig'in bir projesidir ve kurbanların adını, doğum tarihini ve akıbeti hakkında bilgi taşır. Kurbanların eski evlerinin önüne yerleştirilecekler ve yoldan geçenlerin Holokost sırasında zulüm gören ve öldürülen milyonlarca insanın tarihi ve bireysel kaderleri hakkında düşünmelerini sağlamayı amaçlıyorlar. Bu taşlar kişisel ve yerel bir hatırlama kültürü sunar."
       },
       "ru": {
@@ -5707,10 +5707,10 @@
       },
       "ru": {
         "question": "Свобода выражения мнений в Германии означает, что я ...",
-        "a": "могу выразить свое мнение в письмах в редакцию.",
-        "b": "Оскорбленные прохожие на улице.",
-        "c": "Мне разрешено высказывать свое мнение только до тех пор, пока я не противоречу правительству.",
-        "d": "Символика нацистов, ХАМАСа или «Исламского государства» на публике.",
+        "a": "могу выражать свое мнение в письмах в редакцию.",
+        "b": "могу оскорблять прохожих на улице.",
+        "c": "могу высказывать свое мнение, только пока не противоречу правительству.",
+        "d": "могу публично носить символику нацистов, ХАМАСа или «Исламского государства».",
         "context": "В Германии свобода выражения мнений является основным правом, которое позволяет гражданам свободно выражать свои взгляды, если они не нарушают никаких законов. Статья 5 Основного закона Германии гарантирует право на свободу выражения мнений, свободу печати и свободу информации, но с ограничениями в целях сохранения человеческого достоинства и общественного спокойствия. Разжигание ненависти, дискриминация или публичное ношение антиконституционных символов, таких как нацистская эмблема, преследуются по закону. Хотя вы можете писать письма редактору, оскорбление других людей в общественном месте не подпадает под свободу выражения мнения и может иметь юридические последствия."
       },
       "fr": {
@@ -6268,7 +6268,7 @@
       "tr": {
         "question": "Almanya'da başka bir kişiye hitaben yazılmış bir mektubu kasıtlı olarak açtınız. Neye dikkat etmedin?",
         "a": "Sessiz kalma hakkı",
-        "b": "yazışmaların gizliliği",
+        "b": "Mektup gizliliği",
         "c": "Gizlilik yükümlülüğü",
         "d": "İfade özgürlüğü",
         "context": "Almanya'da, kendine hitap etmeyen mektupların açılması yasa dışıdır ve yazışmaların gizliliğini ihlal eder. Yazışmaların gizliliği, posta öğelerinin gizliliğini yetkisiz erişime karşı korur ve kişisel hakların önemli bir bileşenidir. Yazışma gizliliğinin korunması, yasal istisnalara halel getirmeksizin, hiç kimsenin başka bir kişinin postasını açma veya danışma yetkisine sahip olmadığı anlamına gelir. Yazışma gizliliğinin ihlali cezai sonuçlara yol açabilir. Bu bağlamda, yazışmaların gizliliğine dikkat edilmelidir."
@@ -6693,9 +6693,9 @@
       },
       "tr": {
         "question": "Almanya'da Noel'de gelenek nedir?",
-        "a": "Renkli yumurtaları gizle",
-        "b": "bir Noel ağacını süslemek için",
-        "c": "Maskeler ve kostümlerle giyinmek",
+        "a": "Renkli yumurtalar saklamak",
+        "b": "Noel ağacı süslemek",
+        "c": "Maske ve kostümlerle kılık değiştirmek",
         "d": "Kapının önüne balkabağı koymak",
         "context": "Almanya'da, diğer ülkelerin geleneklerinden farklı olan birçok Noel geleneği bilinmektedir. En ünlü geleneklerden biri, Noel süslerinin merkezi bir parçası olarak kabul edilen bir Noel ağacını süslemektir. İnsanlar genellikle ışıklar, süsler ve yıldızlarla süslenmiş bir Noel ağacı dikerler. Diğer cevaplar, Noel ile ilgili olmayan Cadılar Bayramı veya Paskalya geleneklerine atıfta bulunur. Bu nedenle, Almanya'da Noel'de gelenek nedir sorusunun doğru cevabı şudur: \"bir Noel ağacı süsleyin\"."
       },
@@ -6709,10 +6709,10 @@
       },
       "fr": {
         "question": "Qu’est-ce qu’une coutume à Noël en Allemagne ?",
-        "a": "Cachez des œufs colorés",
-        "b": "pour décorer un sapin de Noël",
-        "c": "Habillez-vous avec des masques et des costumes",
-        "d": "Mettre des citrouilles devant la porte",
+        "a": "cacher des œufs colorés",
+        "b": "décorer un sapin de Noël",
+        "c": "se déguiser avec des masques et des costumes",
+        "d": "mettre des citrouilles devant la porte",
         "context": "En Allemagne, on connaît de nombreuses traditions de Noël qui diffèrent des coutumes d’autres pays. L’une des traditions les plus célèbres est la décoration d’un arbre de Noël, qui est considéré comme un élément central des décorations de Noël. Les gens installent souvent un arbre de Noël décoré de lumières, de boules et d’étoiles. D’autres réponses font référence à des traditions d’Halloween ou de Pâques qui ne sont pas liées à Noël. Par conséquent, la bonne réponse à la question de savoir ce qu’est une coutume à Noël en Allemagne est : « décorer un arbre de Noël »."
       },
       "ar": {
@@ -6725,10 +6725,10 @@
       },
       "uk": {
         "question": "Який звичай на Різдво в Німеччині?",
-        "a": "Сховайте різнокольорові яйця",
-        "b": "для прикраси новорічної ялинки",
-        "c": "Вбиратися в маски і костюми",
-        "d": "Ставимо гарбузи перед дверима",
+        "a": "ховати різнокольорові яйця",
+        "b": "прикрашати ялинку",
+        "c": "перевдягатися в маски й костюми",
+        "d": "ставити гарбузи перед дверима",
         "context": "У Німеччині відомо багато різдвяних традицій, які відрізняються від звичаїв інших країн. Однією з найвідоміших традицій є прикрашання ялинки, яка вважається центральною частиною ялинкових прикрас. Люди часто ставлять ялинку, прикрашену вогниками, фенечками і зірками. Інші відповіді стосуються традицій на Хелловін або Великдень, які не пов'язані з Різдвом. Тому правильна відповідь на питання про те, що є звичаєм на Різдво в Німеччині: «прикрасити ялинку»."
       },
       "hi": {
@@ -6939,8 +6939,8 @@
       "uk": {
         "question": "У Німеччині останні чотири тижні перед Різдвом називають ...",
         "a": "День покаяння і молитви.",
-        "b": "Подяки.",
-        "c": "сезон Адвенту.",
+        "b": "Свято подяки за врожай.",
+        "c": "Адвентський час.",
         "d": "День усіх святих.",
         "context": "У Німеччині передріздвяний період є важливою частиною християнської традиції. Останні чотири тижні перед Різдвом відзначаються в рамках підготовки до свята. Для цих тижнів характерні різні звичаї та ритуали, такі як адвент-календарі, адвентські вінки та церковні служби. Термін, який правильно описує цей час і шуканий у питанні, є визначальним для культурного та релігійного значення цього часу. До речі, День всіх святих, День подяки, День покаяння і молитви – ще одні важливі дні в християнському календарі, але не пов'язані безпосередньо з Різдвом."
       },
@@ -7485,15 +7485,15 @@
         "a": "Очередные выборы",
         "b": "Цензура прессы",
         "c": "Свобода мнений",
-        "d": "разные стороны",
+        "d": "Разные партии",
         "context": "В демократическом обществе определенные характеристики имеют важное значение для обеспечения принципов свободы и справедливости. Регулярные выборы, различные партии и свобода выражения мнений являются основополагающими элементами демократии, позволяющими гражданам выбирать свое правительство и свободно выражать свое мнение. В противоположность этому существует цензура прессы, которая подавляет свободную журналистику и формирование общественного мнения. Такая цензура противоречит демократическим принципам и ограничивает свободу информации. Этот вопрос проверяет понимание этих важных демократических черт и призывает к выявлению элемента, противоречащего демократии."
       },
       "fr": {
         "question": "Qu’est-ce qui n’est pas une caractéristique de notre démocratie ?",
-        "a": "Élections ordinaires",
+        "a": "Élections régulières",
         "b": "Censure de la presse",
         "c": "Liberté d’opinion",
-        "d": "Différentes parties",
+        "d": "Différents partis",
         "context": "Dans une société démocratique, certaines caractéristiques sont essentielles pour garantir les principes de liberté et de justice. Des élections régulières, des partis différents et la liberté d’expression sont des éléments fondamentaux d’une démocratie, permettant aux citoyens de choisir leur gouvernement et d’exprimer librement leurs opinions. À cela s’oppose la censure de la presse, qui supprime la liberté d’information et la formation de l’opinion. Une telle censure est contraire aux principes démocratiques et restreint la liberté d’information. La question teste la compréhension de ces caractéristiques démocratiques importantes et appelle à identifier l’élément qui contredit une démocratie."
       },
       "ar": {
@@ -7501,7 +7501,7 @@
         "a": "الانتخابات العادية",
         "b": "الرقابة على الصحافة",
         "c": "حرية الرأي",
-        "d": "حفلات مختلفة",
+        "d": "أحزاب مختلفة",
         "context": "وفي مجتمع ديمقراطي، تكون بعض الخصائص ضرورية لضمان مبادئ الحرية والعدالة. الانتخابات العادية والأحزاب المختلفة وحرية التعبير هي عناصر أساسية للديمقراطية ، مما يسمح للمواطنين باختيار حكومتهم والتعبير عن آرائهم بحرية. على النقيض من ذلك ، هناك رقابة على الصحافة ، التي تقمع التغطية الصحفية الحرة وتشكيل الرأي. هذه الرقابة تتعارض مع المبادئ الديمقراطية وتقيد حرية المعلومات. يختبر السؤال فهم هذه السمات الديمقراطية المهمة ويدعو إلى تحديد العنصر الذي يتناقض مع الديمقراطية."
       },
       "uk": {
@@ -8484,10 +8484,10 @@
       },
       "fr": {
         "question": "Vous avez acheté une télévision en Allemagne. À la maison, vous déballez le téléviseur, mais il ne fonctionne pas. La télé est cassée. Que pouvez-vous faire ?",
-        "a": "Rédiger une annonce",
-        "b": "se plaindre de la télévision",
-        "c": "Remplacez l’appareil sans qu’on vous le demande",
-        "d": "Prolonger la garantie",
+        "a": "rédiger une annonce",
+        "b": "faire une réclamation pour le téléviseur",
+        "c": "échanger l’appareil sans demander",
+        "d": "prolonger la garantie",
         "context": "Si vous achetez un téléviseur en Allemagne et qu’il ne fonctionne pas chez vous, vous avez plusieurs options. Selon le droit allemand, vous pouvez vous plaindre d’une marchandise défectueuse auprès du vendeur dans un certain délai. Cela signifie que vous pouvez rapporter le téléviseur au revendeur et demander une réparation, un remplacement ou un remboursement. Votre couverture de garantie joue ici un rôle. La rédaction d’une plainte ou le remplacement de l’appareil sans consentement ne font pas partie des procédures normales. Il peut également être utile de vérifier les conditions de garantie pour savoir quels sont vos droits en cas de dommage."
       },
       "ar": {
@@ -8673,7 +8673,7 @@
     "translation": {
       "en": {
         "question": "What measure creates social security in Germany?",
-        "a": "health insurance",
+        "a": "Health insurance",
         "b": "Car insurance",
         "c": "Buildings insurance",
         "d": "Liability insurance",
@@ -8697,7 +8697,7 @@
       },
       "fr": {
         "question": "Quelle mesure crée la sécurité sociale en Allemagne ?",
-        "a": "assurance maladie",
+        "a": "Assurance maladie",
         "b": "Assurance auto",
         "c": "Assurance bâtiment",
         "d": "Assurance responsabilité civile",
@@ -9171,9 +9171,9 @@
       "en": {
         "question": "What does \"popular sovereignty\" mean? All state power proceeds from ...",
         "a": "the people.",
-        "b": "Bundestag.",
-        "c": "Prussian king.",
-        "d": "Federal Constitutional Court.",
+        "b": "the Bundestag.",
+        "c": "the Prussian king.",
+        "d": "the Federal Constitutional Court.",
         "context": "The concept of popular sovereignty refers to the idea that the highest authority in a state comes from the people themselves. This is a basic principle of democratic systems, in which citizens exercise power through electoral systems and other participatory instruments. Unlike monarchical or oligarchic systems, where power comes from a single person or group, popular sovereignty ensures that decision-making power is ultimately in the hands of the general public. The term is often mentioned in constitutions to clarify the democratic basis of a state."
       },
       "tr": {
@@ -9188,16 +9188,16 @@
         "question": "Что означает «народный суверенитет»? Вся государственная власть исходит от...",
         "a": "народа.",
         "b": "Бундестага.",
-        "c": "Прусский король.",
-        "d": "Федеральный конституционный суд.",
+        "c": "прусского короля.",
+        "d": "Федерального конституционного суда.",
         "context": "Концепция народного суверенитета относится к идее о том, что высшая власть в государстве исходит от самого народа. Это основной принцип демократических систем, в которых граждане осуществляют власть через избирательные системы и другие инструменты участия. В отличие от монархических или олигархических систем, где власть исходит от одного человека или группы, народный суверенитет гарантирует, что полномочия по принятию решений в конечном итоге находятся в руках широкой общественности. Этот термин часто упоминается в конституциях, чтобы прояснить демократическую основу государства."
       },
       "fr": {
         "question": "Que signifie « souveraineté populaire » ? Tout le pouvoir de l’État procède de...",
         "a": "du peuple.",
-        "b": "Bundestag.",
-        "c": "Roi de Prusse.",
-        "d": "Cour constitutionnelle fédérale.",
+        "b": "du Bundestag.",
+        "c": "du roi de Prusse.",
+        "d": "de la Cour constitutionnelle fédérale.",
         "context": "Le concept de souveraineté populaire fait référence à l’idée que la plus haute autorité dans un État provient du peuple lui-même. Il s’agit d’un principe de base des systèmes démocratiques, dans lequel les citoyens exercent le pouvoir par le biais de systèmes électoraux et d’autres instruments participatifs. Contrairement aux systèmes monarchiques ou oligarchiques, où le pouvoir provient d’une seule personne ou d’un seul groupe, la souveraineté populaire garantit que le pouvoir de décision est en fin de compte entre les mains du grand public. Le terme est souvent mentionné dans les constitutions pour clarifier la base démocratique d’un État."
       },
       "ar": {
@@ -9209,11 +9209,11 @@
         "context": "يشير مفهوم السيادة الشعبية إلى فكرة أن أعلى سلطة في الدولة تأتي من الشعب نفسه. هذا مبدأ أساسي للأنظمة الديمقراطية، حيث يمارس المواطنون السلطة من خلال النظم الانتخابية وغيرها من الأدوات التشاركية. على عكس الأنظمة الملكية أو الأوليغارشية ، حيث تأتي السلطة من شخص واحد أو مجموعة واحدة ، تضمن السيادة الشعبية أن تكون سلطة صنع القرار في نهاية المطاف في أيدي عامة الناس. غالبا ما يذكر المصطلح في الدساتير لتوضيح الأساس الديمقراطي للدولة."
       },
       "uk": {
-        "question": "Що означає «народний суверенітет»? Вся державна влада виходить з ...",
+        "question": "Що означає «народний суверенітет»? Вся державна влада походить від ...",
         "a": "народу.",
-        "b": "Бундестаг.",
-        "c": "Прусський король.",
-        "d": "Федеральний конституційний суд.",
+        "b": "Бундестагу.",
+        "c": "прусського короля.",
+        "d": "Федерального конституційного суду.",
         "context": "Під поняттям народного суверенітету розуміється ідея про те, що найвища влада в державі походить від самого народу. Це основний принцип демократичних систем, за яких громадяни здійснюють владу за допомогою виборчих систем та інших інструментів участі. На відміну від монархічних або олігархічних систем, де влада походить від однієї особи або групи, народний суверенітет гарантує, що право прийняття рішень в кінцевому рахунку знаходиться в руках широкої громадськості. Цей термін часто згадується в конституціях для уточнення демократичних основ держави."
       },
       "hi": {
@@ -9991,10 +9991,10 @@
       },
       "uk": {
         "question": "Чому в демократичному суспільстві існує більше ніж одна партія?",
-        "a": "обмежити хабарництво в політиці",
-        "b": "стимулювати економічну конкуренцію",
-        "c": "для запобігання політичним демонстраціям",
-        "d": "Тому що вона відображає різні думки громадян",
+        "a": "щоб обмежити хабарництво в політиці",
+        "b": "щоб стимулювати економічну конкуренцію",
+        "c": "щоб запобігти політичним демонстраціям",
+        "d": "тому що так представлені різні думки громадян",
         "context": "У демократичному суспільстві кілька партій важливі для представлення різноманіття думок та інтересів громадян. Демократія ґрунтується на співвизначенні та різноманітності. Різні партії пропонують альтернативи і гарантують, що різні погляди будуть почуті і враховані. Це перешкоджає домінуванню єдиної точки зору та посилює політичний дискурс. Партії змагаються, щоб запропонувати найкращі рішення суспільних проблем. Представництво різних груп забезпечує цілісність демократичних процесів і сприяє політичній участі. Таким чином, кілька партій є основною ознакою функціонуючих демократій."
       },
       "hi": {
@@ -10023,7 +10023,7 @@
       "en": {
         "question": "Who passes a new law in Germany?",
         "a": "the government",
-        "b": "Parliament",
+        "b": "the parliament",
         "c": "the courts",
         "d": "the police",
         "context": "In Germany, the legislative process follows certain procedures. New laws are typically proposed by the executive, i.e. the government, and then debated and passed in parliament, the Bundestag. The courts are responsible for reviewing and applying the laws, while the police monitor their implementation in everyday life. Parliament plays a crucial role as it is the only body authorized to officially adopt laws, which must be taken into account when choosing the correct answer to the question."
@@ -10095,7 +10095,7 @@
         "question": "When can a party be banned in Germany?",
         "a": "if their election campaign is too expensive",
         "b": "when it fights against the constitution",
-        "c": "when she expresses criticism of the head of state",
+        "c": "when it criticises the head of state",
         "d": "when their program suggests a new direction",
         "context": "In Germany, a party can only be banned under very specific conditions. Central to a ban is the Basic Law, especially Article 21. This article states that a party can be banned if it aims to impair or eliminate the free democratic basic order or to endanger the existence of the Federal Republic of Germany. Such decisions are made by the Federal Constitutional Court. A ban due to election campaign costs or criticism of the head of state, on the other hand, is not possible. Therefore, the correct answer is: if it fights against the constitution."
       },
@@ -10108,35 +10108,35 @@
         "context": "Almanya'da bir parti ancak çok özel koşullar altında yasaklanabilir. Yasağın merkezinde Temel Yasa, özellikle de 21. madde yer alır. Bu madde, özgür demokratik temel düzeni bozmayı veya ortadan kaldırmayı veya Federal Almanya Cumhuriyeti'nin varlığını tehlikeye atmayı amaçlayan bir partinin yasaklanabileceğini belirtir. Bu tür kararlar Federal Anayasa Mahkemesi tarafından verilir. Öte yandan, seçim kampanyası maliyetleri veya devlet başkanının eleştirilmesi nedeniyle bir yasak mümkün değildir. Bu nedenle, doğru cevap şudur: eğer anayasaya karşı savaşıyorsa."
       },
       "ru": {
-        "question": "Когда вечеринка может быть запрещена в Германии?",
-        "a": "если их избирательная кампания будет слишком дорогостоящей",
-        "b": "Когда она борется против Конституции",
-        "c": "когда высказывает критику в адрес главы государства",
-        "d": "когда их программа подсказывает новое направление",
+        "question": "Когда в Германии может быть запрещена партия?",
+        "a": "если ее избирательная кампания слишком дорогая",
+        "b": "если она борется против Конституции",
+        "c": "если она критикует главу государства",
+        "d": "если ее программа предлагает новое направление",
         "context": "В Германии партия может быть запрещена только при определенных условиях. Центральное место в запрете занимает Основной закон, особенно статья 21. Эта статья гласит, что партия может быть запрещена, если она имеет целью нарушить или уничтожить основы свободного демократического строя или поставить под угрозу существование Федеративной Республики Германии. Такие решения принимает Федеральный конституционный суд. С другой стороны, запрет из-за расходов на избирательную кампанию или критики главы государства невозможен. Поэтому правильный ответ: если она будет бороться против конституции."
       },
       "fr": {
-        "question": "Quand une fête peut-elle être interdite en Allemagne ?",
-        "a": "si leur campagne électorale coûte trop cher",
-        "b": "Quand il se bat contre la Constitution",
-        "c": "lorsqu’elle exprime des critiques à l’égard du chef de l’État",
-        "d": "lorsque leur programme suggère une nouvelle direction",
-        "context": "En Allemagne, une fête ne peut être interdite que dans des conditions très spécifiques. La Loi fondamentale, en particulier l’article 21, est au cœur d’une interdiction. Cet article stipule qu’un parti peut être interdit s’il vise à porter atteinte à l’ordre fondamental démocratique libre ou à l’éliminer ou à mettre en danger l’existence de la République fédérale d’Allemagne. Ces décisions sont prises par la Cour constitutionnelle fédérale. En revanche, une interdiction en raison des frais de campagne électorale ou des critiques à l’égard du chef de l’État n’est pas possible. Par conséquent, la bonne réponse est : s’il se bat contre la constitution."
+        "question": "Quand un parti peut-il être interdit en Allemagne ?",
+        "a": "si sa campagne électorale coûte trop cher",
+        "b": "s’il combat la Constitution",
+        "c": "s’il critique le chef de l’État",
+        "d": "si son programme propose une nouvelle orientation",
+        "context": "En Allemagne, un parti ne peut être interdit que dans des conditions très spécifiques. La Loi fondamentale, en particulier l’article 21, est au cœur d’une interdiction. Cet article stipule qu’un parti peut être interdit s’il vise à porter atteinte à l’ordre fondamental démocratique libre ou à l’éliminer ou à mettre en danger l’existence de la République fédérale d’Allemagne. Ces décisions sont prises par la Cour constitutionnelle fédérale. En revanche, une interdiction en raison des frais de campagne électorale ou des critiques à l’égard du chef de l’État n’est pas possible. Par conséquent, la bonne réponse est : s’il se bat contre la constitution."
       },
       "ar": {
-        "question": "متى يمكن حظر حفلة في ألمانيا؟",
+        "question": "متى يمكن حظر حزب في ألمانيا؟",
         "a": "إذا كانت حملتهم الانتخابية باهظة الثمن",
         "b": "عندما تحارب الدستور",
         "c": "عندما تعبر عن انتقادها لرئيس الدولة",
         "d": "عندما يقترح برنامجهم اتجاها جديدا",
-        "context": "في ألمانيا ، لا يمكن حظر أي حفلة إلا في ظل ظروف محددة للغاية. ويعد القانون الأساسي أساسيا في الحظر، ولا سيما المادة 21. تنص هذه المادة على أنه يمكن حظر أي حزب إذا كان يهدف إلى إضعاف أو القضاء على النظام الأساسي الديمقراطي الحر أو تعريض وجود جمهورية ألمانيا الاتحادية للخطر. وتتخذ المحكمة الدستورية الاتحادية هذه القرارات. من ناحية أخرى ، لا يمكن فرض حظر بسبب تكاليف الحملة الانتخابية أو انتقاد رئيس الدولة. لذلك ، فإن الإجابة الصحيحة هي: إذا كانت تحارب الدستور."
+        "context": "في ألمانيا ، لا يمكن حظر أي حزب إلا في ظل ظروف محددة للغاية. ويعد القانون الأساسي أساسيا في الحظر، ولا سيما المادة 21. تنص هذه المادة على أنه يمكن حظر أي حزب إذا كان يهدف إلى إضعاف أو القضاء على النظام الأساسي الديمقراطي الحر أو تعريض وجود جمهورية ألمانيا الاتحادية للخطر. وتتخذ المحكمة الدستورية الاتحادية هذه القرارات. من ناحية أخرى ، لا يمكن فرض حظر بسبب تكاليف الحملة الانتخابية أو انتقاد رئيس الدولة. لذلك ، فإن الإجابة الصحيحة هي: إذا كانت تحارب الدستور."
       },
       "uk": {
-        "question": "Коли в Німеччині можуть заборонити вечірку?",
-        "a": "якщо їхня виборча кампанія занадто дорога",
-        "b": "Коли вона бореться проти Конституції",
-        "c": "коли вона висловлює критику на адресу глави держави",
-        "d": "коли їх програма пропонує новий напрямок",
+        "question": "Коли в Німеччині можуть заборонити партію?",
+        "a": "якщо її виборча кампанія занадто дорога",
+        "b": "якщо вона бореться проти Конституції",
+        "c": "якщо вона критикує главу держави",
+        "d": "якщо її програма пропонує новий напрям",
         "context": "У Німеччині партія може бути заборонена лише за дуже певних умов. Центральне місце в забороні займає Основний Закон, особливо стаття 21. У цій статті йдеться про те, що партія може бути заборонена, якщо вона має на меті порушити або ліквідувати вільний демократичний базовий лад або поставити під загрозу існування Федеративної Республіки Німеччина. Такі рішення ухвалює Федеральний конституційний суд. З іншого боку, заборона через витрати на передвиборчу кампанію чи критику глави держави неможлива. Тому правильна відповідь: якщо вона бореться проти конституції."
       },
       "hi": {
@@ -11963,7 +11963,7 @@
       },
       "fr": {
         "question": "Que signifie l’abréviation FDP en Allemagne ?",
-        "a": "Fête démonstrative pacifique",
+        "a": "Parti démonstratif pacifique",
         "b": "Parti de l’Allemagne libre",
         "c": "Principal Parti démocrate",
         "d": "Parti libéral-démocrate",
@@ -11979,7 +11979,7 @@
       },
       "uk": {
         "question": "Що означає абревіатура FDP у Німеччині?",
-        "a": "Мирна демонстративна вечірка",
+        "a": "Мирна демонстративна партія",
         "b": "Партія «Вільна Німеччина»",
         "c": "Провідна демократична партія",
         "d": "Вільна демократична партія",
@@ -12405,10 +12405,10 @@
       },
       "uk": {
         "question": "Хто формує німецький Бундесрат?",
-        "a": "депутатів Бундестагу",
-        "b": "міністри Федерального уряду",
-        "c": "Представники урядів федеральних земель",
-        "d": "членів партії",
+        "a": "депутати Бундестагу",
+        "b": "міністри федерального уряду",
+        "c": "представники урядів федеральних земель",
+        "d": "члени партій",
         "context": "Німецький Бундесрат є важливим конституційним органом, який існує поряд з Бундестагом. Вона представляє федеральні землі на федеральному рівні і відіграє вирішальну роль у законодавчому процесі. Її членами є не члени парламенту, а представники урядів окремих федеральних земель. Ці представники, які часто є прем'єр-міністрами або міністрами урядів штатів, вносять інтереси своїх штатів у федеральну політику. Бундесрат має право ініціювати, вносити поправки і навіть блокувати законодавчі ініціативи, що робить його важливим елементом федеральної системи Німеччини."
       },
       "hi": {
@@ -13754,10 +13754,10 @@
       },
       "uk": {
         "question": "Вибори в Німеччині - це ...",
-        "a": "спеціальний.",
-        "b": "Секретний.",
-        "c": "пов'язані з роботою.",
-        "d": "гендерно-залежні.",
+        "a": "особливі.",
+        "b": "таємні.",
+        "c": "пов'язані з професією.",
+        "d": "залежні від статі.",
         "context": "У Німеччині вибори є центральним елементом демократії, за якої громадяни можуть обирати своїх представників у парламентах. Кожен голос є рівним, а кожні вибори є загальними, вільними, негайними і, перш за все, таємними, щоб уникнути маніпуляцій та тиску на виборців. Цей принцип гарантує, що кожен громадянин може висловлювати свою думку без зовнішнього впливу і є основоположним правом у німецькій конституції. Явка виборців є добровільною і не залежить від професії, статі чи інших особистих характеристик."
       },
       "hi": {
@@ -14017,7 +14017,7 @@
         "a": "активная избирательная кампания.",
         "b": "активный избирательный процесс.",
         "c": "активная предвыборная борьба.",
-        "d": "Активное право голоса.",
+        "d": "активное право голоса.",
         "context": "В Германии есть два основных термина, связанных с выборами: право голоса и право баллотироваться на выборах. Право голоса относится к тому, что граждане имеют возможность отдать свой голос на выборах. Она имеет основополагающее значение для демократических процессов и обеспечивает участие в политической системе. На выборах в Бундестаг к голосованию допускаются все граждане Германии в возрасте 18 лет и старше, что является их правом голоса. Это отличается от права баллотироваться на выборах, когда граждане могут баллотироваться на выборах и быть избранными."
       },
       "fr": {
@@ -14448,10 +14448,10 @@
       },
       "fr": {
         "question": "Quel est le principe des élections en Allemagne ? Les élections en Allemagne sont ...",
-        "a": "libre, égal, secret.",
-        "b": "Ouvert, sûr, libre.",
-        "c": "Fermé, égal, sûr.",
-        "d": "Sécuritaire, ouvert, volontaire.",
+        "a": "libres, égales, secrètes.",
+        "b": "ouvertes, sûres, libres.",
+        "c": "fermées, égales, sûres.",
+        "d": "sûres, ouvertes, volontaires.",
         "context": "En Allemagne, les principes des élections sont fixés par la Loi fondamentale. Ces principes garantissent que les élections se déroulent de manière démocratique et équitable. Elles doivent être générales, immédiates, libres, égales et secrètes. Cela signifie que tous les citoyens ont le droit de vote et que leur liberté de choix est garantie, sans influence ni pression. De plus, tous les votes doivent être traités de manière égale, et le vote doit rester sécurisé et anonyme. Ces principes garantissent la protection des valeurs démocratiques d’une société ouverte et juste."
       },
       "ar": {
@@ -15221,10 +15221,10 @@
       },
       "ru": {
         "question": "Экономическая система в Германии называется...",
-        "a": "Свободная центральная экономика.",
+        "a": "свободная централизованная экономика.",
         "b": "социальная рыночная экономика.",
-        "c": "Контролируемая центральная экономика.",
-        "d": "Плановое хозяйство.",
+        "c": "управляемая централизованная экономика.",
+        "d": "плановая экономика.",
         "context": "Германия известна своей социальной рыночной экономикой, экономической формой, которая сочетает в себе элементы свободного рынка с социальными льготами для обеспечения процветания и социальной безопасности. Исторически сложилось так, что этот тип экономики способствовал стабильному экономическому росту и высокому уровню жизни. Другие формы экономики, такие как плановая экономика или контролируемая центральная экономика, менее гибки и часто ассоциируются с государственным контролем. Социальная рыночная экономика Германии, с другой стороны, в равной степени способствует свободной конкуренции и социальной справедливости, что отличает ее от других систем."
       },
       "fr": {
@@ -15418,8 +15418,8 @@
     "translation": {
       "en": {
         "question": "What is not part of statutory social insurance?",
-        "a": "Life insurance",
-        "b": "the statutory pension insurance",
+        "a": "life insurance",
+        "b": "statutory pension insurance",
         "c": "unemployment insurance",
         "d": "long-term care insurance",
         "context": "Statutory social insurance in Germany includes several branches that protect employees against certain life risks. These usually include health insurance, long-term care insurance, pension insurance and unemployment insurance. These insurances are mandatory and are financed by contributions. Life insurance is not included in statutory social insurance, as it is a private insurance product and is taken out individually to offer financial security in old age or in the event of death, for example. Life insurance policies are not regulated by the state and are therefore not part of the compulsory insurance system."
@@ -15489,18 +15489,18 @@
     "translation": {
       "en": {
         "question": "Trade unions are interest groups of the ...",
-        "a": "Young people.",
+        "a": "young people.",
         "b": "employees.",
-        "c": "Pensioners.",
-        "d": "Employers.",
+        "c": "pensioners.",
+        "d": "employers.",
         "context": "Trade unions are organisations that represent the interests of workers. They are committed to better working conditions, fair wages and the protection of workers' rights. In Germany, trade unions play an important role in the social and economic system. They negotiate collective agreements and are often key players in labor disputes. Unlike companies that represent the interests of employers or pensioners' associations that support pensioners, trade unions focus on employees. Its aim is to ensure a balance between labour market actors and fair conditions for all workers."
       },
       "tr": {
-        "question": "Sendikalar, sendikanın çıkar gruplarıdır ...",
-        "a": "Gençler.",
-        "b": "çalışanlar.",
-        "c": "Emekli.",
-        "d": "Işveren.",
+        "question": "Sendikalar ... çıkar gruplarıdır.",
+        "a": "gençlerin.",
+        "b": "çalışanların.",
+        "c": "emeklilerin.",
+        "d": "işverenlerin.",
         "context": "Sendikalar, işçilerin çıkarlarını temsil eden örgütlerdir. Daha iyi çalışma koşulları, adil ücretler ve işçi haklarının korunması konusunda kararlıdırlar. Almanya'da sendikalar sosyal ve ekonomik sistemde önemli bir rol oynamaktadır. Toplu sözleşmeleri müzakere ederler ve genellikle iş anlaşmazlıklarında kilit oyunculardır. İşverenlerin çıkarlarını temsil eden şirketlerin veya emeklileri destekleyen emekli derneklerinin aksine, sendikalar çalışanlara odaklanır. Amacı, işgücü piyasası aktörleri arasında bir denge sağlamak ve tüm çalışanlar için adil koşullar sağlamaktır."
       },
       "ru": {
@@ -15512,11 +15512,11 @@
         "context": "Профессиональные союзы – это организации, представляющие интересы трудящихся. Они привержены улучшению условий труда, справедливой заработной плате и защите прав трудящихся. В Германии профсоюзы играют важную роль в социальной и экономической системе. Они ведут переговоры о заключении коллективных договоров и часто являются ключевыми игроками в трудовых спорах. В отличие от компаний, которые представляют интересы работодателей, или объединений пенсионеров, поддерживающих пенсионеров, профсоюзы делают акцент на работниках. Его цель – обеспечить баланс между участниками рынка труда и справедливыми условиями для всех работников."
       },
       "fr": {
-        "question": "Les syndicats sont des groupes d’intérêt de la ...",
-        "a": "Jeunes.",
+        "question": "Les syndicats sont des groupes d’intérêt des ...",
+        "a": "jeunes.",
         "b": "salariés.",
-        "c": "Retraités.",
-        "d": "Patronat.",
+        "c": "retraités.",
+        "d": "employeurs.",
         "context": "Les syndicats sont des organisations qui représentent les intérêts des travailleurs. Ils s’engagent à offrir de meilleures conditions de travail, des salaires équitables et la protection des droits des travailleurs. En Allemagne, les syndicats jouent un rôle important dans le système social et économique. Ils négocient des conventions collectives et sont souvent des acteurs clés dans les conflits du travail. Contrairement aux entreprises qui représentent les intérêts des employeurs ou aux associations de retraités qui soutiennent les retraités, les syndicats se concentrent sur les employés. Son objectif est d’assurer un équilibre entre les acteurs du marché du travail et des conditions équitables pour tous les travailleurs."
       },
       "ar": {
@@ -16145,15 +16145,15 @@
       "ru": {
         "question": "Супружеская пара хочет открыть ресторан в Германии. Что для этого абсолютно необходимо?",
         "a": "разрешение от полиции",
-        "b": "разрешение от стороны",
+        "b": "разрешение от партии",
         "c": "разрешение от Бюро регистрации жильцов",
-        "d": "Разрешение на посещение ресторана от компетентного органа",
-        "context": "Для того, чтобы открыть ресторан в Германии, необходимо соответствовать законодательным и нормативным требованиям. Центральным компонентом является получение разрешения на посещение ресторана от компетентного органа. Это гарантирует, что ресторан соответствует стандартам здравоохранения, безопасности и пищевого законодательства. Другие варианты, такие как разрешение от Управления регистрации жителей, политических партий или полиции, не требуются для открытия ресторана. Поэтому разрешение на посещение ресторана является решающим документом для легальной работы гастрономического бизнеса в Германии."
+        "d": "разрешение на открытие ресторана от компетентного органа",
+        "context": "Для того, чтобы открыть ресторан в Германии, необходимо соответствовать законодательным и нормативным требованиям. Центральным компонентом является получение разрешения на открытие ресторана от компетентного органа. Это гарантирует, что ресторан соответствует стандартам здравоохранения, безопасности и пищевого законодательства. Другие варианты, такие как разрешение от Управления регистрации жителей, политических партий или полиции, не требуются для открытия ресторана. Поэтому разрешение на открытие ресторана является решающим документом для легальной работы гастрономического бизнеса в Германии."
       },
       "fr": {
         "question": "Un couple veut ouvrir un restaurant en Allemagne. Qu’est-ce qui est absolument nécessaire pour cela ?",
         "a": "une autorisation de la police",
-        "b": "une autorisation d’une partie",
+        "b": "une autorisation d’un parti",
         "c": "une autorisation du Bureau d’enregistrement des résidents",
         "d": "une autorisation de restaurant délivrée par l’autorité compétente",
         "context": "Pour ouvrir un restaurant en Allemagne, il faut répondre aux exigences légales et réglementaires. L’obtention d’une autorisation de restaurant de l’autorité compétente est un élément central. Cela garantit que le restaurant répond aux normes de santé, de sécurité et de législation alimentaire. D’autres options telles que les autorisations du bureau d’enregistrement des résidents, des partis politiques ou de la police ne sont pas nécessaires pour ouvrir un restaurant. Par conséquent, l’autorisation de restaurant est le document décisif pour l’exploitation légale d’une entreprise gastronomique en Allemagne."
@@ -16161,7 +16161,7 @@
       "ar": {
         "question": "زوجان يريدان فتح مطعم في ألمانيا. ما هو ضروري للغاية لهذا؟",
         "a": "تصريح من الشرطة",
-        "b": "تصريح من طرف",
+        "b": "تصريح من حزب",
         "c": "تصريح من مكتب تسجيل المقيمين",
         "d": "تصريح مطعم من الجهة المختصة",
         "context": "من أجل فتح مطعم في ألمانيا ، يجب استيفاء المتطلبات القانونية والتنظيمية. العنصر الرئيسي هو استلام تصريح مطعم من السلطة المختصة. هذا يضمن أن المطعم يفي بمعايير قانون الصحة والسلامة والغذاء. لا يلزم فتح مطعم خيارات أخرى مثل تصاريح من مكتب تسجيل السكان أو الأحزاب السياسية أو الشرطة. لذلك ، فإن تصريح المطعم هو الوثيقة الحاسمة للتشغيل القانوني لأعمال تذوق الطعام في ألمانيا."
@@ -16981,56 +16981,56 @@
       "en": {
         "question": "In Germany, a judge belongs to the ...",
         "a": "executive power.",
-        "b": "judiciary.",
-        "c": "planning violence.",
+        "b": "judicial power.",
+        "c": "planning power.",
         "d": "legislative power.",
         "context": "In Germany, the political system is based on the separation of powers, which is divided into three main areas: the legislative, the executive and the judiciary. This separation is intended to prevent too much power from being concentrated in the hands of a single institution or person and serves to protect democracy. Judges are part of the judiciary, which makes independent decisions in legal matters. This independence is essential to ensure fair and impartial justice."
       },
       "tr": {
         "question": "Almanya'da bir yargıç ...",
         "a": "yürütme gücü.",
-        "b": "Yargı.",
-        "c": "Şiddeti planlamak.",
-        "d": "yasama yetkisi.",
+        "b": "yargı gücü.",
+        "c": "planlama gücü.",
+        "d": "yasama gücü.",
         "context": "Almanya'da siyasi sistem, yasama, yürütme ve yargı olmak üzere üç ana alana ayrılan kuvvetler ayrılığına dayanmaktadır. Bu ayrışma, gücün tek bir kurum veya kişinin elinde çok fazla yoğunlaşmasını önlemeyi amaçlar ve demokrasiyi korumaya hizmet eder. Yargıçlar, hukuki konularda bağımsız kararlar veren yargının bir parçasıdır. Bu bağımsızlık, adil ve tarafsız adaletin sağlanması için şarttır."
       },
       "ru": {
         "question": "В Германии судья относится к...",
-        "a": "исполнительная власть.",
-        "b": "судебный.",
-        "c": "планирование насилия.",
-        "d": "законодательная власть.",
+        "a": "исполнительной власти.",
+        "b": "судебной власти.",
+        "c": "планирующей власти.",
+        "d": "законодательной власти.",
         "context": "В Германии политическая система основана на разделении властей, которое делится на три основные сферы: законодательную, исполнительную и судебную. Это разделение призвано предотвратить концентрацию слишком большой власти в руках одного учреждения или человека и служит защите демократии. Судьи являются частью судебной власти, которая принимает независимые решения по правовым вопросам. Эта независимость имеет важное значение для обеспечения справедливого и беспристрастного правосудия."
       },
       "fr": {
-        "question": "En Allemagne, un juge appartient à la ...",
+        "question": "En Allemagne, un juge appartient au ...",
         "a": "pouvoir exécutif.",
-        "b": "magistrature.",
-        "c": "planifier la violence.",
+        "b": "pouvoir judiciaire.",
+        "c": "pouvoir de planification.",
         "d": "pouvoir législatif.",
         "context": "En Allemagne, le système politique est basé sur la séparation des pouvoirs, qui est divisée en trois domaines principaux : le législatif, l’exécutif et le judiciaire. Cette séparation vise à éviter qu’une trop grande quantité de pouvoir ne soit concentrée entre les mains d’une seule institution ou d’une seule personne et sert à protéger la démocratie. Les juges font partie du pouvoir judiciaire, qui prend des décisions en toute indépendance en matière juridique. Cette indépendance est essentielle pour garantir une justice équitable et impartiale."
       },
       "ar": {
         "question": "في ألمانيا ، ينتمي القاضي إلى ...",
         "a": "السلطة التنفيذية.",
-        "b": "القضاء.",
-        "c": "التخطيط للعنف.",
+        "b": "السلطة القضائية.",
+        "c": "سلطة التخطيط.",
         "d": "السلطة التشريعية.",
         "context": "في ألمانيا ، يعتمد النظام السياسي على الفصل بين السلطات ، والذي ينقسم إلى ثلاثة مجالات رئيسية: التشريعية والتنفيذية والقضائية. يهدف هذا الفصل إلى منع تركيز الكثير من السلطة في أيدي مؤسسة أو شخص واحد ويعمل على حماية الديمقراطية. القضاة جزء من السلطة القضائية التي تتخذ قرارات مستقلة في المسائل القانونية. هذا الاستقلال ضروري لضمان عدالة عادلة ونزيهة."
       },
       "uk": {
         "question": "У Німеччині суддя належить до ...",
-        "a": "виконавча влада.",
-        "b": "Судова.",
-        "c": "планування насильства.",
-        "d": "законодавча влада.",
+        "a": "виконавчої влади.",
+        "b": "судової влади.",
+        "c": "планувальної влади.",
+        "d": "законодавчої влади.",
         "context": "У Німеччині політична система заснована на поділі влади, яка поділяється на три основні сфери: законодавчу, виконавчу та судову. Цей поділ має на меті запобігти концентрації занадто великої влади в руках однієї установи чи особи та служить для захисту демократії. Судді є частиною судової влади, яка приймає самостійні рішення з правових питань. Ця незалежність має важливе значення для забезпечення справедливого та неупередженого правосуддя."
       },
       "hi": {
         "question": "जर्मनी में, एक न्यायाधीश का है ...",
         "a": "कार्यकारी शक्ति।",
-        "b": "न्‍यायतंत्र।",
-        "c": "हिंसा की योजना बनाना।",
+        "b": "न्यायिक शक्ति।",
+        "c": "योजना शक्ति।",
         "d": "विधायी शक्ति।",
         "context": "जर्मनी में, राजनीतिक प्रणाली शक्तियों के पृथक्करण पर आधारित है, जिसे तीन मुख्य क्षेत्रों में विभाजित किया गया है: विधायी, कार्यकारी और न्यायपालिका। इस अलगाव का उद्देश्य बहुत अधिक शक्ति को किसी एक संस्था या व्यक्ति के हाथों में केंद्रित होने से रोकना है और लोकतंत्र की रक्षा करना है। न्यायाधीश न्यायपालिका का हिस्सा हैं, जो कानूनी मामलों में स्वतंत्र निर्णय लेती है। निष्पक्ष और निष्पक्ष न्याय सुनिश्चित करने के लिए यह स्वतंत्रता आवश्यक है।"
       }
@@ -17265,57 +17265,57 @@
       "en": {
         "question": "What is the task of the police in Germany?",
         "a": "to defend the country",
-        "b": "to listen to the citizens",
+        "b": "to wiretap the citizens",
         "c": "to pass the laws",
-        "d": "Monitor compliance with laws",
+        "d": "to monitor compliance with the laws",
         "context": "In Germany, the police have various tasks that they perform within the scope of their powers. A central task is to monitor and ensure compliance with laws in order to ensure public safety and order. The tasks of the police are regulated by law and do not include the wiretapping of citizens or the defense of the country, as this is the responsibility of other state institutions. Likewise, passing laws is not part of police work, but is the task of legislative bodies, such as the Bundestag."
       },
       "tr": {
         "question": "Almanya'da polisin görevi nedir?",
-        "a": "ülkeyi savunmak için",
-        "b": "Vatandaşa kulak vermek",
-        "c": "Yasaları geçirmek için",
-        "d": "Yasalara uygunluğu izleyin",
+        "a": "ülkeyi savunmak",
+        "b": "vatandaşları gizlice dinlemek",
+        "c": "yasaları çıkarmak",
+        "d": "yasalara uyulmasını denetlemek",
         "context": "Almanya'da polisin yetkileri kapsamında yerine getirdiği çeşitli görevler vardır. Merkezi bir görev, kamu güvenliğini ve düzenini sağlamak için yasalara uygunluğu izlemek ve sağlamaktır. Polisin görevleri kanunla düzenlenir ve diğer devlet kurumlarının sorumluluğunda olduğu için vatandaşların telefonlarının dinlenmesini veya ülkenin savunmasını içermez. Aynı şekilde, yasa çıkarmak da polisin işinin bir parçası değildir, ancak Federal Meclis gibi yasama organlarının görevidir."
       },
       "ru": {
         "question": "В чем заключается задача полиции в Германии?",
-        "a": "для защиты страны",
-        "b": "прислушиваться к гражданам",
-        "c": "для принятия законов",
-        "d": "Контроль соблюдения законов",
+        "a": "защищать страну",
+        "b": "прослушивать граждан",
+        "c": "принимать законы",
+        "d": "контролировать соблюдение законов",
         "context": "В Германии полиция выполняет различные задачи в рамках своих полномочий. Центральной задачей является мониторинг и обеспечение соблюдения законов в целях обеспечения общественной безопасности и порядка. Задачи полиции регламентированы законом и не включают в себя прослушку граждан или защиту страны, так как это входит в обязанности других государственных учреждений. Точно так же принятие законов не является частью работы полиции, а является задачей законодательных органов, таких как Бундестаг."
       },
       "fr": {
         "question": "Quelle est la mission de la police en Allemagne ?",
-        "a": "pour défendre le pays",
-        "b": "être à l’écoute des citoyens",
-        "c": "pour faire passer les lois",
-        "d": "Surveiller la conformité aux lois",
+        "a": "défendre le pays",
+        "b": "mettre les citoyens sur écoute",
+        "c": "adopter les lois",
+        "d": "veiller au respect des lois",
         "context": "En Allemagne, la police a diverses tâches qu’elle accomplit dans le cadre de ses compétences. L’une des tâches centrales consiste à surveiller et à assurer le respect des lois afin d’assurer la sécurité et l’ordre publics. Les tâches de la police sont réglementées par la loi et n’incluent pas les écoutes téléphoniques des citoyens ou la défense du pays, car cela relève de la responsabilité d’autres institutions de l’État. De même, l’adoption de lois ne fait pas partie du travail de la police, mais relève des organes législatifs, tels que le Bundestag."
       },
       "ar": {
         "question": "ما هي مهمة الشرطة في ألمانيا؟",
         "a": "للدفاع عن البلاد",
-        "b": "للاستماع إلى المواطنين",
+        "b": "للتنصت على المواطنين",
         "c": "لتمرير القوانين",
-        "d": "مراقبة الامتثال للقوانين",
+        "d": "لمراقبة الامتثال للقوانين",
         "context": "في ألمانيا ، لدى الشرطة مهام مختلفة تؤديها في نطاق سلطاتها. وتتمثل إحدى المهام الرئيسية في رصد وضمان الامتثال للقوانين من أجل ضمان السلامة العامة والنظام. وينظم القانون مهام الشرطة ولا تشمل التنصت على المكالمات الهاتفية للمواطنين أو الدفاع عن البلاد، لأن هذه مسؤولية مؤسسات الدولة الأخرى. وبالمثل، فإن تمرير القوانين ليس جزءا من عمل الشرطة، بل هو مهمة الهيئات التشريعية، مثل البوندستاغ."
       },
       "uk": {
         "question": "У чому полягає завдання поліції в Німеччині?",
-        "a": "на захист країни",
-        "b": "Дослухатися до громадян",
-        "c": "прийняти закони",
-        "d": "Слідкуйте за дотриманням законів",
+        "a": "захищати країну",
+        "b": "прослуховувати громадян",
+        "c": "ухвалювати закони",
+        "d": "стежити за дотриманням законів",
         "context": "У Німеччині перед поліцією стоять різні завдання, які вона виконує в межах своїх повноважень. Центральним завданням є контроль і забезпечення дотримання законів з метою забезпечення громадської безпеки і порядку. Завдання поліції регулюються законодавством і не включають в себе прослуховування громадян або захист країни, так як за це відповідають інші державні установи. Так само ухвалення законів не є частиною роботи поліції, а є завданням законодавчих органів, таких як Бундестаг."
       },
       "hi": {
         "question": "जर्मनी में पुलिस का कर्तव्य क्या है?",
         "a": "देश की रक्षा के लिए",
-        "b": "नागरिकों को सुनने के लिए",
+        "b": "नागरिकों के फ़ोन टैप करने के लिए",
         "c": "कानूनों को पारित करने के लिए",
-        "d": "कानूनों के अनुपालन की निगरानी करें",
+        "d": "कानूनों के पालन की निगरानी के लिए",
         "context": "जर्मनी में, पुलिस के पास विभिन्न कार्य हैं जो वे अपनी शक्तियों के दायरे में करते हैं। एक केंद्रीय कार्य सार्वजनिक सुरक्षा और व्यवस्था सुनिश्चित करने के लिए कानूनों के अनुपालन की निगरानी और सुनिश्चित करना है। पुलिस के कार्यों को कानून द्वारा विनियमित किया जाता है और इसमें नागरिकों के वायरटैपिंग या देश की रक्षा शामिल नहीं है, क्योंकि यह अन्य राज्य संस्थानों की जिम्मेदारी है। इसी तरह, कानून पारित करना पुलिस के काम का हिस्सा नहीं है, बल्कि बुंडेस्टाग जैसे विधायी निकायों का कार्य है।"
       }
     },
@@ -17362,7 +17362,7 @@
         "a": "Réduction des prestations sociales",
         "b": "Jusqu’à 100 heures de travaux d’intérêt général",
         "c": "Pas du tout, la négation de l’Holocauste est autorisée",
-        "d": "d’une peine d’emprisonnement pouvant aller jusqu’à cinq ans ou d’une amende",
+        "d": "Peine d’emprisonnement pouvant aller jusqu’à cinq ans ou amende",
         "context": "La question porte sur la situation juridique en Allemagne en ce qui concerne la négation de l’Holocauste, qui est considérée comme une incitation à la haine. La négation de l’Holocauste est punissable en vertu de l’article 130 du Code pénal. Cette réglementation légale vise à empêcher que les crimes du national-socialisme ne soient banalisés ou niés. Les sanctions possibles comprennent une peine d’emprisonnement pouvant aller jusqu’à cinq ans ou des amendes. Le contexte est la protection de la dignité des victimes et la préservation de la vérité historique. Les options a et b sont fictives et ne correspondent pas aux conséquences juridiques réelles."
       },
       "ar": {
@@ -17567,7 +17567,7 @@
         "a": "только немцы",
         "b": "только израильтяне",
         "c": "только религиозные люди",
-        "d": "Все люди",
+        "d": "все люди",
         "context": "Спортивные клубы «Маккаби» являются частью глобального движения «Всемирный союз Маккаби», которое продвигает еврейские спортивные мероприятия и культуру. Первоначально основанные как еврейские спортивные клубы, многие из этих клубов открыты для людей из разных слоев общества, чтобы способствовать межкультурному сотрудничеству и взаимопониманию. Вопрос направлен на то, чтобы понять, предназначены ли эти ассоциации только для евреев или определенных этнических групп, или же они более открыты для представителей любого происхождения и вероисповедания. Особенно в современном контексте часто обсуждаются инклюзивность и разнообразие."
       },
       "fr": {
@@ -17706,18 +17706,18 @@
       },
       "ru": {
         "question": "Кто решает, пойдет ли ребенок в детский сад в Германии?",
-        "a": "Государство",
-        "b": "Федеральные земли",
+        "a": "государство",
+        "b": "федеральные земли",
         "c": "родители/опекуны",
-        "d": "Школы",
+        "d": "школы",
         "context": "В Германии дошкольное образование часто начинается в детском саду. Однако это не такой обязательный уровень образования, как школа. Решение о том, будет ли ребенок ходить в детский сад, в первую очередь остается за законными опекунами. Каждая семья может сама решать, когда и будет ли их ребенок посещать такое заведение. Несмотря на то, что существуют правительственные рекомендации и услуги, в конечном итоге это решение принимают родители. Места в детском саду часто пользуются спросом, и многие родители рассматривают посещение как ценный шаг в социальном и эмоциональном развитии своего ребенка."
       },
       "fr": {
         "question": "Qui décide si un enfant va à l’école maternelle en Allemagne ?",
-        "a": "L’État",
-        "b": "Les États fédéraux",
+        "a": "l’État",
+        "b": "les États fédéraux",
         "c": "les parents/tuteurs",
-        "d": "Les écoles",
+        "d": "les écoles",
         "context": "En Allemagne, l’éducation de la petite enfance commence souvent à la maternelle. Cependant, il ne s’agit pas d’un niveau d’éducation obligatoire comme l’école. La décision d’inscrire ou non un enfant à l’école maternelle appartient en premier lieu aux tuteurs légaux. Chaque famille peut décider quand et si son enfant fréquente une telle institution. Bien qu’il existe des lignes directrices et des services gouvernementaux, ce sont les parents qui prennent cette décision. Les places à la maternelle sont souvent demandées et de nombreux parents considèrent la visite comme une étape précieuse dans le développement social et émotionnel de leur enfant."
       },
       "ar": {
@@ -20106,7 +20106,7 @@
         "question": "Who will be elected in the European elections?",
         "a": "the European Commission",
         "b": "the countries that are allowed to join the EU",
-        "c": "Members of the European Parliament",
+        "c": "the Members of the European Parliament",
         "d": "the European Constitution",
         "context": "In the European elections, the citizens of the European Union elect the members of the European Parliament. This Parliament is the only directly elected body of the EU and has important legislative and supervisory tasks. European elections are held every five years and offer citizens the opportunity to choose their representatives in Parliament. It is important to understand the functioning of the EU institutions in order to grasp the importance of the election and the elected MEPs. These elections are crucial for shaping European politics."
       },
@@ -20130,7 +20130,7 @@
         "question": "Qui sera élu aux élections européennes ?",
         "a": "la Commission européenne",
         "b": "les pays autorisés à adhérer à l’UE",
-        "c": "Députés au Parlement européen",
+        "c": "les députés au Parlement européen",
         "d": "la Constitution européenne",
         "context": "Lors des élections européennes, les citoyens de l’Union européenne élisent les membres du Parlement européen. Ce Parlement est le seul organe directement élu de l’UE et a d’importantes tâches législatives et de surveillance. Les élections européennes ont lieu tous les cinq ans et offrent aux citoyens la possibilité de choisir leurs représentants au Parlement. Il est important de comprendre le fonctionnement des institutions de l’UE pour saisir l’importance de l’élection et des députés européens. Ces élections sont cruciales pour façonner la politique européenne."
       },
