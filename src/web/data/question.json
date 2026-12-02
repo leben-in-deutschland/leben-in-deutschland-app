@@ -508,8 +508,8 @@
     "translation": {
       "en": {
         "question": "What war lasted from 1939 to 1945?",
-        "a": "The First World War",
-        "b": "World War II",
+        "a": "the First World War",
+        "b": "the Second World War",
         "c": "the Vietnam War",
         "d": "the Gulf War",
         "context": "World War II was a global conflict that lasted from 1939 to 1945 and divided most of the world's nations into two opposing military alliances: the Axis powers and the Allies. Beginning with the German invasion of Poland on September 1, 1939, the war led to dramatic geopolitical changes and a significant loss of life. World War II ended with the surrender of Germany on May 8, 1945 and Japan on September 2, 1945, known as VE-Day and VJ-Day. This war is one of the central events of the 20th century."
@@ -532,8 +532,8 @@
       },
       "fr": {
         "question": "Quelle guerre a duré de 1939 à 1945 ?",
-        "a": "La Première Guerre mondiale",
-        "b": "Seconde Guerre mondiale",
+        "a": "la Première Guerre mondiale",
+        "b": "la Seconde Guerre mondiale",
         "c": "la guerre du Vietnam",
         "d": "la guerre du Golfe",
         "context": "La Seconde Guerre mondiale a été un conflit mondial qui a duré de 1939 à 1945 et a divisé la plupart des nations du monde en deux alliances militaires opposées : les puissances de l’Axe et les Alliés. Commençant avec l’invasion allemande de la Pologne le 1er septembre 1939, la guerre a entraîné des changements géopolitiques dramatiques et d’importantes pertes en vies humaines. La Seconde Guerre mondiale s’est terminée avec la capitulation de l’Allemagne le 8 mai 1945 et du Japon le 2 septembre 1945, connue sous le nom de Jour de la Victoire en Europe et Jour de la Victoire. Cette guerre est l’un des événements centraux du 20ème siècle."
@@ -3633,10 +3633,10 @@
       "en": {
         "question": "How did the Federal Republic of Germany and the GDR become one state?",
         "a": "The Federal Republic of Germany occupied the GDR.",
-        "b": "Today's five eastern federal states have joined the Federal Republic of Germany.",
-        "c": "The western federal states have joined the GDR.",
+        "b": "The five eastern federal states of today joined the Federal Republic of Germany.",
+        "c": "The western federal states joined the GDR.",
         "d": "The GDR occupied the Federal Republic of Germany.",
-        "context": "The question refers to German reunification, which took place on October 3, 1990. After decades of division into East and West, Germany became a state again. The process included the GDR's accession to the Federal Republic of Germany, which is correct as the fifth option: \"Today's five eastern federal states have joined the Federal Republic of Germany.\" This happened through the Unification Treaty and the introduction of the Basic Law in the new federal states. Several diplomatic negotiations took place before reunification, which made peaceful integration possible."
+        "context": "The question refers to German reunification, which took place on October 3, 1990. After decades of division into East and West, Germany became a state again. The process included the GDR's accession to the Federal Republic of Germany, which is correct as the fifth option: \"The five eastern federal states of today joined the Federal Republic of Germany.\" This happened through the Unification Treaty and the introduction of the Basic Law in the new federal states. Several diplomatic negotiations took place before reunification, which made peaceful integration possible."
       },
       "tr": {
         "question": "Federal Almanya Cumhuriyeti ve Doğu Almanya nasıl tek bir devlet haline geldi?",
@@ -8318,7 +8318,7 @@
     "translation": {
       "en": {
         "question": "What do you do if you receive a wrong invoice from a German authority?",
-        "a": "I leave the bill behind.",
+        "a": "I leave the invoice lying there.",
         "b": "I file an objection with the authorities.",
         "c": "I send the invoice back to the authority.",
         "d": "I go to the tax office with the invoice.",
@@ -8326,9 +8326,9 @@
       },
       "tr": {
         "question": "Bir Alman makamından yanlış bir fatura alırsanız ne yaparsınız?",
-        "a": "Faturayı geride bırakıyorum.",
-        "b": "Yetkililere itirazda bulunuyorum.",
-        "c": "Faturayı yetkiliye geri gönderiyorum.",
+        "a": "Faturayı bir kenara bırakıyorum.",
+        "b": "Faturaya karşı makama itiraz ediyorum.",
+        "c": "Faturayı makama geri gönderiyorum.",
         "d": "Fatura ile birlikte vergi dairesine gidiyorum.",
         "context": "Almanya'daki insanlar bir yetkiliden yanlışlıkla yanlış bir fatura alabilirler. Bu durum, olası mali ve hukuki sorunlardan kaçınmak için proaktif ve bilinçli bir yanıt gerektirir. Bu nedenle, hatayı açıklığa kavuşturmak ve düzeltmek için uygun adımları bilmek önemlidir. Etkilenenler, faturayı doğrudan iade etmeleri gerekip gerekmediğini, görmezden gelmeleri, resmi olarak itiraz etmeleri veya vergi dairesinden yasal tavsiye almaları gerekip gerekmediğini düşünmelidir. Bu olasılıkları anlamak, konuyla verimli bir şekilde başa çıkmaya ve yanlış anlamaları önlemeye yardımcı olur."
       },
@@ -8689,7 +8689,7 @@
       },
       "ru": {
         "question": "Какой мерой создается социальное обеспечение в Германии?",
-        "a": "Медицинская страховка",
+        "a": "Страхование на случай болезни",
         "b": "Страхование автомобиля",
         "c": "Страхование зданий",
         "d": "Страхование ответственности",
@@ -8713,7 +8713,7 @@
       },
       "uk": {
         "question": "Який захід створює соціальну безпеку в Німеччині?",
-        "a": "Медичне страхування",
+        "a": "Страхування на випадок хвороби",
         "b": "Страхування автомобіля",
         "c": "Страхування будівель",
         "d": "Страхування відповідальності",
@@ -13786,31 +13786,31 @@
       "en": {
         "question": "Elections in Germany are won by the party that ...",
         "a": "gets the most votes.",
-        "b": "voted for most men by a majority.",
+        "b": "was elected by the majority of men.",
         "c": "received the most votes among the workers.",
         "d": "has received the most first votes for their chancellor candidate.",
         "context": "In Germany, there are different voting systems for the Bundestag election, in which citizens cast their votes. The decisive factor is which party receives the relative majority of the second votes in order to secure mandates in the Bundestag. This second vote usually decides the composition of parliament and thus which party forms the government. First votes are important for regional candidates in direct constituencies. The voter turnout of different social groups, such as men or workers, may also be of interest, but does not directly reflect the decision-making system."
       },
       "tr": {
-        "question": "Almanya'da seçimleri şu partinin kazandığı parti ...",
+        "question": "Almanya'da seçimleri kazanan parti ...",
         "a": "en çok oyu alır.",
-        "b": "çoğunluk tarafından çoğu erkeğe oy verildi.",
-        "c": "İşçiler arasında en çok oyu aldı.",
-        "d": "şansölye adayı için en çok ilk oyu aldı.",
+        "b": "erkeklerin çoğunluğu tarafından seçilmiştir.",
+        "c": "işçiler arasında en çok oyu almıştır.",
+        "d": "şansölye adayı için en çok birinci oyu almıştır.",
         "context": "Almanya'da Federal Meclis seçimleri için vatandaşların oylarını kullandığı farklı oylama sistemleri vardır. Belirleyici faktör, Federal Meclis'te yetkileri güvence altına almak için hangi partinin ikinci oyların nispi çoğunluğunu alacağıdır. Bu ikinci oylama genellikle parlamentonun bileşimini ve dolayısıyla hangi partinin hükümeti oluşturacağını belirler. Doğrudan seçim bölgelerindeki bölgesel adaylar için ilk oylar önemlidir. Erkekler veya işçiler gibi farklı sosyal grupların seçmen katılımı da ilgi çekici olabilir, ancak karar alma sistemini doğrudan yansıtmaz."
       },
       "ru": {
         "question": "На выборах в Германии побеждает партия, которая ...",
         "a": "получает наибольшее количество голосов.",
-        "b": "проголосовало за большинство мужчин большинством голосов.",
-        "c": "получил наибольшее количество голосов среди рабочих.",
-        "d": "получил наибольшее количество первых голосов за своего кандидата в канцлеры.",
+        "b": "была избрана большинством мужчин.",
+        "c": "получила наибольшее количество голосов среди рабочих.",
+        "d": "получила наибольшее количество первых голосов за своего кандидата в канцлеры.",
         "context": "В Германии существуют различные системы голосования на выборах в Бундестаг, при которых граждане отдают свои голоса. Решающим фактором является то, какая партия получит относительное большинство вторых голосов для того, чтобы обеспечить себе мандаты в Бундестаге. Это второе голосование обычно определяет состав парламента и, таким образом, какая партия формирует правительство. Первые голоса важны для региональных кандидатов в прямых округах. Явка избирателей из различных социальных групп, таких как мужчины или рабочие, также может представлять интерес, но не отражает напрямую систему принятия решений."
       },
       "fr": {
         "question": "Les élections en Allemagne sont remportées par le parti qui ...",
-        "a": "obtient le plus de votes.",
-        "b": "a voté pour la plupart des hommes à la majorité.",
+        "a": "a obtenu le plus de voix.",
+        "b": "a été élu par la majorité des hommes.",
         "c": "a reçu le plus grand nombre de voix parmi les travailleurs.",
         "d": "a reçu le plus grand nombre de premiers votes pour son candidat à la chancellerie.",
         "context": "En Allemagne, il existe différents systèmes de vote pour les élections au Bundestag, dans lesquels les citoyens votent. Le facteur décisif est de savoir quel parti obtient la majorité relative des deuxièmes voix afin d’obtenir des mandats au Bundestag. Ce second vote décide généralement de la composition du parlement et donc du parti qui forme le gouvernement. Les premiers votes sont importants pour les candidats régionaux dans les circonscriptions directes. La participation électorale de différents groupes sociaux, tels que les hommes ou les travailleurs, peut également être intéressante, mais ne reflète pas directement le système de prise de décision."
@@ -13818,7 +13818,7 @@
       "ar": {
         "question": "يفوز الحزب في الانتخابات في ألمانيا ...",
         "a": "يحصل على أكبر عدد من الأصوات.",
-        "b": "صوتوا لمعظم الرجال بأغلبية.",
+        "b": "انتخبه معظم الرجال.",
         "c": "حصل على أكبر عدد من الأصوات بين العمال.",
         "d": "حصل على أكبر عدد من الأصوات الأولى لمرشح المستشار.",
         "context": "في ألمانيا ، هناك أنظمة تصويت مختلفة لانتخابات البوندستاغ ، حيث يدلي المواطنون بأصواتهم. العامل الحاسم هو الحزب الذي يحصل على الأغلبية النسبية للأصوات الثانية من أجل تأمين الولايات في البوندستاغ. عادة ما يقرر هذا التصويت الثاني تكوين البرلمان وبالتالي الحزب الذي يشكل الحكومة. الأصوات الأولى مهمة للمرشحين الإقليميين في الدوائر الانتخابية المباشرة. قد يكون إقبال الناخبين من مختلف الفئات الاجتماعية، مثل الرجال أو العمال، موضع اهتمام أيضا، ولكنه لا يعكس بشكل مباشر نظام صنع القرار."
@@ -13826,15 +13826,15 @@
       "uk": {
         "question": "На виборах в Німеччині перемагає партія, яка ...",
         "a": "набирає найбільшу кількість голосів.",
-        "b": "проголосували за більшість чоловіків більшістю голосів.",
-        "c": "набрав найбільшу кількість голосів серед робітників.",
+        "b": "була обрана більшістю чоловіків.",
+        "c": "набрала найбільшу кількість голосів серед робітників.",
         "d": "набрала найбільшу кількість перших голосів за свого кандидата в канцлери.",
         "context": "У Німеччині існують різні системи голосування на виборах до Бундестагу, за які громадяни віддають свої голоси. Вирішальним фактором є те, яка партія отримає відносну більшість голосів виборців, щоб отримати мандати в Бундестазі. Це друге голосування зазвичай вирішує склад парламенту і, отже, яка партія формує уряд. Перші голоси важливі для регіональних кандидатів у прямих виборчих округах. Явка виборців різних соціальних груп, таких як чоловіки або робітники, також може представляти інтерес, але не відображає безпосередньо систему прийняття рішень."
       },
       "hi": {
         "question": "जर्मनी में चुनाव उस पार्टी द्वारा जीते जाते हैं जो ...",
         "a": "सबसे ज्यादा वोट मिले।",
-        "b": "बहुमत से अधिकांश पुरुषों के लिए मतदान किया।",
+        "b": "अधिकांश पुरुषों द्वारा चुनी गई है।",
         "c": "कार्यकर्ताओं में सबसे अधिक वोट मिले।",
         "d": "अपने चांसलर उम्मीदवार के लिए सबसे पहले वोट प्राप्त किए हैं।",
         "context": "जर्मनी में, बुंडेसटाग चुनाव के लिए अलग-अलग मतदान प्रणाली है, जिसमें नागरिक अपना वोट डालते हैं। निर्णायक कारक यह है कि बुंडेस्टाग में जनादेश सुरक्षित करने के लिए किस पार्टी को दूसरे वोटों का सापेक्ष बहुमत प्राप्त होता है। यह दूसरा वोट आमतौर पर संसद की संरचना तय करता है और इस प्रकार कौन सी पार्टी सरकार बनाती है। प्रत्यक्ष निर्वाचन क्षेत्रों में क्षेत्रीय उम्मीदवारों के लिए पहला वोट महत्वपूर्ण है। विभिन्न सामाजिक समूहों, जैसे पुरुषों या श्रमिकों के मतदाता मतदान भी रुचि के हो सकते हैं, लेकिन निर्णय लेने की प्रणाली को सीधे प्रतिबिंबित नहीं करते हैं।"
@@ -15634,7 +15634,7 @@
         "a": "The woman has been ill for a long time and unable to work.",
         "b": "The woman was often late for work.",
         "c": "The woman does private things during working hours.",
-        "d": "The woman has a child and her boss knows it.",
+        "d": "The woman is expecting a baby and her boss knows it.",
         "context": "In Germany, protection against dismissal is particularly strong in order to protect employees from unfair dismissals. In particular, it is unlawful to dismiss a woman due to pregnancy or the imminent birth of a child. This falls under the protection of the Maternity Protection Act. On the other hand, dismissal for other reasons, such as frequent lateness, long-term illness or personal matters during working hours, could be lawful, unless there are special agreements or circumstances. The protection of employees from discrimination on grounds of pregnancy is an essential part of labour legislation in Germany."
       },
       "tr": {
@@ -15642,15 +15642,15 @@
         "a": "Kadın uzun süredir hasta ve çalışamıyor.",
         "b": "Kadın genellikle işe geç kalırdı.",
         "c": "Kadın mesai saatleri içinde özel şeyler yapar.",
-        "d": "Kadının bir çocuğu var ve patronu bunu biliyor.",
+        "d": "Kadın bebek bekliyor ve patronu bunu biliyor.",
         "context": "Almanya'da, çalışanları haksız işten çıkarmalardan korumak için işten çıkarmaya karşı koruma özellikle güçlüdür. Özellikle, hamilelik veya bir çocuğun yakın doğumu nedeniyle bir kadını işten çıkarmak yasa dışıdır. Bu, Annelik Koruma Yasası'nın koruması altına girer. Öte yandan, sık sık geç kalma, uzun süreli hastalık veya çalışma saatleri içinde kişisel meseleler gibi başka nedenlerle işten çıkarma, özel anlaşmalar veya koşullar olmadıkça yasal olabilir. Çalışanların hamilelik nedeniyle ayrımcılığa karşı korunması, Almanya'daki iş mevzuatının önemli bir parçasıdır."
       },
       "ru": {
         "question": "Женщина в Германии теряет работу. Что не должно быть причиной такого увольнения?",
         "a": "Женщина долгое время болела и не могла работать.",
         "b": "Женщина часто опаздывала на работу.",
-        "c": "В рабочее время женщина занимается личными делами.",
-        "d": "У женщины есть ребенок, и ее начальник знает об этом.",
+        "c": "Женщина занимается личными делами в рабочее время.",
+        "d": "Женщина ждет ребенка, и ее начальник знает об этом.",
         "context": "В Германии защита от увольнения особенно сильна, чтобы защитить работников от несправедливых увольнений. В частности, незаконно увольнять женщину в связи с беременностью или скорым рождением ребенка. Это подпадает под защиту Закона об охране материнства. С другой стороны, увольнение по другим причинам, таким как частые опоздания, длительная болезнь или личные обстоятельства в рабочее время, может быть законным, если нет специальных соглашений или обстоятельств. Защита работников от дискриминации по признаку беременности является неотъемлемой частью трудового законодательства Германии."
       },
       "fr": {
@@ -15658,7 +15658,7 @@
         "a": "La femme est malade depuis longtemps et incapable de travailler.",
         "b": "La femme était souvent en retard au travail.",
         "c": "La femme fait des choses privées pendant les heures de travail.",
-        "d": "La femme a un enfant et son patron le sait.",
+        "d": "La femme attend un enfant et son patron le sait.",
         "context": "En Allemagne, la protection contre le licenciement est particulièrement forte afin de protéger les employés contre les licenciements abusifs. En particulier, il est illégal de licencier une femme en raison d’une grossesse ou de la naissance imminente d’un enfant. Celle-ci relève de la protection de la loi sur la protection de la maternité. D’autre part, le licenciement pour d’autres raisons, telles que des retards fréquents, une maladie de longue durée ou des problèmes personnels pendant les heures de travail, pourrait être légal, sauf accord ou circonstances particulières. La protection des employées contre la discrimination fondée sur la grossesse est un élément essentiel de la législation du travail en Allemagne."
       },
       "ar": {
@@ -15666,7 +15666,7 @@
         "a": "كانت المرأة مريضة منذ فترة طويلة وغير قادرة على العمل.",
         "b": "غالبا ما تتأخر المرأة عن العمل.",
         "c": "تقوم المرأة بأشياء خاصة خلال ساعات العمل.",
-        "d": "المرأة لديها طفل ورئيسها يعرف ذلك.",
+        "d": "المرأة حامل ورئيسها يعرف ذلك.",
         "context": "في ألمانيا ، الحماية من الفصل قوية بشكل خاص من أجل حماية الموظفين من الفصل غير العادل. وعلى وجه الخصوص، من غير القانوني فصل المرأة بسبب الحمل أو الولادة الوشيكة للطفل. ويندرج هذا القانون تحت حماية قانون حماية الأمومة. من ناحية أخرى ، يمكن أن يكون الفصل لأسباب أخرى ، مثل التأخير المتكرر أو المرض طويل الأمد أو الأمور الشخصية أثناء ساعات العمل ، قانونيا ، ما لم تكن هناك اتفاقيات أو ظروف خاصة. حماية الموظفات من التمييز على أساس الحمل هي جزء أساسي من تشريعات العمل في ألمانيا."
       },
       "uk": {
@@ -15674,7 +15674,7 @@
         "a": "Жінка тривалий час хворіє і не може працювати.",
         "b": "Жінка часто запізнювалася на роботу.",
         "c": "Жінка займається особистими справами в робочий час.",
-        "d": "У жінки є дитина, і її начальник знає про це.",
+        "d": "Жінка чекає на дитину, і її начальник знає про це.",
         "context": "У Німеччині захист від звільнення особливо сильний для того, щоб захистити працівників від несправедливих звільнень. Зокрема, незаконно звільняти жінку у зв'язку з вагітністю або швидким народженням дитини. Це підпадає під захист Закону про охорону материнства. З іншого боку, звільнення з інших причин, таких як часті запізнення, тривала хвороба або особисті справи в робочий час, може бути законним, якщо немає спеціальних угод або обставин. Захист працівниць від дискримінації за ознакою вагітності є важливою частиною трудового законодавства Німеччини."
       },
       "hi": {
@@ -15682,7 +15682,7 @@
         "a": "महिला लंबे समय से बीमार है और काम करने में असमर्थ है।",
         "b": "महिला को अक्सर काम के लिए देर हो जाती थी।",
         "c": "महिला काम के घंटों के दौरान निजी काम करती है।",
-        "d": "महिला का एक बच्चा है और उसके बॉस को यह पता है।",
+        "d": "महिला गर्भवती है और उसके बॉस को यह पता है।",
         "context": "जर्मनी में, कर्मचारियों को अनुचित बर्खास्तगी से बचाने के लिए बर्खास्तगी के खिलाफ सुरक्षा विशेष रूप से मजबूत है। विशेष रूप से, गर्भावस्था या बच्चे के आसन्न जन्म के कारण किसी महिला को खारिज करना गैरकानूनी है। यह मातृत्व संरक्षण अधिनियम के संरक्षण के अंतर्गत आता है। दूसरी ओर, अन्य कारणों से बर्खास्तगी, जैसे कि लगातार विलंबता, दीर्घकालिक बीमारी या काम के घंटों के दौरान व्यक्तिगत मामले, वैध हो सकते हैं, जब तक कि विशेष समझौते या परिस्थितियां न हों। गर्भावस्था के आधार पर भेदभाव से कर्मचारियों की सुरक्षा जर्मनी में श्रम कानून का एक अनिवार्य हिस्सा है।"
       }
     },
@@ -20602,9 +20602,9 @@
       "en": {
         "question": "By what treaties did the Federal Republic of Germany join forces with other states to form the European Economic Community?",
         "a": "through the \"Hamburg Treaties\"",
-        "b": "by the \"Treaties of Rome\"",
-        "c": "by the \"Paris Treaties\"",
-        "d": "by the \"London Treaties\"",
+        "b": "through the \"Treaties of Rome\"",
+        "c": "through the \"Paris Treaties\"",
+        "d": "through the \"London Treaties\"",
         "context": "The European Economic Community (EEC) was established as part of European integration, which aims to promote economic cooperation and free trade between member states. The EEC is a forerunner of today's European Union. To achieve this goal, various European countries joined forces. The question relates to the treaty which the Federal Republic of Germany has concluded with other European states in order to become part of the EEC. This historical development is crucial for understanding European integration and economic growth in the region. The correct answer is b: through the \"Treaties of Rome\"."
       },
       "tr": {
@@ -20633,11 +20633,11 @@
       },
       "ar": {
         "question": "ما هي المعاهدات التي انضمت بها جمهورية ألمانيا الاتحادية إلى الدول الأخرى لتشكيل الجماعة الاقتصادية الأوروبية؟",
-        "a": "من خلال \"معاهدات هامبورغ\"",
+        "a": "بموجب \"معاهدات هامبورغ\"",
         "b": "بموجب \"معاهدات روما\"",
-        "c": "من قبل \"معاهدات باريس\"",
-        "d": "من قبل \"معاهدات لندن\"",
-        "context": "تأسست المجموعة الاقتصادية الأوروبية كجزء من التكامل الأوروبي ، والذي يهدف إلى تعزيز التعاون الاقتصادي والتجارة الحرة بين الدول الأعضاء. تعد المجموعة الاقتصادية الأوروبية رائدة للاتحاد الأوروبي اليوم. لتحقيق هذا الهدف ، تضافرت جهود العديد من الدول الأوروبية. يتعلق السؤال بالمعاهدة التي أبرمتها جمهورية ألمانيا الاتحادية مع دول أوروبية أخرى من أجل أن تصبح جزءا من الجماعة الاقتصادية الأوروبية. هذا التطور التاريخي أمر بالغ الأهمية لفهم التكامل الأوروبي والنمو الاقتصادي في المنطقة. الإجابة الصحيحة هي b: من خلال \"معاهدات روما\"."
+        "c": "بموجب \"معاهدات باريس\"",
+        "d": "بموجب \"معاهدات لندن\"",
+        "context": "تأسست المجموعة الاقتصادية الأوروبية كجزء من التكامل الأوروبي ، والذي يهدف إلى تعزيز التعاون الاقتصادي والتجارة الحرة بين الدول الأعضاء. تعد المجموعة الاقتصادية الأوروبية رائدة للاتحاد الأوروبي اليوم. لتحقيق هذا الهدف ، تضافرت جهود العديد من الدول الأوروبية. يتعلق السؤال بالمعاهدة التي أبرمتها جمهورية ألمانيا الاتحادية مع دول أوروبية أخرى من أجل أن تصبح جزءا من الجماعة الاقتصادية الأوروبية. هذا التطور التاريخي أمر بالغ الأهمية لفهم التكامل الأوروبي والنمو الاقتصادي في المنطقة. الإجابة الصحيحة هي b: بموجب \"معاهدات روما\"."
       },
       "uk": {
         "question": "За якими договорами Федеративна Республіка Німеччина об'єднала зусилля з іншими державами для утворення Європейського економічного співтовариства?",
