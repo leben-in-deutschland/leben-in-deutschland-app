@@ -2537,6 +2537,15 @@
       },
       {
         "regierungsbezirk": "Hamburg",
+        "plz": "22767",
+        "ort": "Hamburg",
+        "einrichtung": "Diakonisches Werk Hamburg, Landesverband der Inneren Mission e.V.",
+        "straße": "Königstraße 54",
+        "telefon": "040-3577199-40",
+        "email": "iz-nord@diakonie-hamburg.de"
+      },
+      {
+        "regierungsbezirk": "Hamburg",
         "plz": "22089",
         "ort": "Hamburg",
         "einrichtung": "IBH - Interkulturelle Bildung Hamburg e.V.",
@@ -2570,15 +2579,6 @@
         "straße": "Schanzenstr. 75/77",
         "telefon": "",
         "email": "daf@vhs-hamburg.de"
-      },
-      {
-        "regierungsbezirk": "Hamburg",
-        "plz": "20354",
-        "ort": "Hamburg",
-        "einrichtung": "Colón",
-        "straße": "Colonnaden 96",
-        "telefon": "040/345850",
-        "email": "rudolph@colon.de"
       }
     ]
   },
@@ -3527,6 +3527,16 @@
         "regierungsbezirk": "Bochum",
         "plz": "44787",
         "ort": "Bochum",
+        "einrichtung": "AKF Auslands--Korrespondenten-Fachschule",
+        "straße": "Kortumstr. 69-71",
+        "telefon": "0234/12910",
+        "email": "",
+        "website": "www.akf-sprachen.de"
+      },
+      {
+        "regierungsbezirk": "Bochum",
+        "plz": "44787",
+        "ort": "Bochum",
         "einrichtung": "VHS Bochum",
         "straße": "Gustav-Heinemann-Platz 2/6",
         "telefon": "0234/9102818",
@@ -3540,6 +3550,15 @@
         "straße": "Westring 11-13",
         "telefon": "0234/9128496",
         "email": "info@bbz-ev.de"
+      },
+      {
+        "regierungsbezirk": "Bonn",
+        "plz": "53113",
+        "ort": "Bonn",
+        "einrichtung": "acb lingua GmbH",
+        "straße": "Wesselstr. 3",
+        "telefon": "0228 / 669994",
+        "email": "bonn@acb-lingua.de"
       },
       {
         "regierungsbezirk": "Bonn",
