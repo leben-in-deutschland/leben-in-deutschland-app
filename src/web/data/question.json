@@ -2787,7 +2787,7 @@
         "context": "The German Democratic Republic (GDR) existed from 1949 to 1990 and included the eastern part of Germany. After the reunification of Germany, the former territories of the GDR became federal states of the Federal Republic of Germany. Brandenburg, a region in eastern Germany, was part of the GDR. Hesse, Saarland and Bavaria, on the other hand, belonged to the Federal Republic of Germany during the division. Understanding the geographical and historical development of Germany after World War II helps to identify the correct answer: Brandenburg."
       },
       "tr": {
-        "question": "Günümüzdeki hangi Alman devleti eskiden Doğu Almanya topraklarına aitti?",
+        "question": "Günümüzdeki hangi Alman eyaleti eskiden Doğu Almanya topraklarına aitti?",
         "a": "Brandenburg",
         "b": "Bavyera",
         "c": "Saarland",
@@ -2795,7 +2795,7 @@
         "context": "Alman Demokratik Cumhuriyeti (GDR) 1949'dan 1990'a kadar vardı ve Almanya'nın doğu kısmını içeriyordu. Almanya'nın yeniden birleşmesinden sonra, Doğu Almanya'nın eski toprakları Federal Almanya Cumhuriyeti'nin federal devletleri oldu. Almanya'nın doğusunda bir bölge olan Brandenburg, Doğu Almanya'nın bir parçasıydı. Hessen, Saarland ve Bavyera ise bölünme sırasında Federal Almanya Cumhuriyeti'ne aitti. II. Dünya Savaşı'ndan sonra Almanya'nın coğrafi ve tarihsel gelişimini anlamak, doğru cevabı belirlemeye yardımcı olur: Brandenburg."
       },
       "ru": {
-        "question": "Какое современное германское государство раньше входило в состав ГДР?",
+        "question": "Какая из нынешних федеральных земель Германии раньше входила в состав ГДР?",
         "a": "Бранденбург",
         "b": "Бавария",
         "c": "Саар",
@@ -2811,7 +2811,7 @@
         "context": "La République démocratique allemande (RDA) a existé de 1949 à 1990 et comprenait la partie orientale de l’Allemagne. Après la réunification de l’Allemagne, les anciens territoires de la RDA sont devenus des États fédéraux de la République fédérale d’Allemagne. Le Brandebourg, une région de l’est de l’Allemagne, faisait partie de la RDA. La Hesse, la Sarre et la Bavière, en revanche, appartenaient à la République fédérale d’Allemagne lors de la division. Comprendre l’évolution géographique et historique de l’Allemagne après la Seconde Guerre mondiale permet d’identifier la bonne réponse : le Brandebourg."
       },
       "ar": {
-        "question": "ما هي الدولة الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
+        "question": "ما هي الولاية الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
         "a": "براندنبورغ",
         "b": "بافاريا",
         "c": "سارلاند",
@@ -2819,7 +2819,7 @@
         "context": "كانت جمهورية ألمانيا الديمقراطية موجودة من عام 1949 إلى عام 1990 وشملت الجزء الشرقي من ألمانيا. بعد إعادة توحيد ألمانيا ، أصبحت الأراضي السابقة لجمهورية ألمانيا الديمقراطية دولا فيدرالية لجمهورية ألمانيا الاتحادية. كانت براندنبورغ ، وهي منطقة في شرق ألمانيا ، جزءا من جمهورية ألمانيا الديمقراطية. من ناحية أخرى ، كانت هيس وسارلاند وبافاريا تنتمي إلى جمهورية ألمانيا الاتحادية أثناء التقسيم. يساعد فهم التطور الجغرافي والتاريخي لألمانيا بعد الحرب العالمية الثانية على تحديد الإجابة الصحيحة: براندنبورغ."
       },
       "uk": {
-        "question": "Яка сучасна німецька держава раніше належала до території НДР?",
+        "question": "Яка з нинішніх федеральних земель Німеччини раніше належала до території НДР?",
         "a": "Бранденбург",
         "b": "Баварія",
         "c": "Саар",
@@ -2932,7 +2932,7 @@
         "question": "3 Ekim'de Almanya, Almanların Günü'nü kutluyor ...",
         "a": "Birliği.",
         "b": "Ulus.",
-        "c": "Devletleri.",
+        "c": "Eyaletleri.",
         "d": "Şehir.",
         "context": "Almanya, 3 Ekim'de Alman Birliği Günü'nü kutluyor. Bu bayram, 1990 yılında Federal Almanya Cumhuriyeti ile Alman Demokratik Cumhuriyeti'nin yeniden birleşmesini anıyor. Almanya'nın bölünmesinin sona ermesini ve ortak bir geleceğin başlangıcını sembolize ediyor. Bu gün, birleşik bir Almanya'nın başarılarını kutlamak ve tarihi öneminin farkına varmak için bir fırsattır. 3 Ekim ülke çapında bir bayramdır ve çeşitli şehir ve bölgelerde etkinlikler ve şenliklerle kutlanır."
       },
@@ -2940,7 +2940,7 @@
         "question": "3 октября в Германии отмечается День немцев...",
         "a": "Единства.",
         "b": "Нация.",
-        "c": "Государств.",
+        "c": "Федеральных земель.",
         "d": "Городах.",
         "context": "3 октября в Германии отмечается День немецкого единства. Этот праздник посвящен воссоединению Федеративной Республики Германия и Германской Демократической Республики в 1990 году. Он символизирует окончание разделения Германии и начало общего будущего. Этот день – это возможность отметить достижения объединенной Германии и осознать ее историческое значение. 3 октября является общенациональным праздником и отмечается в различных городах и регионах с мероприятиями и народными гуляниями."
       },
@@ -2964,7 +2964,7 @@
         "question": "3 жовтня в Німеччині відзначають День німців ...",
         "a": "Єдності.",
         "b": "Нація.",
-        "c": "Штати.",
+        "c": "Федеральних земель.",
         "d": "Міста.",
         "context": "3 жовтня Німеччина відзначає День німецької єдності. Це свято знаменує возз'єднання Федеративної Республіки Німеччина та Німецької Демократичної Республіки у 1990 році. Він символізує кінець поділу Німеччини та початок спільного майбутнього. Цей день є нагодою відзначити досягнення об'єднаної Німеччини та усвідомити своє історичне значення. 3 жовтня є загальнонаціональним святом і відзначається в різних містах і регіонах заходами та гуляннями."
       },
@@ -3000,7 +3000,7 @@
         "context": "The German Democratic Republic (GDR) was a state in Central Europe that existed from 1949 to 1990. It included the eastern zone of Germany, which was under Soviet administration after the Second World War. After the reunification of Germany in 1990, the former GDR territories were integrated into the new federal states. Saxony-Anhalt is one of these new states and formerly belonged to the GDR. Other options such as Saarland, North Rhine-Westphalia and Hesse were part of the Federal Republic of Germany (FRG) during the division and never belonged to the GDR."
       },
       "tr": {
-        "question": "Günümüzdeki hangi Alman devleti eskiden Doğu Almanya topraklarına aitti?",
+        "question": "Günümüzdeki hangi Alman eyaleti eskiden Doğu Almanya topraklarına aitti?",
         "a": "Hesse",
         "b": "Saksonya-Anhalt",
         "c": "Kuzey Ren-Vestfalya",
@@ -3008,7 +3008,7 @@
         "context": "Alman Demokratik Cumhuriyeti (GDR), Orta Avrupa'da 1949'dan 1990'a kadar var olan bir devletti. İkinci Dünya Savaşı'ndan sonra Sovyet yönetimi altında olan Almanya'nın doğu bölgesini içeriyordu. Almanya'nın 1990'da yeniden birleşmesinden sonra, eski Doğu Almanya toprakları yeni federal eyaletlere entegre edildi. Saksonya-Anhalt bu yeni eyaletlerden biridir ve daha önce Doğu Almanya'ya aittir. Saarland, Kuzey Ren-Vestfalya ve Hessen gibi diğer seçenekler, bölünme sırasında Federal Almanya Cumhuriyeti'nin (FRG) bir parçasıydı ve hiçbir zaman Doğu Almanya'ya ait olmadı."
       },
       "ru": {
-        "question": "Какое современное германское государство раньше входило в состав ГДР?",
+        "question": "Какая из нынешних федеральных земель Германии раньше входила в состав ГДР?",
         "a": "Гессен",
         "b": "Саксония-Анхальт",
         "c": "Северный Рейн-Вестфалия",
@@ -3024,7 +3024,7 @@
         "context": "La République démocratique allemande (RDA) était un État d’Europe centrale qui a existé de 1949 à 1990. Elle comprenait la zone orientale de l’Allemagne, qui était sous administration soviétique après la Seconde Guerre mondiale. Après la réunification de l’Allemagne en 1990, les territoires de l’ancienne RDA ont été intégrés dans les nouveaux États fédéraux. La Saxe-Anhalt est l’un de ces nouveaux États et appartenait autrefois à la RDA. D’autres options telles que la Sarre, la Rhénanie-du-Nord-Westphalie et la Hesse faisaient partie de la République fédérale d’Allemagne (RFA) lors de la division et n’ont jamais appartenu à la RDA."
       },
       "ar": {
-        "question": "ما هي الدولة الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
+        "question": "ما هي الولاية الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
         "a": "هيس",
         "b": "ساكسونيا أنهالت",
         "c": "شمال الراين وستفاليا",
@@ -3032,7 +3032,7 @@
         "context": "كانت جمهورية ألمانيا الديمقراطية دولة في أوروبا الوسطى كانت موجودة من عام 1949 إلى عام 1990. وشملت المنطقة الشرقية من ألمانيا ، التي كانت تحت الإدارة السوفيتية بعد الحرب العالمية الثانية. بعد إعادة توحيد ألمانيا في عام 1990 ، تم دمج أراضي جمهورية ألمانيا الديمقراطية السابقة في الولايات الفيدرالية الجديدة. ساكسونيا أنهالت هي واحدة من هذه الولايات الجديدة وكانت تنتمي سابقا إلى جمهورية ألمانيا الديمقراطية. كانت خيارات أخرى مثل سارلاند وشمال الراين وستفاليا وهيس جزءا من جمهورية ألمانيا الاتحادية أثناء التقسيم ولم تنتمي أبدا إلى جمهورية ألمانيا الديمقراطية."
       },
       "uk": {
-        "question": "Яка сучасна німецька держава раніше належала до території НДР?",
+        "question": "Яка з нинішніх федеральних земель Німеччини раніше належала до території НДР?",
         "a": "Гессен",
         "b": "Саксонія-Ангальт",
         "c": "Північний Рейн-Вестфалія",
@@ -3142,7 +3142,7 @@
         "context": "The German Democratic Republic (GDR), founded in 1949 and dissolved in 1990, included areas east of the inner-German border. In addition to East Berlin, it extended over five states: Mecklenburg-Western Pomerania, Saxony-Anhalt, Brandenburg, Saxony and Thuringia. The question refers to this historical division and asks which present-day federal state was once part of the GDR. Thuringia, which is now a federal state in eastern Germany, belonged to the GDR. The alternatives Hesse, Bavaria and Bremen, on the other hand, were in western Germany and thus outside the GDR."
       },
       "tr": {
-        "question": "Günümüzdeki hangi Alman devleti eskiden Doğu Almanya topraklarına aitti?",
+        "question": "Günümüzdeki hangi Alman eyaleti eskiden Doğu Almanya topraklarına aitti?",
         "a": "Thuringia",
         "b": "Hesse",
         "c": "Bavyera",
@@ -3150,7 +3150,7 @@
         "context": "1949'da kurulan ve 1990'da dağılan Alman Demokratik Cumhuriyeti (GDR), iç Alman sınırının doğusundaki bölgeleri içeriyordu. Doğu Berlin'e ek olarak, beş eyalete yayıldı: Mecklenburg-Vorpommern, Saksonya-Anhalt, Brandenburg, Saksonya ve Thüringen. Soru, bu tarihsel bölünmeye atıfta bulunuyor ve bugünkü hangi federal devletin bir zamanlar Doğu Almanya'nın bir parçası olduğunu soruyor. Şu anda Almanya'nın doğusunda federal bir eyalet olan Thüringen, Doğu Almanya'ya aitti. Alternatifler Hessen, Bavyera ve Bremen ise Batı Almanya'da ve dolayısıyla Doğu Almanya'nın dışındaydı."
       },
       "ru": {
-        "question": "Какое современное германское государство раньше входило в состав ГДР?",
+        "question": "Какая из нынешних федеральных земель Германии раньше входила в состав ГДР?",
         "a": "Тюрингия",
         "b": "Гессен",
         "c": "Бавария",
@@ -3166,7 +3166,7 @@
         "context": "La République démocratique allemande (RDA), fondée en 1949 et dissoute en 1990, comprenait des zones à l’est de la frontière intérieure allemande. Outre Berlin-Est, elle s’étendait sur cinq États : Mecklembourg-Poméranie-Occidentale, Saxe-Anhalt, Brandebourg, Saxe et Thuringe. La question se réfère à cette division historique et demande quel État fédéral actuel faisait autrefois partie de la RDA. La Thuringe, qui est aujourd’hui un État fédéral de l’Allemagne de l’Est, appartenait à la RDA. Les alternatives Hesse, Bavière et Brême, en revanche, se trouvaient en Allemagne de l’Ouest et donc en dehors de la RDA."
       },
       "ar": {
-        "question": "ما هي الدولة الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
+        "question": "ما هي الولاية الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
         "a": "تورنغن",
         "b": "هيس",
         "c": "بافاريا",
@@ -3174,7 +3174,7 @@
         "context": "تضمنت جمهورية ألمانيا الديمقراطية ، التي تأسست عام 1949 وتم حلها في عام 1990 ، مناطق شرق الحدود الداخلية الألمانية. بالإضافة إلى برلين الشرقية ، امتدت على خمس ولايات: مكلنبورغ - بوميرانيا الغربية ، وساكسونيا أنهالت ، وبراندنبورغ ، وساكسونيا ، وتورينجيا. يشير السؤال إلى هذا التقسيم التاريخي ويسأل أي دولة فيدرالية الحالية كانت ذات يوم جزءا من جمهورية ألمانيا الديمقراطية. تورينغن ، التي أصبحت الآن دولة فيدرالية في شرق ألمانيا ، تنتمي إلى جمهورية ألمانيا الديمقراطية. كانت البدائل هسن وبافاريا وبريمن ، من ناحية أخرى ، في غرب ألمانيا وبالتالي خارج جمهورية ألمانيا الديمقراطية."
       },
       "uk": {
-        "question": "Яка сучасна німецька держава раніше належала до території НДР?",
+        "question": "Яка з нинішніх федеральних земель Німеччини раніше належала до території НДР?",
         "a": "Тюрінгії",
         "b": "Гессен",
         "c": "Баварія",
@@ -3213,7 +3213,7 @@
         "context": "The German Democratic Republic (GDR) existed from 1949 to 1990 and included the eastern part of Germany. After reunification with the Federal Republic of Germany, the former GDR territory was transformed into several federal states. This question examines which of today's federal states was historically part of the GDR. Saxony is one of these federal states, while Baden-Württemberg, Bavaria and Lower Saxony have always been part of the Federal Republic. Knowledge of GDR history helps to understand differences in the economy and culture of the affected regions."
       },
       "tr": {
-        "question": "Günümüzdeki hangi Alman devleti eskiden Doğu Almanya topraklarına aitti?",
+        "question": "Günümüzdeki hangi Alman eyaleti eskiden Doğu Almanya topraklarına aitti?",
         "a": "Bavyera",
         "b": "Aşağı Saksonya",
         "c": "Saksonya",
@@ -3221,7 +3221,7 @@
         "context": "Alman Demokratik Cumhuriyeti (GDR) 1949'dan 1990'a kadar vardı ve Almanya'nın doğu kısmını içeriyordu. Federal Almanya Cumhuriyeti ile yeniden birleşmeden sonra, eski Doğu Almanya bölgesi birkaç federal eyalete dönüştürüldü. Bu soru, bugünkü federal eyaletlerden hangilerinin tarihsel olarak Doğu Almanya'nın bir parçası olduğunu incelemektedir. Saksonya bu federal eyaletlerden biridir, Baden-Württemberg, Bavyera ve Aşağı Saksonya ise her zaman Federal Cumhuriyetin bir parçası olmuştur. Doğu Almanya tarihi bilgisi, etkilenen bölgelerin ekonomisi ve kültüründeki farklılıkların anlaşılmasına yardımcı olur."
       },
       "ru": {
-        "question": "Какое современное германское государство раньше входило в состав ГДР?",
+        "question": "Какая из нынешних федеральных земель Германии раньше входила в состав ГДР?",
         "a": "Бавария",
         "b": "Нижняя Саксония",
         "c": "Саксония",
@@ -3237,7 +3237,7 @@
         "context": "La République démocratique allemande (RDA) a existé de 1949 à 1990 et comprenait la partie orientale de l’Allemagne. Après la réunification avec la République fédérale d’Allemagne, le territoire de l’ancienne RDA a été transformé en plusieurs Länder. Cette question examine lequel des Länder d’aujourd’hui faisait historiquement partie de la RDA. La Saxe est l’un de ces Länder, tandis que le Bade-Wurtemberg, la Bavière et la Basse-Saxe ont toujours fait partie de la République fédérale. La connaissance de l’histoire de la RDA permet de comprendre les différences économiques et culturelles entre les régions touchées."
       },
       "ar": {
-        "question": "ما هي الدولة الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
+        "question": "ما هي الولاية الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
         "a": "بافاريا",
         "b": "ساكسونيا السفلى",
         "c": "ساكسوني",
@@ -3245,7 +3245,7 @@
         "context": "كانت جمهورية ألمانيا الديمقراطية موجودة من عام 1949 إلى عام 1990 وشملت الجزء الشرقي من ألمانيا. بعد إعادة التوحيد مع جمهورية ألمانيا الاتحادية ، تحولت إقليم جمهورية ألمانيا الديمقراطية السابق إلى عدة ولايات فيدرالية. يفحص هذا السؤال أي من الولايات الفيدرالية اليوم كانت تاريخيا جزءا من جمهورية ألمانيا الديمقراطية. ساكسونيا هي واحدة من هذه الولايات الفيدرالية ، بينما كانت بادن فورتمبيرغ وبافاريا وساكسونيا السفلى دائما جزءا من الجمهورية الفيدرالية. تساعد معرفة تاريخ جمهورية ألمانيا الديمقراطية على فهم الاختلافات في الاقتصاد والثقافة في المناطق المتضررة."
       },
       "uk": {
-        "question": "Яка сучасна німецька держава раніше належала до території НДР?",
+        "question": "Яка з нинішніх федеральних земель Німеччини раніше належала до території НДР?",
         "a": "Баварія",
         "b": "Нижня Саксонія",
         "c": "Саксонія",
@@ -3355,7 +3355,7 @@
         "context": "After World War II, Germany was divided into different occupation zones, which led to the emergence of the GDR (German Democratic Republic), which was founded in 1949. It encompassed the eastern parts of Germany and existed until reunification in 1990. The federal states that belonged partly or entirely to the GDR are now part of unified Germany. This historical division is crucial to answer the question of which present-day federal state used to belong to the territory of the GDR. The correct answer is Mecklenburg-Western Pomerania."
       },
       "tr": {
-        "question": "Günümüzdeki hangi Alman devleti eskiden Doğu Almanya topraklarına aitti?",
+        "question": "Günümüzdeki hangi Alman eyaleti eskiden Doğu Almanya topraklarına aitti?",
         "a": "Hesse",
         "b": "Schleswig-Holstein",
         "c": "Mecklenburg-Vorpommern",
@@ -3363,7 +3363,7 @@
         "context": "II. Dünya Savaşı'ndan sonra Almanya, 1949'da kurulan GDR'nin (Alman Demokratik Cumhuriyeti) ortaya çıkmasına yol açan farklı işgal bölgelerine bölündü. Almanya'nın doğu bölgelerini kapsıyordu ve 1990'da yeniden birleşmeye kadar varlığını sürdürdü. Kısmen veya tamamen Doğu Almanya'ya ait olan federal devletler şimdi birleşik Almanya'nın bir parçası. Bu tarihsel bölünme, bugünkü hangi federal devletin Doğu Almanya topraklarına ait olduğu sorusunu yanıtlamak için çok önemlidir. Doğru cevap Mecklenburg-Vorpommern'dir."
       },
       "ru": {
-        "question": "Какое современное германское государство раньше входило в состав ГДР?",
+        "question": "Какая из нынешних федеральных земель Германии раньше входила в состав ГДР?",
         "a": "Гессен",
         "b": "Шлезвиг-Гольштейн",
         "c": "Мекленбург-Передняя Померания",
@@ -3379,7 +3379,7 @@
         "context": "Après la Seconde Guerre mondiale, l’Allemagne a été divisée en différentes zones d’occupation, ce qui a conduit à l’émergence de la RDA (République démocratique allemande), fondée en 1949. Il englobait les parties orientales de l’Allemagne et a existé jusqu’à la réunification en 1990. Les Länder qui appartenaient en partie ou en totalité à la RDA font désormais partie de l’Allemagne unifiée. Cette division historique est cruciale pour répondre à la question de savoir quel État fédéral actuel appartenait au territoire de la RDA. La bonne réponse est Mecklembourg-Poméranie occidentale."
       },
       "ar": {
-        "question": "ما هي الدولة الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
+        "question": "ما هي الولاية الألمانية الحالية التي كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية؟",
         "a": "هيس",
         "b": "شليسفيغ هولشتاين",
         "c": "مكلنبورغ فوربومرن",
@@ -3387,7 +3387,7 @@
         "context": "بعد الحرب العالمية الثانية ، تم تقسيم ألمانيا إلى مناطق احتلال مختلفة ، مما أدى إلى ظهور جمهورية ألمانيا الديمقراطية (جمهورية ألمانيا الديمقراطية) ، التي تأسست عام 1949. شملت الأجزاء الشرقية من ألمانيا واستمرت حتى إعادة التوحيد في عام 1990. الولايات الفيدرالية التي كانت تنتمي جزئيا أو كليا إلى جمهورية ألمانيا الديمقراطية أصبحت الآن جزءا من ألمانيا الموحدة. هذا التقسيم التاريخي أمر بالغ الأهمية للإجابة على السؤال حول أي دولة فيدرالية الحالية كانت تنتمي إلى أراضي جمهورية ألمانيا الديمقراطية. الجواب الصحيح هو مكلنبورغ - بوميرانيا الغربية."
       },
       "uk": {
-        "question": "Яка сучасна німецька держава раніше належала до території НДР?",
+        "question": "Яка з нинішніх федеральних земель Німеччини раніше належала до території НДР?",
         "a": "Гессен",
         "b": "Шлезвіг-Гольштейн",
         "c": "Мекленбург-Передня Померанія",
@@ -3434,7 +3434,7 @@
         "context": "Soru, Almanya'nın 1949'dan 1990'a kadar Doğu Almanya (Alman Demokratik Cumhuriyeti) ve FRG (Federal Almanya Cumhuriyeti) olarak tarihsel bölünmesine atıfta bulunuyor. Doğu Almanya, yeniden birleşmeden sonra Almanya'ya ait olan doğu federal eyaletlerini içeriyordu. Bu soru için önemli olan, günümüzdeki hangi federal devletlerin tarihsel olarak Doğu Almanya'ya ait olduğudur. Doğru cevap, Doğu Almanya'nın tüm federal eyaletlerini içermeli ve FRG'nin hiçbirini içermemelidir. Doğu Almanya, Mecklenburg-Vorpommern, Brandenburg, Saksonya, Saksonya-Anhalt ve Thüringen'i içeriyordu. Soru, eski Doğu Almanya topraklarının coğrafi konumunun anlaşılmasını test etmeyi amaçlamaktadır."
       },
       "ru": {
-        "question": "В каком из следующих списков указаны только федеративные государства, входившие в состав территории бывшей ГДР?",
+        "question": "В каком из следующих списков указаны только федеральные земли, входившие в состав территории бывшей ГДР?",
         "a": "Нижняя Саксония, Северный Рейн-Вестфалия, Гессен, Шлезвиг-Гольштейн, Бранденбург",
         "b": "Мекленбург-Передняя Померания, Бранденбург, Саксония, Саксония-Анхальт, Тюрингия",
         "c": "Бавария, Баден-Вюртемберг, Рейнланд-Пфальц, Тюрингия, Саксония",
@@ -3710,7 +3710,7 @@
         "context": "In October 1990, the German Democratic Republic joined the Federal Republic of Germany, which completed the reunification of Germany. The new federal states thus became an integral part of the existing political and economic structures of the Federal Republic. The accession had an impact on international alliances and organizations, to which the Federal Republic already belonged. During this time, the European Union was a central institution, to which the new federal states also belonged after the GDR joined the Federal Republic. The Warsaw Pact was already dissolved in 1991, so options (b) and (d) do not apply."
       },
       "tr": {
-        "question": "Doğu Almanya'nın Federal Almanya Cumhuriyeti'ne katılımıyla birlikte, yeni federal devletler de artık ...",
+        "question": "Doğu Almanya'nın Federal Almanya Cumhuriyeti'ne katılımıyla birlikte, yeni federal eyaletler de artık ...",
         "a": "Avrupa Birliği'ne.",
         "b": "Varşova Paktı'na.",
         "c": "OPEC'e.",
@@ -7189,7 +7189,7 @@
         "context": "The Federal Republic of Germany is made up of 16 federal states, all of which have unique cultural and economic characteristics. Each country has its own legislative powers and an independent government. While Saxony-Anhalt, Mecklenburg-Western Pomerania and North Rhine-Westphalia are actually German states, Alsace-Lorraine is not one of them. Alsace-Lorraine is a historical area in France that is not part of the political structure of Germany. This question aims to test geographical knowledge and understanding of the political structure of Germany."
       },
       "tr": {
-        "question": "Federal Almanya Cumhuriyeti'nin federal devleti ne değildir?",
+        "question": "Hangisi Federal Almanya Cumhuriyeti'nin bir eyaleti değildir?",
         "a": "Alsace-Lorraine",
         "b": "Kuzey Ren-Vestfalya",
         "c": "Mecklenburg-Vorpommern",
@@ -7197,7 +7197,7 @@
         "context": "Federal Almanya Cumhuriyeti, her biri benzersiz kültürel ve ekonomik özelliklere sahip 16 federal eyaletten oluşur. Her ülkenin kendi yasama yetkileri ve bağımsız bir hükümeti vardır. Saksonya-Anhalt, Mecklenburg-Vorpommern ve Kuzey Ren-Vestfalya aslında Alman eyaletleri olsa da, Alsace-Lorraine onlardan biri değil. Alsace-Lorraine, Fransa'da Almanya'nın siyasi yapısının bir parçası olmayan tarihi bir bölgedir. Bu soru, Almanya'nın siyasi yapısına ilişkin coğrafi bilgi ve anlayışı test etmeyi amaçlamaktadır."
       },
       "ru": {
-        "question": "Что не является федеративной землей Федеративной Республики Германия?",
+        "question": "Что не является федеральной землёй Федеративной Республики Германия?",
         "a": "Эльзас-Лотарингия",
         "b": "Северный Рейн-Вестфалия",
         "c": "Мекленбург-Передняя Померания",
@@ -7213,7 +7213,7 @@
         "context": "La République fédérale d’Allemagne est composée de 16 Länder, qui ont tous des caractéristiques culturelles et économiques uniques. Chaque pays a ses propres pouvoirs législatifs et un gouvernement indépendant. Alors que la Saxe-Anhalt, le Mecklembourg-Poméranie occidentale et la Rhénanie-du-Nord-Westphalie sont en fait des États allemands, l’Alsace-Lorraine n’en fait pas partie. L’Alsace-Lorraine est une région historique de la France qui ne fait pas partie de la structure politique de l’Allemagne. Cette question vise à tester les connaissances géographiques et la compréhension de la structure politique de l’Allemagne."
       },
       "ar": {
-        "question": "ما هي دولة جمهورية ألمانيا الاتحادية ليست دولة فيدرالية؟",
+        "question": "ما الذي ليس ولاية من ولايات جمهورية ألمانيا الاتحادية؟",
         "a": "الألزاس لورين",
         "b": "شمال الراين وستفاليا",
         "c": "مكلنبورغ فوربومرن",
@@ -7221,7 +7221,7 @@
         "context": "تتكون جمهورية ألمانيا الاتحادية من 16 ولاية فيدرالية ، وتتمتع جميعها بخصائص ثقافية واقتصادية فريدة. لكل دولة سلطاتها التشريعية الخاصة بها وحكومة مستقلة. في حين أن ساكسونيا أنهالت ومكلنبورغ وبوميرانيا الغربية وشمال الراين وستفاليا هي في الواقع ولايات ألمانية ، فإن الألزاس واللورين ليست واحدة منها. الألزاس واللورين هي منطقة تاريخية في فرنسا ليست جزءا من الهيكل السياسي لألمانيا. يهدف هذا السؤال إلى اختبار المعرفة الجغرافية وفهم الهيكل السياسي لألمانيا."
       },
       "uk": {
-        "question": "Що не є федеративною землею Федеративної Республіки Німеччина?",
+        "question": "Що не є федеральною землею Федеративної Республіки Німеччина?",
         "a": "Ельзас-Лотарингія",
         "b": "Північний Рейн-Вестфалія",
         "c": "Мекленбург-Передня Померанія",
@@ -9911,7 +9911,7 @@
         "context": "L’Allemagne est un État fédéral composé de 16 États fédéraux. Chaque État fédéral dispose de certains droits autonomes et de ses propres institutions politiques. Il s’agit principalement du gouvernement de l’État, qui est dirigé par un Premier ministre. La politique étrangère et la défense sont des tâches du gouvernement fédéral. Par conséquent, les Länder n’ont pas leurs propres ministres des Affaires étrangères ou armées. De même, la monnaie en Allemagne est une affaire nationale, tous les Länder utilisant l’euro. Ainsi, « un gouvernement séparé » est la bonne réponse à la question."
       },
       "ar": {
-        "question": "ماذا تمتلكها كل دولة ألمانية؟",
+        "question": "ماذا تمتلك كل ولاية ألمانية؟",
         "a": "وزير خارجيتها",
         "b": "عملة خاصة بها",
         "c": "جيش خاص به",
@@ -9919,7 +9919,7 @@
         "context": "ألمانيا دولة فيدرالية تتكون من 16 ولاية فيدرالية. تتمتع كل ولاية فيدرالية بحقوق مستقلة معينة ومؤسساتها السياسية الخاصة. وهذا يشمل بشكل أساسي حكومة الولاية ، التي يرأسها رئيس الوزراء. السياسة الخارجية والدفاع هي مهام الحكومة الاتحادية. لذلك ، ليس للولايات الفيدرالية وزراء خارجية أو جيوش خاصة بها. وبالمثل ، فإن العملة في ألمانيا هي مسألة وطنية ، حيث تستخدم جميع الولايات الفيدرالية اليورو. وبالتالي ، فإن \"حكومة منفصلة\" هي الإجابة الصحيحة على السؤال."
       },
       "uk": {
-        "question": "Що є в кожній німецькій державі?",
+        "question": "Що є в кожній німецькій федеральній землі?",
         "a": "власний міністр закордонних справ",
         "b": "Власна валюта",
         "c": "Своя армія",
@@ -10315,7 +10315,7 @@
       "tr": {
         "question": "Almanya'da okul politikasını kim belirliyor?",
         "a": "Öğretmenler",
-        "b": "Federal Devletler",
+        "b": "Federal eyaletler",
         "c": "Aile İşleri Bakanlığı",
         "d": "Üniversite",
         "context": "Almanya'da eğitim sistemi federal olarak düzenlenmiştir, bu da okul politikasının ve eğitim sorumluluğunun esas olarak bireysel federal eyaletlerin elinde olduğu anlamına gelir. Her eyaletin, okul yasalarını, müfredatı ve eğitim düzenlemelerini belirleyen kendi eğitim bakanlıkları vardır. Ülke çapında eğitim konferansları ve anlaşmaları olmasına rağmen, nihayetinde federal eyaletler okul sisteminin organizasyonel ve içerikle ilgili yönlerini belirler. Bu nedenle, Almanya'daki okul politikası için doğru muhataplar federal eyaletlerdir (cevap b)."
@@ -10528,7 +10528,7 @@
       "tr": {
         "question": "Federal Meclis Başkanı genellikle kim seçilir?",
         "a": "Parlamentonun en yaşlı üyesi",
-        "b": "en büyük federal eyaletin Başbakanı-Başkanı",
+        "b": "en büyük federal eyaletin Başbakanı",
         "c": "eski bir Federal Şansölye",
         "d": "En güçlü parlamento grubundan bir milletvekili",
         "context": "Alman Federal Meclisi Başkanı, Almanya'da önemli bir siyasi rol oynamaktadır. Bu kişinin seçimi belirli gelenek ve kurallara göre yapılır. Bu pozisyon genellikle en güçlü fraksiyondan bir kişi tarafından işgal edilir. Bu, çoğunluğun parlamenter yapıda belirleyici bir rol oynadığı demokratik süreci yansıtıyor. Soru, bu kilit pozisyonun seçiminde olağan uygulamaları anlamayı ve açıklığa kavuşturmayı amaçlamaktadır. Seçenekler, yaş ve deneyim kriterlerinin yanı sıra bölgesel güce dayalı olarak farklı olası senaryolar sunar."
@@ -10536,7 +10536,7 @@
       "ru": {
         "question": "Кого обычно избирают председателем немецкого Бундестага?",
         "a": "Старейший член парламента",
-        "b": "Министр-Президент крупнейшего федеративного государства",
+        "b": "Министр-президент крупнейшей федеральной земли",
         "c": "бывший федеральный канцлер",
         "d": "Один депутат от самой сильной парламентской группы",
         "context": "Председатель Бундестага играет важную политическую роль в Германии. Избрание этого человека производится по определенным традициям и правилам. Эту должность обычно занимает человек из самой сильной фракции. Это отражает демократический процесс, в котором большинство играет решающую роль в парламентской структуре. Вопрос направлен на то, чтобы понять и прояснить обычную практику выбора этой ключевой позиции. Варианты дают различные возможные сценарии, основанные на критериях возраста и опыта, а также на региональной мощи."
@@ -10552,7 +10552,7 @@
       "ar": {
         "question": "من ينتخب عادة رئيسا للبوندستاغ الألماني؟",
         "a": "أكبر عضو في البرلمان",
-        "b": "الوزير ورئيس أكبر ولاية اتحادية",
+        "b": "رئيس وزراء أكبر ولاية اتحادية",
         "c": "مستشار فيدرالي سابق",
         "d": "عضو برلماني واحد من أقوى مجموعة برلمانية",
         "context": "يلعب رئيس البوندستاغ الألماني دورا سياسيا مهما في ألمانيا. يتم انتخاب هذا الشخص وفقا لتقاليد وقواعد معينة. عادة ما يشغل هذا المنصب شخص من أقوى فصيل. وهذا يعكس العملية الديمقراطية، التي تلعب فيها الأغلبية دورا حاسما في الهيكل البرلماني. يهدف السؤال إلى فهم وتوضيح الممارسات المعتادة في اختيار هذا المنصب الرئيسي. تقدم الخيارات سيناريوهات محتملة مختلفة ، بناء على معايير العمر والخبرة بالإضافة إلى القوة الإقليمية."
@@ -10560,7 +10560,7 @@
       "uk": {
         "question": "Кого зазвичай обирають президентом німецького Бундестагу?",
         "a": "Найстарший член парламенту",
-        "b": "міністром-президентом найбільшої федеративної держави",
+        "b": "міністр-президент найбільшої федеральної землі",
         "c": "колишній федеральний канцлер",
         "d": "один член парламенту від найсильнішої парламентської групи",
         "context": "Президент німецького Бундестагу відіграє важливу політичну роль у Німеччині. Обрання цієї особи відбувається за певними традиціями і правилами. Цю посаду зазвичай займає людина з найсильнішої фракції. Це відображає демократичний процес, в якому більшість відіграє вирішальну роль у парламентській структурі. Питання має на меті зрозуміти та уточнити звичні практики у виборі цієї ключової посади. Варіанти дають різні можливі сценарії, залежно від віку та критеріїв досвіду, а також регіональної влади."
@@ -10810,7 +10810,7 @@
         "context": "In Germany, political representatives are elected at different levels. The Bundestag election concerns the national government, while the state election affects the parliaments of the federal states. European elections elect representatives to the European Parliament, and local elections elect local representatives such as mayors and municipal councillors. When a parliament of a federal state is elected, it is a state election. These elections are crucial for state politics and influence issues such as education, security and infrastructure within the respective state."
       },
       "tr": {
-        "question": "Bir Alman devletinin parlamentosu seçildiğinde, buna ...",
+        "question": "Bir Alman eyaletinin parlamentosu seçildiğinde, buna ...",
         "a": "Belediye seçimleri.",
         "b": "Eyalet seçimleri.",
         "c": "Avrupa seçimleri.",
@@ -10818,9 +10818,9 @@
         "context": "Almanya'da siyasi temsilciler farklı düzeylerde seçilmektedir. Federal Meclis seçimleri ulusal hükümeti ilgilendirirken, eyalet seçimleri federal eyaletlerin parlamentolarını etkiler. Avrupa seçimleri, Avrupa Parlamentosu'na temsilciler seçer ve yerel seçimler, belediye başkanları ve belediye meclis üyeleri gibi yerel temsilcileri seçer. Bir federal eyaletin parlamentosu seçildiğinde, bu bir eyalet seçimidir. Bu seçimler devlet siyaseti için çok önemlidir ve ilgili eyalet içindeki eğitim, güvenlik ve altyapı gibi konuları etkiler."
       },
       "ru": {
-        "question": "Когда избирается парламент немецкого государства, он называется...",
+        "question": "Когда избирается парламент немецкой федеральной земли, это называется...",
         "a": "Муниципальные выборы.",
-        "b": "Выборы в штате.",
+        "b": "Выборы в ландтаг.",
         "c": "Европейские выборы.",
         "d": "Федеральные выборы.",
         "context": "В Германии политические представители избираются на разных уровнях. Выборы в Бундестаг касаются национального правительства, в то время как земельные выборы влияют на парламенты федеральных земель. Европейские выборы избирают представителей в Европейский парламент, а местные выборы избирают местных представителей, таких как мэры и муниципальные советники. Когда избирается парламент федеративного государства, это земельные выборы. Эти выборы имеют решающее значение для государственной политики и влияют на такие вопросы, как образование, безопасность и инфраструктура в соответствующем государстве."
@@ -10834,7 +10834,7 @@
         "context": "En Allemagne, les représentants politiques sont élus à différents niveaux. L’élection au Bundestag concerne le gouvernement national, tandis que les élections régionales concernent les parlements des Länder. Les élections européennes élisent des représentants au Parlement européen, et les élections locales élisent des représentants locaux tels que les maires et les conseillers municipaux. Lorsqu’un parlement d’un État fédéral est élu, il s’agit d’une élection d’État. Ces élections sont cruciales pour la politique de l’État et influencent des questions telles que l’éducation, la sécurité et les infrastructures au sein de l’État concerné."
       },
       "ar": {
-        "question": "عندما يتم انتخاب برلمان دولة ألمانية ، يطلق عليه ...",
+        "question": "عندما يتم انتخاب برلمان ولاية ألمانية ، يطلق عليه ...",
         "a": "الانتخابات البلدية.",
         "b": "انتخابات الولاية.",
         "c": "الانتخابات الأوروبية.",
@@ -10844,7 +10844,7 @@
       "uk": {
         "question": "Коли обирається парламент німецької землі, він називається ...",
         "a": "Муніципальні вибори.",
-        "b": "Вибори штату.",
+        "b": "Вибори до ландтагу.",
         "c": "Європейські вибори.",
         "d": "Федеральні вибори.",
         "context": "У Німеччині політичні представники обираються на різних рівнях. Вибори до Бундестагу стосуються національного уряду, тоді як вибори до земель впливають на парламенти федеральних земель. Європейські вибори обирають представників до Європейського парламенту, а місцеві вибори – місцевих представників, таких як мери та муніципальні радники. Коли обирається парламент федеральної землі, це вибори штату. Ці вибори мають вирішальне значення для державної політики та впливають на такі питання, як освіта, безпека та інфраструктура в межах відповідної держави."
@@ -12802,7 +12802,7 @@
         "a": "Bu, Federal Meclis'teki çoğunluğu değiştirirse daha da zor.",
         "b": "Federal Konsey'e yeni partiler getirseydi daha kolay olurdu.",
         "c": "Federal Konsey'deki çoğunluğu değiştirirse daha da zor.",
-        "d": "Zengin bir federal devlet ise daha kolay.",
+        "d": "Zengin bir federal eyalet ise daha kolay.",
         "context": "Alman siyaseti, ülkenin federal yapısından güçlü bir şekilde etkileniyor. Almanya, her biri kendi hükümetlerine ve ulusal siyaseti etkilemek için belirli olanaklara sahip 16 federal eyaletten oluşur. Bundesrat, eyaletlerin federal düzeyde mevzuata katıldığı önemli bir organdır. Federal bir eyalette hükümet değişikliği olması durumunda Federal Konsey'in bileşimi değişebilir. Bu, özellikle federal düzeyde yönetimi etkileyen çoğunlukları değiştirirse, ulusal politikada değişikliklere yol açabilir."
       },
       "ru": {
@@ -12810,7 +12810,7 @@
         "a": "сложнее, если это изменит большинство в Бундестаге.",
         "b": "было бы легче, если бы она привела в Федеральный совет новые партии.",
         "c": "сложнее, если это изменит большинство в бундесрате.",
-        "d": "Проще, если это богатое федеративное государство.",
+        "d": "Проще, если это богатая федеральная земля.",
         "context": "Немецкая политика находится под сильным влиянием федеративного устройства страны. Германия состоит из 16 федеральных земель, каждая из которых имеет свои правительства и конкретные возможности влияния на национальную политику. Бундесрат является важным органом, в котором земли участвуют в законодательстве на федеральном уровне. Состав Бундесрата может измениться, если в федеративной земле произойдет смена правительства. Это может привести к изменениям в национальной политике, особенно если она сместит большинство, что повлияет на управление на федеральном уровне."
       },
       "fr": {
@@ -12822,11 +12822,11 @@
         "context": "La politique allemande est fortement influencée par la structure fédérale du pays. L’Allemagne se compose de 16 Länder, chacun d’entre eux ayant son propre gouvernement et des possibilités spécifiques d’influencer la politique nationale. Le Bundesrat est un organe important au sein duquel les Länder participent à l’élaboration de la législation au niveau fédéral. La composition du Bundesrat peut changer en cas de changement de gouvernement dans un Länder. Cela peut conduire à des changements dans la politique nationale, surtout si cela change de majorité, ce qui affecte la gouvernance au niveau fédéral."
       },
       "ar": {
-        "question": "في ألمانيا ، يمكن أن يكون لتغيير الحكومة في دولة فيدرالية تأثير على السياسة الفيدرالية. سوف يحكم ...",
+        "question": "في ألمانيا ، يمكن أن يكون لتغيير الحكومة في ولاية اتحادية تأثير على السياسة الفيدرالية. سوف يحكم ...",
         "a": "أكثر صعوبة إذا غير هذا الأغلبية في البوندستاغ.",
         "b": "سيكون أسهل إذا جلبت أحزابا جديدة إلى المجلس الفيدرالي.",
         "c": "أكثر صعوبة إذا غيرت الأغلبية في البوندسرات.",
-        "d": "أسهل إذا كانت دولة فيدرالية غنية.",
+        "d": "أسهل إذا كانت ولاية اتحادية غنية.",
         "context": "تتأثر السياسة الألمانية بشدة بالهيكل الفيدرالي للبلاد. تتكون ألمانيا من 16 ولاية فيدرالية ، لكل منها حكوماتها الخاصة وإمكانياتها المحددة للتأثير على السياسة الوطنية. البوندسرات هيئة مهمة تشارك فيها الولايات في التشريعات على المستوى الاتحادي. يمكن أن يتغير تكوين البوندسرات إذا كان هناك تغيير في الحكومة في دولة فيدرالية. يمكن أن يؤدي ذلك إلى تغييرات في السياسة الوطنية ، خاصة إذا أدى إلى تغيير الأغلبية ، مما يؤثر على الحكم على المستوى الفيدرالي."
       },
       "uk": {
@@ -14930,7 +14930,7 @@
       "tr": {
         "question": "Almanya'da seçimler halk tarafından yapılır ...",
         "a": "Federal Şansölye.",
-        "b": "federal bir devletin Bakan-Başkanı.",
+        "b": "bir federal eyaletin Başbakanı.",
         "c": "Federal Meclis.",
         "d": "Federal Cumhurbaşkanı.",
         "context": "Almanya'da sadece Federal Meclis doğrudan halk tarafından seçilir. Federal Meclis üyeleri genel, serbest, gizli ve doğrudan seçimlerle seçilir. Federal Cumhurbaşkanı veya Şansölye, doğrudan halk tarafından değil, diğer siyasi mekanizmalar tarafından seçilir. Federal Cumhurbaşkanı Federal Konvansiyon (Bundesversammlung) tarafından, Şansölye ise Federal Meclis (Bundestag) tarafından seçilir. Federal bir devletin Başbakanı da doğrudan halk tarafından değil, eyalet parlamentosu tarafından seçilir."
@@ -14938,7 +14938,7 @@
       "ru": {
         "question": "В Германии выборы проводит народ...",
         "a": "Федеральный канцлер.",
-        "b": "министр-президент федеративного государства.",
+        "b": "министр-президент федеральной земли.",
         "c": "Бундестаг.",
         "d": "Федеральный президент.",
         "context": "В Германии только Бундестаг избирается непосредственно народом. Депутаты Бундестага избираются на всеобщих, свободных, тайных и прямых выборах. Федеральный президент или канцлер избирается не непосредственно населением, а другими политическими механизмами. Федеральный президент избирается Федеральным собранием, а федеральный канцлер избирается Бундестагом. Премьер-министр федеративного государства также избирается не непосредственно населением, а земельным парламентом."
@@ -14954,7 +14954,7 @@
       "ar": {
         "question": "في ألمانيا ، يتم إجراء الانتخابات من قبل الشعب ...",
         "a": "المستشار الاتحادي.",
-        "b": "الوزير - رئيس الدولة الفيدرالية.",
+        "b": "رئيس وزراء ولاية اتحادية.",
         "c": "البوندستاغ.",
         "d": "الرئيس الاتحادي.",
         "context": "في ألمانيا، يتم انتخاب البوندستاغ فقط من قبل الشعب. يتم انتخاب أعضاء البوندستاغ في انتخابات عامة وحرة وسرية ومباشرة. لا ينتخب الرئيس أو المستشار الاتحادي مباشرة من قبل السكان ، ولكن من قبل آليات سياسية أخرى. وتنتخب الجمعية الاتحادية الرئيس الاتحادي، بينما ينتخب البوندستاغ المستشار الاتحادي. كما أن رئيس وزراء الدولة الفيدرالية لا ينتخب مباشرة من قبل السكان ، ولكن من قبل برلمان الولاية."
@@ -14962,7 +14962,7 @@
       "uk": {
         "question": "У Німеччині вибори проводить народ ...",
         "a": "Федеральний канцлер.",
-        "b": "міністром-президентом федеративної держави.",
+        "b": "міністр-президент федеральної землі.",
         "c": "Бундестаг.",
         "d": "Федеральний Президент.",
         "context": "У Німеччині тільки Бундестаг обирається безпосередньо народом. Депутати Бундестагу обираються на загальних, вільних, таємних і прямих виборах. Федеральний президент або канцлер обирається не безпосередньо населенням, а іншими політичними механізмами. Федеральний президент обирається Федеральними зборами, а Федеральний канцлер — Бундестагом. Прем'єр-міністр федеративної держави також обирається не безпосередньо населенням, а парламентом штату."
@@ -15143,7 +15143,7 @@
       "tr": {
         "question": "Almanya'da istihdam edilenlerin çoğu ...",
         "a": "küçük aile işletmelerinde.",
-        "b": "Federal bir devlet için gönüllü olun.",
+        "b": "bir federal eyalet için gönüllü çalışıyor.",
         "c": "kendi şirketinde serbest meslek sahibi.",
         "d": "bir şirket veya otorite tarafından istihdam edilen.",
         "context": "Almanya'da istihdam, ekonomide ve toplumda merkezi bir rol oynamaktadır. Çalışan nüfusun çoğunluğu genellikle yerleşik şirketler veya devlet kurumları tarafından istihdam edilmektedir. Bu kalıcı istihdam ilişkileri genellikle sağlık sigortası ve emeklilik hakları gibi güvenlik ve sosyal yardımlar sunar. Buna karşılık, serbest meslek sahibi olan ve kendi işlerini yürüten çok sayıda insan da vardır, ancak bu daha yüksek risklerle ilişkilidir. Küçük aile işletmeleri de bir istihdam fırsatıyken, gönüllülük nadiren bir gelir kaynağıdır."
@@ -15151,7 +15151,7 @@
       "ru": {
         "question": "В Германии большинство трудоустроенных ...",
         "a": "в небольших семейных предприятиях.",
-        "b": "добровольцем федеративного государства.",
+        "b": "работают добровольцами в федеральной земле.",
         "c": "Самозанятый в собственной компании.",
         "d": "Нанятый компанией или органом власти.",
         "context": "В Германии занятость играет центральную роль в экономике и обществе. Большая часть трудоспособного населения обычно занята в учрежденных компаниях или государственных учреждениях. Эти постоянные трудовые отношения часто предлагают гарантии безопасности и социальные льготы, такие как медицинское страхование и пенсионные права. Напротив, есть также ряд людей, которые являются самозанятыми и ведут свой собственный бизнес, но это связано с более высокими рисками. Небольшие семейные предприятия также являются возможностью трудоустройства, в то время как волонтерство редко является источником дохода."
@@ -15167,7 +15167,7 @@
       "ar": {
         "question": "في ألمانيا ، معظم العاملين ...",
         "a": "في الشركات العائلية الصغيرة.",
-        "b": "تطوع في دولة فيدرالية.",
+        "b": "متطوعون لدى ولاية اتحادية.",
         "c": "يعمل لحسابه الخاص في شركته الخاصة.",
         "d": "موظف من قبل شركة أو سلطة.",
         "context": "يلعب التوظيف في ألمانيا دورا مركزيا في الاقتصاد والمجتمع. وعادة ما يتم توظيف غالبية السكان العاملين في الشركات القائمة أو الوكالات الحكومية. غالبا ما توفر علاقات العمل الدائمة هذه مزايا أمنية واجتماعية مثل التأمين الصحي واستحقاقات المعاشات التقاعدية. في المقابل ، هناك أيضا عدد من الأشخاص الذين يعملون لحسابهم الخاص ويديرون أعمالهم التجارية الخاصة ، لكن هذا يرتبط بمخاطر أعلى. تعد الشركات العائلية الصغيرة أيضا فرصة عمل ، بينما نادرا ما يكون العمل التطوعي مصدرا للدخل."
@@ -15175,7 +15175,7 @@
       "uk": {
         "question": "У Німеччині більшість працевлаштованих - це ...",
         "a": "у малому сімейному бізнесі.",
-        "b": "Бути волонтером у федеральній державі.",
+        "b": "працюють волонтерами у федеральній землі.",
         "c": "самозайнятий з власною компанією.",
         "d": "працевлаштовані компанією або органом влади.",
         "context": "У Німеччині зайнятість відіграє центральну роль в економіці та суспільстві. Більшість працездатного населення, як правило, зайнято в існуючих компаніях або державних установах. Ці постійні трудові відносини часто пропонують безпеку та соціальні пільги, такі як медичне страхування та право на пенсію. На противагу цьому, є також певна кількість людей, які є самозайнятими та мають власний бізнес, але це пов'язано з вищими ризиками. Менший сімейний бізнес також є можливістю працевлаштування, тоді як волонтерство рідко є джерелом доходу."
@@ -17699,7 +17699,7 @@
       "tr": {
         "question": "Almanya'da bir çocuğun anaokuluna gidip gitmeyeceğine kim karar verir?",
         "a": "Devlet",
-        "b": "Federal Devletler",
+        "b": "Federal eyaletler",
         "c": "Ebeveynler/veliler",
         "d": "Okullar",
         "context": "Almanya'da erken çocukluk eğitimi genellikle anaokulunda başlar. Ancak okul gibi zorunlu bir eğitim kademesi değildir. Bir çocuğun anaokuluna gidip gitmeyeceğine dair karar öncelikle yasal vasilere bağlıdır. Her aile, çocuklarının böyle bir kuruma ne zaman ve ne zaman devam edeceğine karar verebilir. Hükümet yönergeleri ve hizmetleri mevcut olsa da, sonuçta bu kararı veren ebeveynlerdir. Anaokulu yerleri sıklıkla talep görmektedir ve birçok ebeveyn ziyareti çocuklarının sosyal ve duygusal gelişiminde değerli bir adım olarak görmektedir."
@@ -21823,7 +21823,7 @@
         "context": "Baden-Württemberg, eyaletin güneybatısında yer alan bir Alman eyaletidir. İsviçre ve Fransa ile sınır komşusudur ve özellikle otomotiv ve makine mühendisliği sektörlerinde güçlü ekonomisi ile tanınır. Başkent Stuttgart'tır. Baden-Württemberg, Almanya'nın 16 federal eyaletinden biridir ve Alman siyasetinde ve kültüründe önemli bir rol oynamaktadır. Soru, Baden-Württemberg'i hangi eyaletin temsil ettiğini sorarak Almanya'nın siyasi veya coğrafi yapısına ilişkin farkındalığı test etmeyi amaçlayabilir."
       },
       "ru": {
-        "question": "Какая земля находится в земле Баден-Вюртемберг?",
+        "question": "Какая из федеральных земель — Баден-Вюртемберг?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -21847,7 +21847,7 @@
         "context": "بادن فورتمبيرغ هي ولاية ألمانية تقع في جنوب غرب الولاية. تقع على حدود سويسرا وفرنسا وتشتهر باقتصادها القوي ، خاصة في قطاعي السيارات والهندسة الميكانيكية. العاصمة شتوتغارت. بادن فورتمبيرغ هي واحدة من 16 ولاية فيدرالية في ألمانيا وتلعب دورا مهما في السياسة والثقافة الألمانية. يمكن أن يهدف السؤال إلى اختبار الوعي بالهيكل السياسي أو الجغرافي لألمانيا من خلال التساؤل عن الدولة المحددة التي تمثل بادن فورتمبيرغ."
       },
       "uk": {
-        "question": "До якої землі належить Баден-Вюртемберг?",
+        "question": "Яка з федеральних земель — Баден-Вюртемберг?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -22675,7 +22675,7 @@
         "context": "Bavyera, Almanya'nın 16 federal eyaletinden biridir ve ülkenin güneydoğusunda yer almaktadır. Alan bakımından en büyük federal eyalet olarak, pitoresk manzaraları, tarihi ve Münih'teki Oktoberfest ile tanınır. Bavyera, Avusturya ve Çek Cumhuriyeti ile sınır komşusudur ve Münih'te önemli bir kültürel ve ekonomik metropole sahiptir. Ülkenin yönetimi ve siyasi yapısı Almanya'nın karakteristiğidir. Soru, Bavyera'nın belirli bir federal devlet olarak tanımlanmasını soruyor."
       },
       "ru": {
-        "question": "Какая земля такая Бавария?",
+        "question": "Какая из федеральных земель — Бавария?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -22699,7 +22699,7 @@
         "context": "بافاريا هي واحدة من 16 ولاية فيدرالية في ألمانيا وتقع في جنوب شرق البلاد. باعتبارها أكبر ولاية فيدرالية من حيث المساحة ، فهي معروفة بمناظرها الطبيعية الخلابة وتاريخها ومهرجان أكتوبر في ميونيخ. تقع بافاريا على حدود النمسا وجمهورية التشيك ولديها مدينة ثقافية واقتصادية مهمة في ميونيخ. إن إدارة البلاد وهيكلها السياسي من سمات ألمانيا. يسأل السؤال عن تحديد بافاريا كدولة فيدرالية محددة."
       },
       "uk": {
-        "question": "До якої землі належить Баварія?",
+        "question": "Яка з федеральних земель — Баварія?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -22746,7 +22746,7 @@
         "context": "Berlin, Almanya'da hem bir şehir hem de federal bir eyalettir. Almanya'daki her devletin, genellikle devletin tarihini veya özel özelliklerini temsil eden sembolik unsurlar içeren kendi arması vardır. Berlin'in arması, gümüş bir kalkan üzerinde kırmızı bir dil ve kırmızı pençeleri olan dik bir ayıyı gösteriyor. Bu tasvir uzun zamandır şehrin gücünü ve bağımsızlığını vurgulayan bir sembolü olmuştur. Berlin armasını tanımak, başkenti ve bölgesel kimliğini daha iyi anlamanıza yardımcı olabilir."
       },
       "ru": {
-        "question": "Какой герб принадлежит государству Берлин?",
+        "question": "Какой герб принадлежит федеральной земле Берлин?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -22762,7 +22762,7 @@
         "context": "Berlin est à la fois une ville et un État fédéral en Allemagne. Chaque Land d’Allemagne a ses propres armoiries, qui contiennent souvent des éléments symboliques qui représentent l’histoire ou les particularités de l’État. Les armoiries de Berlin représentent un ours droit avec une langue rouge et des griffes rouges sur un bouclier argenté. Cette représentation a longtemps été un symbole de la ville, soulignant sa force et son indépendance. Reconnaître les armoiries de Berlin peut vous aider à mieux comprendre la capitale et son identité régionale."
       },
       "ar": {
-        "question": "أي شعار النبالة ينتمي إلى دولة برلين؟",
+        "question": "أي شعار النبالة ينتمي إلى ولاية برلين؟",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -23172,7 +23172,7 @@
         "context": "Almanya, üç şehir devleti de dahil olmak üzere 16 federal eyaletten oluşur: Berlin, Hamburg ve Bremen. Şehir devletleri, aynı zamanda şehir olan ve özel siyasi ve idari yapılara sahip olan federal eyaletlerdir. Soru, sadece bir şehir değil, aynı zamanda bağımsız bir federal devlet olan Alman şehir devletini tanımlamayı amaçlıyor. Almanya'nın başkenti olan Berlin, devlet kurumları ve çeşitli kültürüyle tanınır. Şehir devletleri özel özerkliğe sahiptir ve ülkenin siyasi ve ekonomik yaşamında önemli bir rol oynamaktadır."
       },
       "ru": {
-        "question": "Какой штат является городом-государством?",
+        "question": "Какая федеральная земля является городом-государством?",
         "a": "Берлин",
         "b": "Саар",
         "c": "Бранденбург",
@@ -23196,7 +23196,7 @@
         "context": "تتكون ألمانيا من 16 ولاية فيدرالية ، بما في ذلك ثلاث ولايات مدن: برلين وهامبورغ وبريمن. ولايات المدن هي ولايات فيدرالية هي أيضا مدن ولها هياكل سياسية وإدارية خاصة. يهدف السؤال إلى تحديد دولة المدينة الألمانية ، وهي ليست مدينة فحسب ، بل هي أيضا دولة فيدرالية مستقلة. تشتهر برلين ، كعاصمة ألمانيا ، بمؤسساتها الحكومية وثقافتها المتنوعة. تتمتع دول المدن باستقلال ذاتي خاص وتلعب دورا مهما في الحياة السياسية والاقتصادية للبلاد."
       },
       "uk": {
-        "question": "Яка держава є містом-державою?",
+        "question": "Яка федеральна земля є містом-державою?",
         "a": "Берлін",
         "b": "Саар",
         "c": "Бранденбург",
@@ -23385,7 +23385,7 @@
         "context": "Berlin, hem bir şehir hem de federal bir eyalet olduğu için Almanya'da eşsiz bir şehirdir. Almanya'daki şehir devletleri Hamburg, Bremen ve Berlin'dir. Almanya'nın başkenti Berlin, zengin tarihi, kültürel çeşitliliği ve önemli siyasi işlevleriyle tanınır. Soru, Berlin'in nasıl federal bir devlet olarak sınıflandırıldığıyla ilgilidir. Bu bilgi, Berlin'in siyasi yapısını ve yönetimini ve ayrıca Almanya'nın diğer federal eyaletleriyle olan farklarını anlamak için çok önemlidir."
       },
       "ru": {
-        "question": "В каком государстве находится Берлин?",
+        "question": "Какая из федеральных земель — Берлин?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -23409,7 +23409,7 @@
         "context": "برلين هي مدينة فريدة من نوعها في ألمانيا لأنها مدينة ودولة فيدرالية. دول المدن في ألمانيا هي هامبورغ وبريمن وبرلين. تشتهر برلين ، عاصمة ألمانيا ، بتاريخها الغني وتنوعها الثقافي ووظائفها السياسية المهمة. يتعلق السؤال بكيفية تصنيف برلين كدولة فيدرالية. هذه المعرفة ضرورية لفهم الهيكل السياسي والإدارة في برلين بالإضافة إلى الاختلافات مع الولايات الفيدرالية الأخرى في ألمانيا."
       },
       "uk": {
-        "question": "До якої держави належить Берлін?",
+        "question": "Яка з федеральних земель — Берлін?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -24095,7 +24095,7 @@
         "context": "Soru, Almanya'da federal bir eyalet olan Brandenburg'un coğrafi konumuna atıfta bulunuyor. Brandenburg, eyaletin kuzeydoğusunda yer alır ve başkent Berlin'i çevreler. Birçok göl ve orman da dahil olmak üzere doğal manzaraları ile tanınır. Tarihsel olarak Brandenburg, Alman tarihi ve kültüründe önemli bir rol oynamıştır. Soru, Brandenburg'u, muhtemelen bir dizi veya federal eyalet dizisi bağlamında, bir dizi sayısal seçenekle bağlamakla ilgilidir. Brandenburg'un 16 Alman eyaletinden biri olduğunu bilmek önemlidir."
       },
       "ru": {
-        "question": "Какая земля находится в Бранденбурге?",
+        "question": "Какая из федеральных земель — Бранденбург?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -24119,7 +24119,7 @@
         "context": "يشير السؤال إلى الموقع الجغرافي لبراندنبورغ ، وهي ولاية فيدرالية في ألمانيا. تقع براندنبورغ في الشمال الشرقي من الولاية وتحيط بالعاصمة برلين. تشتهر بمناظرها الطبيعية ، بما في ذلك العديد من البحيرات والغابات. تاريخيا ، لعبت براندنبورغ دورا مهما في التاريخ والثقافة الألمانية. يتعلق السؤال بربط براندنبورغ بمجموعة مختارة من الخيارات العددية ، ربما في سياق تسلسل أو تسلسل للولايات الفيدرالية. من المهم أن تعرف أن براندنبورغ هي واحدة من 16 ولاية ألمانية."
       },
       "uk": {
-        "question": "До якої землі належить Бранденбург?",
+        "question": "Яка з федеральних земель — Бранденбург?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -24805,7 +24805,7 @@
         "context": "Bremen, Almanya'da bir şehir devletidir ve Berlin ve Hamburg ile birlikte üç şehir devletinden biridir. Alan ve nüfus bakımından en küçük federal eyalettir. Bremen, aralarında yaklaşık 60 kilometre uzaklıkta bulunan Bremen şehri ve Bremerhaven'den oluşuyor. Almanya'nın 16 federal eyaletinden biridir ve önemli limanı ve tarihi eski kenti ile tanınır. Soru, Bremen'in genellikle \"10\" rakamı olduğu Alman federal eyaletlerinin sırasını sorgulamayı amaçlıyor, çünkü bu, alfabetik olarak diğer federal eyaletlere kıyasla konumunu temsil ediyor."
       },
       "ru": {
-        "question": "Какая федеральная земля является Бременом?",
+        "question": "Какая из федеральных земель — Бремен?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -24829,7 +24829,7 @@
         "context": "بريمن هي دولة مدينة في ألمانيا وهي واحدة من ثلاث دول مدينة إلى جانب برلين وهامبورغ. إنها أصغر ولاية فيدرالية من حيث المساحة والسكان. تتكون بريمن من مدينة بريمن وبريمرهافن ، اللتين تفصل بينهما حوالي 60 كيلومترا. إنها واحدة من 16 ولاية فيدرالية في ألمانيا ، وتشتهر بمينائها المهم وبلدتها القديمة التاريخية. يهدف السؤال إلى الاستعلام عن ترتيب الولايات الفيدرالية الألمانية ، حيث غالبا ما يكون بريمن هو الرقم \"10\" ، حيث يمثل هذا الترتيب الأبجدي موقعها مقارنة بالولايات الفيدرالية الأخرى."
       },
       "uk": {
-        "question": "Якою федеральною землею є Бремен?",
+        "question": "Яка з федеральних земель — Бремен?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -25302,7 +25302,7 @@
         "context": "Almanya'da hem şehir hem de federal eyalet olan üç şehir devleti vardır: Berlin, Bremen ve Hamburg. Bir şehir devleti, kentsel ve eyalet çapındaki görevleri birleştiren sınırlı alanı ve yönetimi bakımından bölgesel bir devletten farklıdır. Bu şehir devletlerinin özel siyasi ve idari yapıları vardır. Soru, Almanya'nın coğrafi-politik yapısı hakkındaki bilgileri incelemektedir. Önemli bir liman kenti ve büyüyen bir ekonomik merkez olan Hamburg, üç şehir devletinden biridir ve sorulan soruya doğru cevaptır."
       },
       "ru": {
-        "question": "Какой штат является городом-государством?",
+        "question": "Какая федеральная земля является городом-государством?",
         "a": "Гамбург",
         "b": "Саксония",
         "c": "Бавария",
@@ -25326,7 +25326,7 @@
         "context": "في ألمانيا ، هناك ثلاث دول مدن وولايات فيدرالية: برلين وبريمن وهامبورغ. تختلف دولة المدينة عن الدولة الإقليمية في مساحتها المحدودة وإدارتها ، والتي تجمع بين المهام الحضرية والمهام على مستوى الولاية. وتتمتع دول المدن هذه بهياكل سياسية وإدارية خاصة. يبحث السؤال في المعرفة حول الهيكل الجغرافي السياسي لألمانيا. هامبورغ ، كمدينة ساحلية مهمة ومركز اقتصادي متنامي ، هي واحدة من دول المدن الثلاث والإجابة الصحيحة على السؤال المطروح."
       },
       "uk": {
-        "question": "Яка держава є містом-державою?",
+        "question": "Яка федеральна земля є містом-державою?",
         "a": "Гамбург",
         "b": "Саксонія",
         "c": "Баварія",
@@ -25515,7 +25515,7 @@
         "context": "Hamburg, Almanya'nın 16 federal eyaletinden biridir ve aynı zamanda bir şehirdir. Bir şehir devleti olarak Hamburg, hem şehir hem de federal bir devlet olma özelliğine sahiptir. Berlin ve Bremen ile birlikte Almanya'nın şehir devletlerinden biridir. Bu soru, Alman idari yapısı hakkındaki bilgileri test eder ve katılımcının Hamburg'un benzersiz konumunu tanımasını bekler. Buradaki cevap \"1\" olacaktır, çünkü Hamburg bağımsız bir eyalettir ve diğer federal eyaletler listesinden bir sayı değildir."
       },
       "ru": {
-        "question": "Какая земля находится в Гамбурге?",
+        "question": "Какая из федеральных земель — Гамбург?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -25539,7 +25539,7 @@
         "context": "هامبورغ هي واحدة من 16 ولاية فيدرالية في ألمانيا وفي نفس الوقت مدينة. كدولة مدينة ، تتمتع هامبورغ بخصوصية كونها مدينة ودولة فيدرالية. إلى جانب برلين وبريمن ، فهي واحدة من دول المدن في ألمانيا. يختبر هذا السؤال المعرفة بالهيكل الإداري الألماني ويتوقع من المستجيب أن يعترف بالوضع الفريد لهامبورغ. ستكون الإجابة هنا \"1\" ، لأن هامبورغ دولة مستقلة وليست رقما من قائمة الولايات الفيدرالية الأخرى."
       },
       "uk": {
-        "question": "До якої землі належить Гамбург?",
+        "question": "Яка з федеральних земель — Гамбург?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -26225,7 +26225,7 @@
         "context": "Hessen, Almanya'da tarihi önemi ve ekonomik gücü ile tanınan federal bir eyalettir. Ülkenin merkezinde yer alır ve Kuzey Ren-Vestfalya, Aşağı Saksonya ve Bavyera dahil olmak üzere diğer birçok federal eyaletle sınır komşusudur. Hessen'in başkenti Wiesbaden'dir, ancak en büyük şehri önemli bir finans merkezi ve ulaşım merkezi olan Frankfurt Main'dir. Hessen, dağlar, ormanlar ve nehir vadilerinin yanı sıra Wiesbaden Kalesi ve Marburg'un eski kenti gibi kültürel mekanlar ile karakterize edilen çeşitli manzarasıyla tanınır. Bu, Hessen'in Almanya'daki konumu sorusunu anlamaya yardımcı olur."
       },
       "ru": {
-        "question": "В какой земле находится Гессен?",
+        "question": "Какая из федеральных земель — Гессен?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -26249,7 +26249,7 @@
         "context": "هيسن هي ولاية فيدرالية في ألمانيا ، تشتهر بأهميتها التاريخية وقوتها الاقتصادية. تقع في وسط البلاد وتحدها العديد من الولايات الفيدرالية الأخرى ، بما في ذلك شمال الراين وستفاليا وساكسونيا السفلى وبافاريا. عاصمة هسن هي فيسبادن ، لكن أكبر مدينة هي فرانكفورت أم ماين ، وهي مركز مالي مهم ومركز نقل. تشتهر هيس بمناظرها الطبيعية المتنوعة ، والتي تتميز بالجبال والغابات ووديان الأنهار ، فضلا عن المعالم الثقافية مثل قلعة فيسبادن ومدينة ماربورغ القديمة. هذا يساعد على فهم مسألة موقف هيس داخل ألمانيا."
       },
       "uk": {
-        "question": "До якої землі належить Гессен?",
+        "question": "Яка з федеральних земель — Гессен?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -26935,7 +26935,7 @@
         "context": "Mecklenburg-Vorpommern, Almanya'da kuzeydoğu Almanya'da federal bir eyalettir. Baltık Denizi ile sınır komşusudur ve doğuda Polonya'nın yanı sıra Schleswig-Holstein, Aşağı Saksonya ve Brandenburg federal eyaletleri ile çevrilidir. Pitoresk kıyı manzaraları, gölleri ve Rostock ve Schwerin gibi tarihi şehirleri ile tanınır. Mecklenburg-Vorpommern, Almanya'daki 16 federal eyaletten biridir ve benzersiz bir kültürel ve politik öneme sahiptir. Soru, bununla hangi durumun kastedildiğini kontrol etmeyi ve doğru cevabı bu seçeneklerden biri olarak kontrol etmeyi amaçlamaktadır."
       },
       "ru": {
-        "question": "Какая земля находится в Мекленбурге-Передней Померании?",
+        "question": "Какая из федеральных земель — Мекленбург-Передняя Померания?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -26959,7 +26959,7 @@
         "context": "مكلنبورغ-فوربومرن هي ولاية فيدرالية في شمال شرق ألمانيا. يحدها بحر البلطيق وتحيط بها ولايات شليسفيغ هولشتاين الفيدرالية وساكسونيا السفلى وبراندنبورغ وكذلك بولندا من الشرق. تشتهر بمناظرها الطبيعية الساحلية الخلابة والبحيرات والمدن التاريخية مثل روستوك وشفيرين. مكلنبورغ - بوميرانيا الغربية هي واحدة من 16 ولاية فيدرالية في ألمانيا ولها أهمية ثقافية وسياسية فريدة. يهدف السؤال إلى التحقق من الحالة المقصودة بهذا ، مع الإجابة الصحيحة كأحد هذه الخيارات."
       },
       "uk": {
-        "question": "До якої землі належить Мекленбург-Передня Померанія?",
+        "question": "Яка з федеральних земель — Мекленбург-Передня Померанія?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -27006,7 +27006,7 @@
         "context": "Aşağı Saksonya, kuzeybatı Almanya'da, tarihi ve kültürü ile tanınan bir eyalettir. Her devletin kimliğini ve geleneklerini simgeleyen benzersiz bir arması vardır. Aşağı Saksonya arması, genellikle \"Sakson atı\" olarak adlandırılan kırmızı bir arka plan üzerinde beyaz bir atı gösterir. Bu semboller bölgenin aidiyetini, ortak tarihi değerlerini temsil etmesi açısından önemlidir. Soru, Alman coğrafyası ve hanedanlık armaları bilgisi için önemli olan Aşağı Saksonya eyaleti ile doğru armayı birleştirmekle ilgilidir."
       },
       "ru": {
-        "question": "Какой герб принадлежит государству Нижняя Саксония?",
+        "question": "Какой герб принадлежит федеральной земле Нижняя Саксония?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -27503,7 +27503,7 @@
         "context": "Aşağı Saksonya, Almanya'da ülkenin kuzeybatısında yer alan federal bir eyalettir. Kuzey Denizi ile sınır komşusudur ve eyalet başkenti olarak Hannover gibi şehirlere sahiptir. Aşağı Saksonya, kırsal bölgeleri, sanayisi ve tarımı ile tanınır. Yüzölçümü bakımından Almanya'nın en büyük ikinci eyaletidir. Tarihsel olarak, Aşağı Saksonya, komşu federal eyaletlerle kültürel ve bölgesel özellikleri paylaşır. Bu bilgiler ışığında, Almanya'nın federal eyaletlerinin coğrafi veya politik bir anlayışı olabilecek Aşağı Saksonya eyaletinin hangi olduğu sorulmaktadır."
       },
       "ru": {
-        "question": "Какая земля находится в Нижней Саксонии?",
+        "question": "Какая из федеральных земель — Нижняя Саксония?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -27527,7 +27527,7 @@
         "context": "سكسونيا السفلى هي ولاية فيدرالية في ألمانيا تقع في شمال غرب البلاد. تقع على حدود بحر الشمال ولديها مدن مثل هانوفر كعاصمة للولاية. تشتهر ولاية سكسونيا السفلى بمناطقها الريفية والصناعة والزراعة. إنها ثاني أكبر ولاية في ألمانيا من حيث المساحة. تاريخيا ، تشترك ولاية سكسونيا السفلى في الخصائص الثقافية والإقليمية مع الولايات الفيدرالية المجاورة. في ضوء هذه المعلومات ، يسأل عن ولاية سكسونيا السفلى ، والتي يمكن أن تكون فهما جغرافيا أو سياسيا للولايات الفيدرالية في ألمانيا."
       },
       "uk": {
-        "question": "До якої землі належить Нижня Саксонія?",
+        "question": "Яка з федеральних земель — Нижня Саксонія?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -28213,7 +28213,7 @@
         "context": "Kuzey Ren-Vestfalya, Almanya'nın 16 federal eyaletinden biridir. Ülkenin batısında yer alır ve yoğun nüfusu ve Ruhr bölgesi gibi sanayi merkezleri ile tanınır. Eyalet başkenti Düsseldorf, Köln ise en büyük şehirlerden biridir. Kuzey Ren-Vestfalya, bir sanayi ve kent merkezi olarak tarihinden kaynaklanan çeşitli kültür ve geleneklere sahiptir. Alman siyasetinde ve iş dünyasında çok önemli bir rol oynuyor ve bu da onu, konumu ve önemi eğitim testlerinde ve sorularında sıklıkla tanınan önemli bir devlet haline getiriyor."
       },
       "ru": {
-        "question": "Какая земля находится в Северном Рейне-Вестфалии?",
+        "question": "Какая из федеральных земель — Северный Рейн-Вестфалия?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -28237,7 +28237,7 @@
         "context": "شمال الراين وستفاليا هي واحدة من 16 ولاية فيدرالية في ألمانيا. تقع في غرب البلاد وتشتهر بكثافة سكانها ومراكزها الصناعية مثل منطقة الرور. عاصمة الولاية هي دوسلدورف ، بينما كولونيا هي واحدة من أكبر المدن. تتمتع شمال الراين وستفاليا بمجموعة متنوعة من الثقافات والتقاليد التي تنبع من تاريخها كمركز صناعي وحضري. تلعب دورا حاسما في السياسة والأعمال الألمانية ، مما يجعلها دولة مهمة غالبا ما يتم التعرف على موقعها وأهميتها في الاختبارات والأسئلة التعليمية."
       },
       "uk": {
-        "question": "Яка земля Північний Рейн-Вестфалія?",
+        "question": "Яка з федеральних земель — Північний Рейн-Вестфалія?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -28923,7 +28923,7 @@
         "context": "Rheinland-Pfalz, Almanya'nın batısında federal bir eyalettir. Kuzey Ren-Vestfalya, Hessen, Baden-Württemberg'in yanı sıra Fransa'nın Alsace bölgesi ve Lüksemburg'un başkenti ile sınır komşusudur. Mainz, Rheinland-Pfalz'ın eyalet başkentidir. Eyalet, şarap bölgeleri, özellikle Moselle ve Hunsrück ve Eifel dağları da dahil olmak üzere doğal güzelliği ile tanınır. Rheinland-Pfalz, Almanya'nın 16 eyaletinden biridir ve Alman siyasetinde ve iş dünyasında önemli bir rol oynar ve bu da onu ulus yapısının önemli bir parçası haline getirir."
       },
       "ru": {
-        "question": "К какой земле относится Рейнланд-Пфальц?",
+        "question": "Какая из федеральных земель — Рейнланд-Пфальц?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -28947,7 +28947,7 @@
         "context": "راينلاند بالاتينات هي ولاية فيدرالية في غرب ألمانيا. يحدها شمال الراين وستفاليا وهسن وبادن فورتمبيرغ ، بالإضافة إلى منطقة الألزاس الفرنسية وعاصمة لوكسمبورغ. ماينز هي عاصمة ولاية راينلاند بالاتينات. تشتهر الولاية بمناطق النبيذ الخاصة بها ، وخاصة منطقة موزيل ، وجمالها الخلاب ، بما في ذلك جبال هونسروك وإيفل. راينلاند بالاتينات هي واحدة من 16 ولاية ألمانية وتلعب دورا مهما في السياسة والأعمال الألمانية ، مما يجعلها جزءا مهما من هيكل الأمة."
       },
       "uk": {
-        "question": "Яка земля Рейнланд-Пфальц?",
+        "question": "Яка з федеральних земель — Рейнланд-Пфальц?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -29160,7 +29160,7 @@
         "context": "سارلاند هي ولاية فيدرالية صغيرة في جنوب غرب ألمانيا ، على الحدود مع فرنسا ولوكسمبورغ. لها تاريخ حافل بالأحداث وكانت تحت الإدارة الفرنسية في أوقات مختلفة. يمثل شعار النبالة في سارلاند هذه المنطقة ذات الأهمية التاريخية والثقافية ويحتوي على رموز للمناطق التي كان لها تأثير قوي على البلاد: لورين وناسو وساربروكين والجزء الفرنسي صليب فلاندرز. تعد معرفة شعار النبالة أمرا مهما لفهم السياقات الثقافية والسياسية وتحديد شعار النبالة المناسب في الاختيار."
       },
       "uk": {
-        "question": "Який герб належить державі Саар?",
+        "question": "Який герб належить федеральній землі Саар?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -29633,7 +29633,7 @@
         "context": "Saarland, Almanya'daki on altı federal eyaletten biridir. Ülkenin güneybatısında yer alır ve Fransa ile sınır komşusudur. Tarihsel olarak, Saarland, yoğun endüstriyel kömür ve çelik üretimine sahip bir alandı. Küçük boyutuna rağmen, zengin bir kültürel ve politik tarihe sahiptir ve Fransız etkileri ile bilinir. Bu soru, Almanya'nın idari bölünmesi hakkındaki bilgileri test etmek için coğrafi veya siyasi bir sınavda ortaya çıkabilir. Saarland, Almanya'nın en küçük eyaletidir ve bu tür sınav sorularında önemli bir faktördür."
       },
       "ru": {
-        "question": "Какая федеральная земля является Сааром?",
+        "question": "Какая из федеральных земель — Саар?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -29657,7 +29657,7 @@
         "context": "سارلاند هي واحدة من ست عشرة ولاية فيدرالية في ألمانيا. تقع في جنوب غرب البلاد وتحدها فرنسا. تاريخيا ، كانت سارلاند منطقة ذات إنتاج صناعي واسع النطاق للفحم والصلب. على الرغم من صغر حجمها ، إلا أنها تتمتع بتاريخ ثقافي وسياسي غني وتشتهر بتأثيراتها الفرنسية. يمكن أن يظهر هذا السؤال في اختبار جغرافي أو سياسي لاختبار المعرفة بالتقسيم الإداري لألمانيا. سارلاند هي أصغر ولاية في ألمانيا ، وهي عامل مهم في أسئلة الاختبار هذه."
       },
       "uk": {
-        "question": "Якою федеральною землею є Саар?",
+        "question": "Яка з федеральних земель — Саар?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -30343,7 +30343,7 @@
         "context": "Saksonya-Anhalt, Almanya'nın Orta Almanya bölgesinde bir Alman eyaletidir. İlin komşuları Aşağı Saksonya, Brandenburg, Saksonya ve Thüringen'dir. Eyalet başkenti Magdeburg'dur. Saksonya-Anhalt, Bauhaus şehri Dessau ve Lutherstadt Wittenberg gibi önemli kültürel ve tarihi yerlere sahiptir. Manzarası Harz Dağları ve verimli ovalar ile karakterizedir. Tarihsel olarak, Alman Reform ve sanayileşmesinin merkezidir. Almanya'da toplam 16 federal eyalet vardır ve Saksonya-Anhalt bunlardan biridir. Araştırma kurumları ve üniversiteleri ile tanınır."
       },
       "ru": {
-        "question": "Какая федеральная земля Саксония-Анхальт?",
+        "question": "Какая из федеральных земель — Саксония-Анхальт?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -30367,7 +30367,7 @@
         "context": "ساكسونيا أنهالت هي ولاية ألمانية في منطقة ألمانيا الوسطى. يحدها ولاية سكسونيا السفلى وبراندنبورغ وساكسونيا وتورينجيا. عاصمة الولاية هي ماغديبورغ. يوجد في ساكسونيا أنهالت مواقع ثقافية وتاريخية مهمة ، بما في ذلك مدينة باوهاوس ديساو ولوثرشتات فيتنبرغ. تتميز المناظر الطبيعية بجبال هارز والسهول الخصبة. تاريخيا ، هو مركز الإصلاح والتصنيع الألماني. هناك ما مجموعه 16 ولاية فيدرالية في ألمانيا ، وساكسونيا أنهالت هي واحدة منها. تشتهر بمؤسساتها البحثية وجامعاتها."
       },
       "uk": {
-        "question": "Якою федеральною землею є земля Саксонія-Ангальт?",
+        "question": "Яка з федеральних земель — Саксонія-Ангальт?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -31053,7 +31053,7 @@
         "context": "Saksonya, kültürel önemi ve tarihi ile tanınan Almanya'daki 16 federal eyaletten biridir. Ülkenin doğusunda yer alır ve Polonya ve Çek Cumhuriyeti ile sınır komşusudur. Eyalet başkenti Dresden'dir ve Leipzig en büyük şehirlerden biridir. Saksonya, Ore Dağları ve Sakson İsviçre de dahil olmak üzere pitoresk manzaralarıyla tanınır. Ekonomik olarak, makine mühendisliği ve otomotiv endüstrisi gibi güçlü endüstriler ile önemli bir rol oynamaktadır. Haritada Saksonya 4 numarası ile işaretlenmiştir. Bu nedenle doğru cevap \"d: 4\"."
       },
       "ru": {
-        "question": "Какая федеральная земля является Саксонией?",
+        "question": "Какая из федеральных земель — Саксония?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -31077,7 +31077,7 @@
         "context": "ساكسونيا هي واحدة من 16 ولاية فيدرالية في ألمانيا ، تشتهر بأهميتها الثقافية وتاريخها. تقع في شرق البلاد وتحدها بولندا وجمهورية التشيك. عاصمة الولاية هي دريسدن ، ولايبزيغ هي واحدة من أكبر المدن. تشتهر ساكسونيا بمناظرها الطبيعية الخلابة ، بما في ذلك جبال أور وسويسرا. من الناحية الاقتصادية ، تلعب دورا مهما مع الصناعات القوية مثل الهندسة الميكانيكية وصناعة السيارات. على الخريطة، تحمل ساكسونيا الرقم 4. لذلك، فإن الإجابة الصحيحة هي \"d: 4\"."
       },
       "uk": {
-        "question": "До якої федеральної землі належить Саксонія?",
+        "question": "Яка з федеральних земель — Саксонія?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -31763,7 +31763,7 @@
         "context": "Schleswig-Holstein, Almanya'nın 16 federal eyaletinden birisidir. Ülkenin kuzeyinde yer alır ve Danimarka ile sınır komşusudur. Kuzey Denizi ve Baltık Denizi kıyıları ile tanınan, zengin bir denizcilik geçmişine ve denizcilik ve balıkçılıkla güçlü bir bağlantıya sahiptir. Eyalet başkenti, dünyanın en büyük yelken etkinliklerinden biri olan Kiel Haftası'nın önemli bir limanı ve yeri olan Kiel'dir. Schleswig-Holstein, birçok tarihi şehri ve geleneksel etkinliği ile Alman kültüründe önemli bir rol oynamaktadır."
       },
       "ru": {
-        "question": "Какая федеральная земля является землей Шлезвиг-Гольштейн?",
+        "question": "Какая из федеральных земель — Шлезвиг-Гольштейн?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -31787,7 +31787,7 @@
         "context": "شليسفيغ هولشتاين هي واحدة من 16 ولاية فيدرالية في ألمانيا. تقع في شمال البلاد وتحدها الدنمارك. تشتهر بسواحلها على بحر الشمال وبحر البلطيق ، ولها تاريخ بحري غني وصلة قوية بالملاحة البحرية وصيد الأسماك. عاصمة الولاية هي كيل ، وهي ميناء مهم وموقع لأسبوع كيل ، وهو أحد أكبر أحداث الإبحار في العالم. تلعب شليسفيغ هولشتاين دورا مهما في الثقافة الألمانية ، مع العديد من المدن التاريخية والأحداث التقليدية."
       },
       "uk": {
-        "question": "Якою федеральною землею є земля Шлезвіг-Гольштейн?",
+        "question": "Яка з федеральних земель — Шлезвіг-Гольштейн?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -32473,7 +32473,7 @@
         "context": "Thüringen, Almanya'nın 16 federal eyaletinden biridir. Ülkenin merkezinde yer alır ve pitoresk manzaraları ve Erfurt ve Weimar gibi tarihi şehirleri ile tanınır. Thüringen, Hessen, Bavyera, Saksonya, Aşağı Saksonya ve Saksonya-Anhalt dahil olmak üzere diğer birçok federal eyalet ile sınır komşusudur. Zengin bir kültürel tarihe ve birçok turistik yere sahip olan Thüringen, hem doğal güzellikler hem de kültürel deneyimler sunuyor. Soru, bu devletin Almanya içindeki coğrafi konumunu ve önemini anlamayı amaçlamaktadır."
       },
       "ru": {
-        "question": "Какая земля находится в Тюрингии?",
+        "question": "Какая из федеральных земель — Тюрингия?",
         "a": "1",
         "b": "2",
         "c": "3",
@@ -32497,7 +32497,7 @@
         "context": "تورينغن هي واحدة من 16 ولاية فيدرالية في ألمانيا. تقع في وسط البلاد وتشتهر بمناظرها الطبيعية الخلابة ومدنها التاريخية مثل إرفورت وفايمار. تقع تورينغن على حدود العديد من الولايات الفيدرالية الأخرى ، بما في ذلك هسن وبافاريا وساكسونيا السفلى وساكسونيا أنهالت. مع تاريخ ثقافي غني والعديد من المعالم السياحية ، تقدم تورينغن الجمال الطبيعي والتجارب الثقافية. يهدف السؤال إلى فهم الموقع الجغرافي لهذه الدولة وأهميتها داخل ألمانيا."
       },
       "uk": {
-        "question": "До якої держави належить Тюрингія?",
+        "question": "Яка з федеральних земель — Тюрингія?",
         "a": "1",
         "b": "2",
         "c": "3",
