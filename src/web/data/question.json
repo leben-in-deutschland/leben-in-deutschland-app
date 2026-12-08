@@ -10180,7 +10180,7 @@
       },
       "ru": {
         "question": "Кто не может быть избран непосредственно в качестве гражданина в Германии?",
-        "a": "Депутат Государственного Парламента",
+        "a": "Депутаты земельного парламента",
         "b": "Депутаты Европейского парламента",
         "c": "Федеральный президент",
         "d": "Депутаты Бундестага",
@@ -10204,7 +10204,7 @@
       },
       "uk": {
         "question": "Хто не може бути обраний безпосередньо громадянином Німеччини?",
-        "a": "Член парламенту штату",
+        "a": "Депутати земельного парламенту",
         "b": "Депутати Європейського парламенту",
         "c": "Федеральний президент",
         "d": "Депутати Бундестагу",
@@ -21610,7 +21610,7 @@
         "context": "Baden-Württemberg, zengin tarihi ve kültürü ile tanınan bir Alman eyaletidir. Her devletin, genellikle kimliğini ve tarihi geçmişini temsil eden kendi bayrağı vardır. Baden-Württemberg eyalet bayrağı, bölgenin yanı sıra eski yöneticilerinin renklerini ve sembollerini de yansıtıyor. Devlet bayrağının renklerini bilmek, bu federal devletin siyasi ve kültürel kimliğini anlamak için önemlidir. Tarihsel olarak, armalar ve bayraklar, Almanya'nın bölgesel tarihinin ve federal yapısının görselleştirilmesinde merkezi bir rol oynamaktadır."
       },
       "ru": {
-        "question": "Каких цветов имеет государственный флаг Баден-Вюртемберга?",
+        "question": "Каких цветов имеет флаг Баден-Вюртемберга?",
         "a": "сине-бело-красный",
         "b": "черно-золотой",
         "c": "бело-голубой",
@@ -21634,7 +21634,7 @@
         "context": "بادن فورتمبيرغ هي دولة ألمانية معروفة بتاريخها وثقافتها الغنية. لكل دولة علمها الخاص ، والذي غالبا ما يمثل هويتها وخلفيتها التاريخية. يعكس علم ولاية بادن فورتمبيرغ ألوان ورموز المنطقة وكذلك حكامها السابقين. تعد معرفة ألوان علم الولاية أمرا مهما لفهم الهوية السياسية والثقافية لهذه الدولة الفيدرالية. تاريخيا ، تلعب شعارات النبالة والأعلام دورا مركزيا في تصور التاريخ الإقليمي لألمانيا والهيكل الفيدرالي."
       },
       "uk": {
-        "question": "Які кольори має державний прапор землі Баден-Вюртемберг?",
+        "question": "Які кольори має прапор землі Баден-Вюртемберг?",
         "a": "синьо-біло-червоний",
         "b": "чорно-золотий",
         "c": "біло-блакитний",
@@ -21676,7 +21676,7 @@
         "question": "Baden-Württemberg'deki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Belediye Asayiş Bürosunda",
         "b": "Tüketici Danışma Merkezi'nde",
-        "c": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "c": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "d": "Kiliselerde",
         "context": "Alman eğitim sisteminde, vatandaşları siyasi meseleler hakkında bilgilendirmek ve onları onlara daha da yakınlaştırmak için özel olarak orada bulunan kurumlar var. Baden-Württemberg'de, Devlet Yurttaşlık Eğitimi Ajansı merkezi bir kurum olarak hizmet vermektedir. Halk arasında siyasi ilgiyi ve anlayışı teşvik etmek için kapsamlı materyaller, etkinlikler ve programlar sunar. Bu görev, başka öncelikleri olduğu için kamu düzeni dairesi, dini kuruluşlar veya tüketici merkezleri gibi yerel makamlar tarafından üstlenilmez. Bu nedenle, siyasi eğitim için doğru irtibat noktasını bilmek önemlidir."
       },
@@ -21684,7 +21684,7 @@
         "question": "Где можно узнать о политических темах в Баден-Вюртемберге?",
         "a": "в Управлении общественного порядка муниципалитета",
         "b": "в Центре защиты прав потребителей",
-        "c": "в Государственном агентстве по гражданскому образованию",
+        "c": "в Земельном агентстве по гражданскому образованию",
         "d": "в церквях",
         "context": "В системе образования Германии есть учреждения, которые специально призваны информировать граждан о политических проблемах и приближать их к ним. В земле Баден-Вюртемберг центральным учреждением является Государственное агентство по гражданскому образованию. Он предлагает обширные материалы, мероприятия и программы для продвижения политического интереса и взаимопонимания среди населения. Эту задачу не берут на себя местные органы власти, такие как управление общественного порядка, религиозные организации или центры защиты прав потребителей, поскольку у них другие приоритеты. Поэтому важно знать правильный контактный пункт для политического образования."
       },
@@ -21708,7 +21708,7 @@
         "question": "Де можна дізнатися на політичні теми в Баден-Вюртемберзі?",
         "a": "в управлінні охорони громадського порядку муніципалітету",
         "b": "у Центрі консультування споживачів",
-        "c": "у Державному агентстві громадянської освіти",
+        "c": "у Земельному агентстві громадянської освіти",
         "d": "при церквах",
         "context": "У німецькій системі освіти є установи, які спеціально існують для того, щоб інформувати громадян про політичні питання та наближати їх до них. У землі Баден-Вюртемберг центральним закладом є Державне агентство громадянської освіти. Він пропонує широкі матеріали, заходи та програми для сприяння політичному інтересу та взаєморозумінню серед населення. Це завдання не беруть на себе місцеві органи влади, такі як управління охорони громадського порядку, релігійні організації чи центри захисту прав споживачів, оскільки вони мають інші пріоритети. Тому важливо знати правильний контактний пункт для отримання політичної освіти."
       },
@@ -22320,7 +22320,7 @@
         "context": "Almanya'nın güneyinde bir eyalet olan Bavyera, bölgesel kimliğin sembolü olan kendi devlet bayrağına sahiptir. Bu bayrak, karakteristik renkleri ve elmas deseni ile bilinir. Bayrağın renkleri geleneksel Bavyera kültürünü ve tarihini yansıtıyor. Başlangıçta, desenin kökeni, önemli bir soylu aile olan Wittelsbach'ların armalarına dayanmaktadır. Soru, Alman toplumunda yaygın olarak kullanılan ve iyi bilinen Bavyera devlet bayrağının doğru renklerini belirlemeyi amaçlamaktadır."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Баварии?",
+        "question": "Какие цвета имеет флаг Баварии?",
         "a": "сине-бело-красный",
         "b": "бело-голубой",
         "c": "зелено-бело-красный",
@@ -22344,7 +22344,7 @@
         "context": "بافاريا ، وهي ولاية تقع في جنوب ألمانيا ، لها علم الدولة الخاص بها ، وهو رمز للهوية الإقليمية. يعرف هذا العلم بألوانه المميزة ونمطه الماسي. تعكس ألوان العلم الثقافة والتاريخ البافاري التقليديين. في الأصل ، يعود أصل النمط إلى شعارات النبالة لآل فيتلسباخ (Wittelsbacher) ، وهي عائلة نبيلة مهمة. يهدف السؤال إلى تحديد الألوان الصحيحة لعلم ولاية بافاريا ، والتي تستخدم على نطاق واسع ومعروفة جيدا في المجتمع الألماني."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Баварії?",
+        "question": "Які кольори має прапор Баварії?",
         "a": "синьо-біло-червоний",
         "b": "біло-блакитний",
         "c": "зелено-біло-червоний",
@@ -22385,7 +22385,7 @@
       "tr": {
         "question": "Bavyera'daki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Belediye Asayiş Bürosunda",
-        "b": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "b": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "c": "Tüketici Danışma Merkezi'nde",
         "d": "Kiliselerde",
         "context": "Bavyera'da siyasi konular hakkında bilgi edinmek için çeşitli irtibat noktaları vardır. Merkezi bir kurum, siyasi konularda kapsamlı eğitim teklifleri ve materyalleri sağlayan Devlet Sivil Eğitim Ajansı'dır. Kiliseler ve tüketici danışma merkezleri de sosyal açıdan ilgili bilgiler sunarken, kamu düzeni ofisi idari konulardan birincil derecede sorumludur. Devlet Yurttaşlık Eğitimi Ajansı, özellikle yurttaşlık eğitimine odaklanır ve siyasi süreçlerin ve konuların anlaşılmasını derinleştiren seminerler, yayınlar ve etkinlikler sunar."
@@ -22393,7 +22393,7 @@
       "ru": {
         "question": "Где можно узнать о политических проблемах в Баварии?",
         "a": "в Управлении общественного порядка муниципалитета",
-        "b": "в Государственном агентстве по гражданскому образованию",
+        "b": "в Земельном агентстве по гражданскому образованию",
         "c": "в Центре защиты прав потребителей",
         "d": "в церквях",
         "context": "В Баварии есть различные контактные пункты, где можно узнать о политических темах. Центральным учреждением является Государственное агентство по гражданскому образованию, которое предоставляет комплексные образовательные предложения и материалы на политическую тематику. В то время как церкви и центры защиты прав потребителей также предлагают социально значимую информацию, административные вопросы в первую очередь несет бюро общественного порядка. Государственное агентство по гражданскому образованию уделяет особое внимание гражданскому образованию и предлагает семинары, публикации и мероприятия, которые углубляют понимание политических процессов и тем."
@@ -22417,7 +22417,7 @@
       "uk": {
         "question": "Де можна дізнатися про політичні питання в Баварії?",
         "a": "в управлінні охорони громадського порядку муніципалітету",
-        "b": "у Державному агентстві громадянської освіти",
+        "b": "у Земельному агентстві громадянської освіти",
         "c": "у Центрі консультування споживачів",
         "d": "при церквах",
         "context": "У Баварії є різні контактні пункти, де можна дізнатися на політичні теми. Центральним закладом є Державне агентство громадянської освіти, яке надає комплексні освітні пропозиції та матеріали на політичну тематику. У той час як церкви та консультаційні центри для споживачів також надають соціально значущу інформацію, управління охорони громадського порядку в основному відповідає за адміністративні питання. Державне агентство громадянської освіти фокусується саме на громадянській освіті та пропонує семінари, публікації та заходи, які поглиблюють розуміння політичних процесів та тем."
@@ -23022,7 +23022,7 @@
         "context": "Berlin, the capital of Germany, has its own national flag, which was introduced in 1990. The design of the flag reflects both the historical significance and the modern identity of the city. It plays an important role on official occasions and symbolizes Berlin's autonomy and pride. The national flag is an integral part of the city's cultural heritage and is often displayed at events and in public buildings. Knowledge of the colors of the flag is part of the general knowledge of the iconic symbols of the city and its history."
       },
       "tr": {
-        "question": "Berlin devlet bayrağının renkleri nelerdir?",
+        "question": "Berlin eyalet bayrağının renkleri nelerdir?",
         "a": "mavi-beyaz-kırmızı",
         "b": "beyaz-kırmızı",
         "c": "yeşil-beyaz-kırmızı",
@@ -23030,7 +23030,7 @@
         "context": "Almanya'nın başkenti Berlin, 1990 yılında tanıtılan kendi ulusal bayrağına sahiptir. Bayrağın tasarımı şehrin hem tarihi önemini hem de modern kimliğini yansıtıyor. Resmi durumlarda önemli bir rol oynar ve Berlin'in özerkliğini ve gururunu sembolize eder. Ulusal bayrak, şehrin kültürel mirasının ayrılmaz bir parçasıdır ve genellikle etkinliklerde ve kamu binalarında sergilenir. Bayrağın renkleri hakkında bilgi sahibi olmak, şehrin ikonik sembolleri ve tarihi hakkındaki genel bilginin bir parçasıdır."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Берлина?",
+        "question": "Какие цвета имеет флаг Берлина?",
         "a": "сине-бело-красный",
         "b": "бело-красный",
         "c": "зелено-бело-красный",
@@ -23046,7 +23046,7 @@
         "context": "Berlin, la capitale de l’Allemagne, a son propre drapeau national, qui a été introduit en 1990. Le design du drapeau reflète à la fois l’importance historique et l’identité moderne de la ville. Il joue un rôle important lors d’occasions officielles et symbolise l’autonomie et la fierté de Berlin. Le drapeau national fait partie intégrante du patrimoine culturel de la ville et est souvent déployé lors d’événements et dans les bâtiments publics. La connaissance des couleurs du drapeau fait partie de la connaissance générale des symboles emblématiques de la ville et de son histoire."
       },
       "ar": {
-        "question": "ما هي ألوان علم دولة برلين؟",
+        "question": "ما هي ألوان علم ولاية برلين؟",
         "a": "أزرق-أبيض-أحمر",
         "b": "أبيض-أحمر",
         "c": "أخضر-أبيض-أحمر",
@@ -23054,7 +23054,7 @@
         "context": "برلين ، عاصمة ألمانيا ، لها علمها الوطني الخاص ، والذي تم تقديمه في عام 1990. يعكس تصميم العلم كلا من الأهمية التاريخية والهوية الحديثة للمدينة. يلعب دورا مهما في المناسبات الرسمية ويرمز إلى استقلالية برلين وفخرها. يعد العلم الوطني جزءا لا يتجزأ من التراث الثقافي للمدينة وغالبا ما يتم عرضه في المناسبات والمباني العامة. تعد معرفة ألوان العلم جزءا من المعرفة العامة بالرموز الأيقونية للمدينة وتاريخها."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Берліна?",
+        "question": "Які кольори має прапор Берліна?",
         "a": "синьо-біло-червоний",
         "b": "біло-червоний",
         "c": "зелено-біло-червоний",
@@ -23097,7 +23097,7 @@
         "a": "Belediye Asayiş Bürosunda",
         "b": "Kiliselerde",
         "c": "Tüketici Danışma Merkezi'nde",
-        "d": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "d": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "context": "Berlin'de siyasi konular hakkında bilgi edinmenin çeşitli yolları vardır. Devlet Yurttaşlık Eğitimi Ajansı, vatandaşların siyasi anlayışlarını geliştirmeleri için özel programlar ve materyaller sunmaktadır. Güncel siyasi konular için güvenilir bir kaynaktır. Asayiş ofisi ve kiliselerin siyasi eğitimle doğrudan bir bağlantısı yoktur. Tüketici Danışma Merkezi, tüketicinin korunması ve bilgilendirilmesine odaklanmaktadır, ancak kapsamlı bir siyasi eğitim sunmamaktadır. Bu nedenle, Devlet Yurttaşlık Eğitimi Ajansı, siyasi konularda sağlam temellere dayanan bilgiler için en iyi seçenektir."
       },
       "ru": {
@@ -23105,7 +23105,7 @@
         "a": "в Управлении общественного порядка муниципалитета",
         "b": "в церквях",
         "c": "в Центре защиты прав потребителей",
-        "d": "в Государственном агентстве по гражданскому образованию",
+        "d": "в Земельном агентстве по гражданскому образованию",
         "context": "В Берлине существуют различные способы узнать о политических темах. Государственное агентство по гражданскому образованию предлагает специальные программы и материалы для граждан, способствующие их политическому пониманию. Это надежный источник информации о текущих политических проблемах. Управление общественного порядка и церкви не имеют прямого отношения к политическому образованию. Центр защиты прав потребителей занимается защитой прав потребителей и информированием, но не предлагает всестороннего политического образования. Поэтому Государственное агентство гражданского образования является оптимальным вариантом для обоснованной информации на политические темы."
       },
       "fr": {
@@ -23129,7 +23129,7 @@
         "a": "в управлінні охорони громадського порядку муніципалітету",
         "b": "при церквах",
         "c": "у Центрі консультування споживачів",
-        "d": "у Державному агентстві громадянської освіти",
+        "d": "у Земельному агентстві громадянської освіти",
         "context": "У Берліні є різні способи дізнатися про політичні теми. Державне агентство громадянської освіти пропонує громадянам конкретні програми та матеріали для сприяння їхньому політичному порозумінню. Це надійне джерело з актуальних політичних питань. Управління громадського порядку і церкви не мають прямого відношення до політичної освіти. Консультаційний центр для споживачів зосереджується на захисті прав споживачів та інформації, але не пропонує всебічної політичної освіти. Тому Державне агентство громадянської освіти – це найкращий варіант для отримання обґрунтованої інформації на політичні теми."
       },
       "hi": {
@@ -23740,7 +23740,7 @@
         "context": "Federal bir devletin bayrağı genellikle tarihini ve kültürel kimliğini temsil eder. Almanya'nın kuzeydoğusunda bir eyalet olan Brandenburg, bu kimliği yansıtmak için belirli renkleri içeren resmi bir devlet bayrağına sahiptir. Bir ülke bayrağının renklerini bilmek, yerel gururu ve bölgesel sembolizmi anlamak için önemlidir. Brandenburg söz konusu olduğunda, bu aynı zamanda renk seçimini şekillendiren tarihi veya bölgesel etkiler hakkında da bilgi sağlayabilir. Sorunun doğru cevabı, Brandenburg'un ikonik kimliğinin anlaşıldığını gösteriyor."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Бранденбурга?",
+        "question": "Какие цвета имеет флаг Бранденбурга?",
         "a": "сине-бело-красный",
         "b": "красно-белый",
         "c": "зелено-бело-красный",
@@ -23764,7 +23764,7 @@
         "context": "غالبا ما يمثل علم الدولة الفيدرالية تاريخها وهويتها الثقافية. براندنبورغ ، وهي ولاية في شمال شرق ألمانيا ، لديها علم رسمي للدولة يتضمن ألوانا معينة تعكس تلك الهوية. تعد معرفة ألوان علم البلد أمرا مهما لفهم الفخر المحلي والرمزية الإقليمية. في حالة براندنبورغ ، يمكن أن يوفر هذا أيضا معلومات حول التأثيرات التاريخية أو الإقليمية التي شكلت اختيار اللون. تظهر الإجابة الصحيحة على السؤال فهما لهوية براندنبورغ الشهيرة."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Бранденбурга?",
+        "question": "Які кольори має прапор Бранденбурга?",
         "a": "синьо-біло-червоний",
         "b": "червоно-білий",
         "c": "зелено-біло-червоний",
@@ -23806,7 +23806,7 @@
         "question": "Brandenburg'daki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Kiliselerde",
         "b": "Belediye Asayiş Bürosunda",
-        "c": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "c": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "d": "Tüketici Danışma Merkezi'nde",
         "context": "Brandenburg'da siyasi konularda bilgi veren çeşitli kurumlar vardır. Devlet Yurttaşlık Eğitimi Ajansı, vatandaşları siyasi süreçler, demokrasi ve sosyal gelişmeler hakkında bilgilendirmek ve eğitmek için özel olarak tasarlanmıştır. Buna karşılık, belediyenin asayiş ofisi esas olarak idare ve yerel düzene odaklanırken, tüketici danışma merkezi tüketicinin korunması ve tavsiyesine odaklanmaktadır. Kiliseler tartışma için bir platform sağlayabilir, ancak birincil siyasi eğitim kaynağı değildirler. Devlet Sivil Eğitim Ajansı, hedefe yönelik eğitim teklifleri ve materyalleri sunar."
       },
@@ -23814,7 +23814,7 @@
         "question": "Где можно узнать о политических темах в Бранденбурге?",
         "a": "в церквях",
         "b": "в Управлении общественного порядка муниципалитета",
-        "c": "в Государственном агентстве по гражданскому образованию",
+        "c": "в Земельном агентстве по гражданскому образованию",
         "d": "в Центре защиты прав потребителей",
         "context": "В Бранденбурге есть различные учреждения, которые предоставляют информацию на политическую тематику. Государственное агентство по гражданскому образованию специально создано для информирования и просвещения граждан о политических процессах, демократии и социальном развитии. В отличие от этого, муниципальное управление общественного порядка занимается в основном администрированием и местным правопорядком, а центр защиты прав потребителей – защитой прав потребителей и консультированием. Церкви могут стать платформой для дискуссий, но они не являются основным источником политического образования. Государственное агентство по гражданскому образованию предлагает целевые образовательные предложения и материалы."
       },
@@ -23838,7 +23838,7 @@
         "question": "Де можна дізнатися про політичні теми в Бранденбурзі?",
         "a": "при церквах",
         "b": "в управлінні охорони громадського порядку муніципалітету",
-        "c": "у Державному агентстві громадянської освіти",
+        "c": "у Земельному агентстві громадянської освіти",
         "d": "у Центрі консультування споживачів",
         "context": "У Бранденбурзі є різні установи, які надають інформацію на політичні теми. Державне агентство громадянської освіти спеціально створене для інформування та просвіти громадян про політичні процеси, демократію та суспільний розвиток. На противагу цьому, управління громадського порядку муніципалітету зосереджується переважно на адміністрації та місцевому порядку, тоді як консультаційний центр для споживачів зосереджується на захисті прав споживачів та консультаціях. Церкви можуть стати платформою для дискусій, але вони не є основним джерелом політичної освіти. Державне агентство громадянської освіти пропонує цільові освітні пропозиції та матеріали."
       },
@@ -24442,7 +24442,7 @@
         "context": "Bremen is a federal state and a city in the north of Germany. Like other German states, Bremen has its own state flag, which represents the identity and history of the region. These flags are often characterized by traditional or historical colors. The question refers to choosing the correct colors of the state flag of Bremen from several options. There are four possible answers, which reflect typical colors of other flags in the region. The correct selection can help to expand knowledge about the German national flags and their symbolic colors."
       },
       "tr": {
-        "question": "Bremen devlet bayrağı hangi renklerdir?",
+        "question": "Bremen eyalet bayrağı hangi renklerdir?",
         "a": "mavi-beyaz-kırmızı",
         "b": "kırmızı-beyaz",
         "c": "yeşil-beyaz-kırmızı",
@@ -24450,7 +24450,7 @@
         "context": "Bremen, Almanya'nın kuzeyinde federal bir eyalet ve bir şehirdir. Diğer Alman devletleri gibi, Bremen'in de bölgenin kimliğini ve tarihini temsil eden kendi devlet bayrağı vardır. Bu bayraklar genellikle geleneksel veya tarihi renklerle karakterize edilir. Soru, Bremen devlet bayrağının doğru renklerini çeşitli seçenekler arasından seçmekle ilgilidir. Bölgedeki diğer bayrakların tipik renklerini yansıtan dört olası cevap vardır. Doğru seçim, Alman ulusal bayrakları ve sembolik renkleri hakkındaki bilgilerin genişletilmesine yardımcı olabilir."
       },
       "ru": {
-        "question": "Какого цвета государственный флаг Бремена?",
+        "question": "Какого цвета флаг Бремена?",
         "a": "сине-бело-красный",
         "b": "красно-белый",
         "c": "зелено-бело-красный",
@@ -24474,7 +24474,7 @@
         "context": "بريمن هي ولاية فيدرالية ومدينة في شمال ألمانيا. مثل الولايات الألمانية الأخرى ، تمتلك بريمن علم الدولة الخاص بها ، والذي يمثل هوية المنطقة وتاريخها. غالبا ما تتميز هذه الأعلام بألوان تقليدية أو تاريخية. يشير السؤال إلى اختيار الألوان الصحيحة لعلم ولاية بريمن من عدة خيارات. هناك أربع إجابات محتملة ، والتي تعكس الألوان النموذجية للأعلام الأخرى في المنطقة. يمكن أن يساعد الاختيار الصحيح في توسيع المعرفة حول الأعلام الوطنية الألمانية وألوانها الرمزية."
       },
       "uk": {
-        "question": "Яких кольорів державний прапор Бремена?",
+        "question": "Яких кольорів прапор Бремена?",
         "a": "синьо-біло-червоний",
         "b": "червоно-білий",
         "c": "зелено-біло-червоний",
@@ -24515,7 +24515,7 @@
       "tr": {
         "question": "Bremen'deki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Belediye Asayiş Bürosunda",
-        "b": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "b": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "c": "Kiliselerde",
         "d": "Tüketici Danışma Merkezi'nde",
         "context": "Bremen'de siyasi konular hakkında bilgi edinmek için çeşitli irtibat noktaları vardır. Devlet Yurttaşlık Eğitimi Ajansı, siyasi konular ve gelişmeler hakkında kapsamlı bilgi ve eğitim teklifleri sunmaktadır. Alternatif olarak, kiliseler sosyal söylem yerleri olarak görülebilir. Tüketici danışma merkezi ise daha çok tüketici hakları ve bilgilendirmeye odaklanmaktadır. Belediyenin asayiş ofisi idari konulardan sorumludur ve herhangi bir doğrudan siyasi eğitim sunmaz. Bu nedenle, Devlet Yurttaşlık Eğitimi Ajansı, Bremen'deki siyaset hakkında sağlam temellere dayanan bilgiler için merkezi bir irtibat noktasıdır."
@@ -24523,7 +24523,7 @@
       "ru": {
         "question": "Где можно узнать о политических темах в Бремене?",
         "a": "в Управлении общественного порядка муниципалитета",
-        "b": "в Государственном агентстве по гражданскому образованию",
+        "b": "в Земельном агентстве по гражданскому образованию",
         "c": "в церквях",
         "d": "в Центре защиты прав потребителей",
         "context": "В Бремене есть несколько контактных пунктов, где можно узнать о политических темах. Государственное агентство по гражданскому образованию предлагает всестороннюю информацию и образовательные предложения по политическим вопросам и событиям. С другой стороны, церкви можно рассматривать как места социального дискурса. В свою очередь, центр защиты прав потребителей уделяет больше внимания правам потребителей и информации. Управление общественного порядка муниципалитета отвечает за административные вопросы и не предлагает никакого прямого политического образования. Таким образом, Государственное агентство гражданского образования является центральным контактным лицом для получения обоснованной информации о политике в Бремене."
@@ -24547,7 +24547,7 @@
       "uk": {
         "question": "Де можна дізнатися про політичні теми в Бремені?",
         "a": "в управлінні охорони громадського порядку муніципалітету",
-        "b": "у Державному агентстві громадянської освіти",
+        "b": "у Земельному агентстві громадянської освіти",
         "c": "при церквах",
         "d": "у Центрі консультування споживачів",
         "context": "У Бремені є кілька контактних пунктів, де можна дізнатися на політичні теми. Державне агентство громадянської освіти пропонує всебічну інформацію та освітні пропозиції з політичних питань та подій. Крім того, церкви можна розглядати як місця соціального дискурсу. З іншого боку, Центр консультування споживачів більше зосереджується на правах споживачів та інформації. Управління громадського порядку муніципалітету відповідає за адміністративні питання і не дає ніякої прямої політичної освіти. Таким чином, Державне агентство громадянської освіти є центральною контактною особою для отримання обґрунтованої інформації про політику в Бремені."
@@ -25152,7 +25152,7 @@
         "context": "Hamburg is a city and state in Germany. The national flag is an important symbol of local identity and history. Flags are often made up of specific colors and shapes that are unique to the region they represent. The flag of Hamburg is particularly significant as it reflects historical and cultural aspects of the city. To identify the colors of the state flag of Hamburg, it is helpful to examine the city's history or pictorial representations of the flag. The colors of the flag can include variations of traditional German or urban symbols."
       },
       "tr": {
-        "question": "Hamburg devlet bayrağının renkleri nelerdir?",
+        "question": "Hamburg eyalet bayrağının renkleri nelerdir?",
         "a": "mavi-beyaz-kırmızı",
         "b": "beyaz-kırmızı",
         "c": "yeşil-beyaz-kırmızı",
@@ -25160,7 +25160,7 @@
         "context": "Hamburg, Almanya'da bir şehir ve eyalettir. Ulusal bayrak, yerel kimliğin ve tarihin önemli bir sembolüdür. Bayraklar genellikle temsil ettikleri bölgeye özgü belirli renk ve şekillerden oluşur. Hamburg bayrağı, şehrin tarihi ve kültürel yönlerini yansıttığı için özellikle önemlidir. Hamburg devlet bayrağının renklerini belirlemek için şehrin tarihini veya bayrağın resimli temsillerini incelemek faydalı olacaktır. Bayrağın renkleri, geleneksel Alman veya kentsel sembollerin varyasyonlarını içerebilir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Гамбурга?",
+        "question": "Какие цвета имеет флаг Гамбурга?",
         "a": "сине-бело-красный",
         "b": "бело-красный",
         "c": "зелено-бело-красный",
@@ -25184,7 +25184,7 @@
         "context": "هامبورغ هي مدينة وولاية في ألمانيا. العلم الوطني هو رمز مهم للهوية والتاريخ المحليين. غالبا ما تتكون الأعلام من ألوان وأشكال محددة فريدة من نوعها للمنطقة التي تمثلها. علم هامبورغ مهم بشكل خاص لأنه يعكس الجوانب التاريخية والثقافية للمدينة. لتحديد ألوان علم ولاية هامبورغ ، من المفيد فحص تاريخ المدينة أو التمثيلات التصويرية للعلم. يمكن أن تتضمن ألوان العلم أشكالا مختلفة من الرموز الألمانية أو الحضرية التقليدية."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Гамбурга?",
+        "question": "Які кольори має прапор Гамбурга?",
         "a": "синьо-біло-червоний",
         "b": "біло-червоний",
         "c": "зелено-біло-червоний",
@@ -25227,7 +25227,7 @@
         "a": "Belediye Asayiş Bürosunda",
         "b": "Tüketici Danışma Merkezi'nde",
         "c": "Kiliselerde",
-        "d": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "d": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "context": "Hamburg, vatandaşların siyasi konular hakkında kendilerini bilgilendirmek için çok çeşitli fırsatlara sahip olduğu bir şehirdir. Devlet Yurttaşlık Eğitimi Ajansı, yurttaşlık eğitimini teşvik eden ve tartışmaları teşvik eden kapsamlı materyaller ve etkinlikler sunmaktadır. İnsanların siyasi süreçleri anlamalarını ve bunlara aktif olarak katılmalarını destekleyen önemli bir kurumdur. Kiliseler genellikle sosyal tartışmalar için bir platform görevi görürken, tüketici danışma merkezi tüketici sorunlarına odaklanır. Asayiş dairesi asayişten sorumludur ve siyasi eğitim vermez. Soru, hedefe yönelik bir şekilde bilgi bulmayı ve siyasi eğitimi teşvik etmeyi amaçlamaktadır."
       },
       "ru": {
@@ -25235,7 +25235,7 @@
         "a": "в Управлении общественного порядка муниципалитета",
         "b": "в Центре защиты прав потребителей",
         "c": "в церквях",
-        "d": "в Государственном агентстве по гражданскому образованию",
+        "d": "в Земельном агентстве по гражданскому образованию",
         "context": "Гамбург – это город, в котором граждане имеют широкий спектр возможностей для получения информации на политические темы. Государственное агентство по гражданскому образованию предлагает обширные материалы и мероприятия, которые способствуют гражданскому образованию и стимулируют дискуссии. Это важный институт, который поддерживает людей в понимании политических процессов и активном участии в них. Церкви часто служат площадкой для социальных дискуссий, в то время как центр консультирования потребителей занимается проблемами потребителей. Управление общественного порядка отвечает за общественный порядок и не предлагает политическое образование. Вопрос направлен на целенаправленный поиск информации и содействие политическому образованию."
       },
       "fr": {
@@ -25259,7 +25259,7 @@
         "a": "в управлінні охорони громадського порядку муніципалітету",
         "b": "у Центрі консультування споживачів",
         "c": "при церквах",
-        "d": "у Державному агентстві громадянської освіти",
+        "d": "у Земельному агентстві громадянської освіти",
         "context": "Гамбург – це місто, в якому громадяни мають широкий спектр можливостей для отримання інформації на політичні теми. Державне агентство громадянської освіти пропонує широкі матеріали та заходи, які популяризують громадянську освіту та стимулюють дискусії. Це важлива інституція, яка допомагає людям розуміти політичні процеси та брати активну участь у них. Церкви часто служать платформою для соціальних дискусій, в той час як консультаційний центр для споживачів зосереджується на проблемах споживачів. Управління охорони громадського порядку відповідає за громадський порядок і не надає політичної освіти. Питання спрямоване на цілеспрямований пошук інформації та популяризацію політичної освіти."
       },
       "hi": {
@@ -25870,7 +25870,7 @@
         "context": "Hessen, Almanya'da kendi devlet bayrağına sahip federal bir eyalettir. Devlet bayrağı, devletin kimliğini ve mirasını sembolize eder. Bayraklar, tarihi ve bölgesel bağları yansıttıkları için önemlidir. Bir bayrağın renklerinin tarihi veya kültürel anlamları olabilir. Hessen devlet bayrağının renklerini anlamak, bu bölgenin geleneğini ve kültürünü daha iyi görmeye yardımcı olabilir. Seçenekler, Hessen ve sembolizmi hakkındaki bilginizi test etmeye yarayan farklı renk kombinasyonları sunar."
       },
       "ru": {
-        "question": "Какого цвета государственный флаг Гессена?",
+        "question": "Какого цвета флаг Гессена?",
         "a": "сине-бело-красный",
         "b": "красно-белый",
         "c": "черно-золотой",
@@ -25894,7 +25894,7 @@
         "context": "هيسن هي ولاية فيدرالية في ألمانيا لها علم الولاية الخاص بها. يرمز علم الدولة إلى هوية الدولة وتراثها. الأعلام مهمة لأنها تعكس التاريخ والروابط الإقليمية. يمكن أن يكون لألوان العلم معاني تاريخية أو ثقافية. يمكن أن يساعد فهم ألوان علم ولاية هسه في رؤية تقاليد وثقافة هذه المنطقة بشكل أفضل. تقدم الخيارات مجموعات ألوان مختلفة تعمل على اختبار معرفتك بولاية هيسن ورمزيتها."
       },
       "uk": {
-        "question": "Яких кольорів державний прапор Гессена?",
+        "question": "Яких кольорів прапор Гессена?",
         "a": "синьо-біло-червоний",
         "b": "червоно-білий",
         "c": "чорно-золотий",
@@ -25934,7 +25934,7 @@
       },
       "tr": {
         "question": "Hessen'deki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
-        "a": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "a": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "b": "Tüketici Danışma Merkezi'nde",
         "c": "Belediye Asayiş Bürosunda",
         "d": "Kiliselerde",
@@ -25942,7 +25942,7 @@
       },
       "ru": {
         "question": "Где можно узнать о политических темах в Гессене?",
-        "a": "в Государственном агентстве по гражданскому образованию",
+        "a": "в Земельном агентстве по гражданскому образованию",
         "b": "в Центре защиты прав потребителей",
         "c": "в Управлении общественного порядка муниципалитета",
         "d": "в церквях",
@@ -25966,7 +25966,7 @@
       },
       "uk": {
         "question": "Де можна дізнатися про політичні теми в Гессені?",
-        "a": "у Державному агентстві громадянської освіти",
+        "a": "у Земельному агентстві громадянської освіти",
         "b": "у Центрі консультування споживачів",
         "c": "в управлінні охорони громадського порядку муніципалітету",
         "d": "при церквах",
@@ -26580,7 +26580,7 @@
         "context": "Mecklenburg-Vorpommern, Almanya'da kuzeydoğu Almanya'da federal bir eyalettir. Ulusal bayrak genellikle bölgesel kimliği ve tarihi yansıtır. Tarihsel olarak, Mecklenburg-Vorpommern'in komşu bölgeler ve Baltık Denizi devletleri ile bir bağlantısı vardır. Ülke bayraklarındaki farklı renkler genellikle bölgenin coğrafi ve kültürel yönlerini temsil eder. Arka plana karşı, Mecklenburg-Vorpommern bayrağı, hangi renklerin ülkeye özgü farklılıkları ve kimlikleri somutlaştırdığını gösteriyor. Bu renkler, bölgenin özelliklerini ve geleneklerini anlamaya yardımcı olan sembolik anlamlara ve tarihi referanslara sahiptir. Ulusal bayrağın dikkatli bir şekilde gözlemlenmesi, yerel kimlik hakkında fikir verir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Мекленбурга-Передней Померании?",
+        "question": "Какие цвета имеет флаг Мекленбурга-Передней Померании?",
         "a": "черно-красно-золотой",
         "b": "сине-бело-желто-красный",
         "c": "зелено-бело-красный",
@@ -26604,7 +26604,7 @@
         "context": "مكلنبورغ-فوربومرن هي ولاية فيدرالية في شمال شرق ألمانيا. غالبا ما يعكس العلم الوطني الهوية والتاريخ الإقليميين. تاريخيا ، ترتبط مكلنبورغ وغرب بوميرانيا بالمناطق المجاورة ودول بحر البلطيق. غالبا ما تمثل الألوان المختلفة في أعلام البلدان الجوانب الجغرافية والثقافية للمنطقة. على الخلفية ، يظهر علم مكلنبورغ-بوميرانيا الغربية الألوان التي تجسد الاختلافات والهويات الخاصة بكل بلد. هذه الألوان لها معاني رمزية ومراجع تاريخية تساعد على فهم خصوصيات وتقاليد المنطقة. توفر المراقبة اليقظة للعلم الوطني نظرة ثاقبة على الهوية المحلية."
       },
       "uk": {
-        "question": "Які кольори має державний прапор землі Мекленбург-Передня Померанія?",
+        "question": "Які кольори має прапор землі Мекленбург-Передня Померанія?",
         "a": "чорно-червоно-золотий",
         "b": "синьо-біло-жовто-червоний",
         "c": "зелено-біло-червоний",
@@ -26644,7 +26644,7 @@
       },
       "tr": {
         "question": "Mecklenburg-Vorpommern'deki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
-        "a": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "a": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "b": "Kiliselerde",
         "c": "Belediye Asayiş Bürosunda",
         "d": "Tüketici Danışma Merkezi'nde",
@@ -26652,7 +26652,7 @@
       },
       "ru": {
         "question": "Где можно узнать о политических темах в Мекленбурге-Передней Померании?",
-        "a": "в Государственном агентстве по гражданскому образованию",
+        "a": "в Земельном агентстве по гражданскому образованию",
         "b": "в церквях",
         "c": "в Управлении общественного порядка муниципалитета",
         "d": "в Центре защиты прав потребителей",
@@ -26676,7 +26676,7 @@
       },
       "uk": {
         "question": "Де можна дізнатися про політичні теми в землі Мекленбург-Передня Померанія?",
-        "a": "у Державному агентстві громадянської освіти",
+        "a": "у Земельному агентстві громадянської освіти",
         "b": "при церквах",
         "c": "в управлінні охорони громадського порядку муніципалітету",
         "d": "у Центрі консультування споживачів",
@@ -27290,7 +27290,7 @@
         "context": "Aşağı Saksonya, Almanya'da federal bir eyalettir. Devlet bayrağı, devletin kimliğinin ve tarihinin önemli bir sembolüdür. Soru, Aşağı Saksonya bayrağının belirli renkleri hakkındaki bilgileri test etmeyi amaçlıyor. Bu soru, Alman federal eyaletleri hakkında bir bilgi sınavı ile ilgili olabilir. Bölgenin kültürel ve tarihi yönlerini temsil ettikleri için ulusal bayrakları bilmek önemlidir. Verilen renk kombinasyonlarından hangisi Aşağı Saksonya eyalet bayrağı için tipiktir?"
       },
       "ru": {
-        "question": "Каких цветов имеет государственный флаг Нижней Саксонии?",
+        "question": "Каких цветов имеет флаг Нижней Саксонии?",
         "a": "бело-голубой",
         "b": "черно-красно-золотой",
         "c": "черно-желтый",
@@ -27314,7 +27314,7 @@
         "context": "ولاية سكسونيا السفلى هي ولاية فيدرالية في ألمانيا. علم الدولة هو رمز مهم لهوية الدولة وتاريخها. يهدف السؤال إلى اختبار معرفة الألوان المحددة لعلم سكسونيا السفلى. يمكن أن يكون هذا السؤال مرتبطا باختبار معرفي حول الولايات الفيدرالية الألمانية. من المهم معرفة الأعلام الوطنية لأنها تمثل الجوانب الثقافية والتاريخية للمنطقة. أي من مجموعات الألوان المحددة نموذجية لعلم ولاية سكسونيا السفلى؟"
       },
       "uk": {
-        "question": "Які кольори має державний прапор Нижньої Саксонії?",
+        "question": "Які кольори має прапор Нижньої Саксонії?",
         "a": "біло-блакитний",
         "b": "чорно-червоно-золотий",
         "c": "чорно-жовтий",
@@ -27354,7 +27354,7 @@
       },
       "tr": {
         "question": "Aşağı Saksonya'daki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
-        "a": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "a": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "b": "Belediye Asayiş Bürosunda",
         "c": "Tüketici Danışma Merkezi'nde",
         "d": "Kiliselerde",
@@ -27362,7 +27362,7 @@
       },
       "ru": {
         "question": "Где можно узнать о политических темах в Нижней Саксонии?",
-        "a": "в Государственном агентстве по гражданскому образованию",
+        "a": "в Земельном агентстве по гражданскому образованию",
         "b": "в Управлении общественного порядка муниципалитета",
         "c": "в Центре защиты прав потребителей",
         "d": "в церквях",
@@ -27386,7 +27386,7 @@
       },
       "uk": {
         "question": "Де можна дізнатися на політичні теми в Нижній Саксонії?",
-        "a": "у Державному агентстві громадянської освіти",
+        "a": "у Земельному агентстві громадянської освіти",
         "b": "в управлінні охорони громадського порядку муніципалітету",
         "c": "у Центрі консультування споживачів",
         "d": "при церквах",
@@ -28000,7 +28000,7 @@
         "context": "Kuzey Ren-Vestfalya, Almanya'da 23 Ağustos 1946'da kurulan federal bir eyalettir. Ulusal bayrak, kimliğin önemli bir sembolüdür ve belirli bir renk modelini takip eder. Kuzey Ren-Vestfalya'nın resmi bayrağı, devlet armasının renklerini yansıtıyor. Bu soru, bu devletin bayrağının belirli renklerinin bilgisini test eder. Cevap seçenekleri farklı renk seçenekleri sunar ve doğru renkleri bilmek soruyu cevaplamak için çok önemlidir. Bayrak bilgisi, kültürel ve tarihi açıdan da faydalı olabilir."
       },
       "ru": {
-        "question": "Каких цветов имеет государственный флаг земли Северный Рейн-Вестфалия?",
+        "question": "Каких цветов имеет флаг земли Северный Рейн-Вестфалия?",
         "a": "красно-белый",
         "b": "зелено-бело-красный",
         "c": "черно-золотой",
@@ -28024,7 +28024,7 @@
         "context": "شمال الراين وستفاليا هي ولاية فيدرالية في ألمانيا تأسست في 23 أغسطس 1946. العلم الوطني هو رمز مهم للهوية ويتبع نمطا لونيا معينا. يعكس العلم الرسمي لشمال الراين وستفاليا ألوان شعار النبالة للولاية. يختبر هذا السؤال معرفة الألوان المحددة لعلم هذه الدولة. توفر خيارات الإجابة خيارات ألوان مختلفة ، ومعرفة الألوان الصحيحة أمر بالغ الأهمية للإجابة على السؤال. يمكن أن تكون معرفة العلم مفيدة أيضا من حيث الجوانب الثقافية والتاريخية."
       },
       "uk": {
-        "question": "Які кольори має державний прапор землі Північний Рейн-Вестфалія?",
+        "question": "Які кольори має прапор землі Північний Рейн-Вестфалія?",
         "a": "червоно-білий",
         "b": "зелено-біло-червоний",
         "c": "чорно-золотий",
@@ -28067,7 +28067,7 @@
         "a": "Kiliselerde",
         "b": "Belediye Asayiş Bürosunda",
         "c": "Tüketici Danışma Merkezi'nde",
-        "d": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "d": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "context": "Kuzey Ren-Vestfalya, Almanya'da vatandaşların siyasi konular hakkında bilgi edinebilecekleri federal bir eyalettir. Bu konuda çeşitli kurumlar destek sunmaktadır. Devlet Yurttaşlık Eğitimi Ajansı, yurttaşlık eğitimi ve bilgisi için önemli bir kaynaktır. Bunun dışında, kiliseler veya tüketici danışma merkezi gibi, siyasi konularda daha az spesifik olan, ancak sosyal konularla ilgilenen başka bilgi alma yolları da vardır. Belediyenin asayiş bürosu ise idari işlerden birinci derecede sorumludur. Hangi kurumların ne tür bilgiler sunduğunu bilmek önemlidir."
       },
       "ru": {
@@ -28075,7 +28075,7 @@
         "a": "в церквях",
         "b": "в Управлении общественного порядка муниципалитета",
         "c": "в Центре защиты прав потребителей",
-        "d": "в Государственном агентстве по гражданскому образованию",
+        "d": "в Земельном агентстве по гражданскому образованию",
         "context": "Северный Рейн-Вестфалия – федеральная земля в Германии, где граждане могут узнавать о политических вопросах. Различные учреждения предлагают поддержку в этом отношении. Государственное агентство по гражданскому образованию является важным ресурсом для гражданского образования и информации. Кроме того, есть и другие способы получения информации, такие как церкви или консультационные центры для потребителей, которые менее конкретны по политическим вопросам, но занимаются социальными вопросами. Управление общественного порядка муниципалитета, с другой стороны, в первую очередь отвечает за выполнение административных задач. Важно знать, какие учреждения какую информацию предлагают."
       },
       "fr": {
@@ -28099,7 +28099,7 @@
         "a": "при церквах",
         "b": "в управлінні охорони громадського порядку муніципалітету",
         "c": "у Центрі консультування споживачів",
-        "d": "у Державному агентстві громадянської освіти",
+        "d": "у Земельному агентстві громадянської освіти",
         "context": "Північний Рейн-Вестфалія – федеральна земля в Німеччині, де громадяни можуть дізнатися про політичні питання. Різні установи пропонують підтримку в цьому питанні. Державне агентство громадянської освіти є важливим ресурсом громадянської освіти та інформації. Крім того, є й інші способи отримання інформації, такі як церкви або консультаційні центри для споживачів, які менш конкретні щодо політичних питань, але займаються соціальними питаннями. З іншого боку, управління охорони громадського порядку муніципалітету в першу чергу відповідає за адміністративні завдання. Важливо знати, які заклади яку інформацію пропонують."
       },
       "hi": {
@@ -28710,7 +28710,7 @@
         "context": "Rheinland-Pfalz, Almanya'da kendi devlet bayrağına sahip federal bir eyalettir. Tüm Alman eyaletleri gibi, Rheinland-Pfalz da tarihi ve kültürel etkilerle şekillenen belirli renklere sahiptir. Federal eyaletleri ve bayraklarını anlamak, Almanya'daki bölgesel özelliklerin belirlenmesinde rol oynar. Soru, bayrağın renklerine özel önem vererek, Alman devletlerinin ulusal bayrakları hakkındaki bilgileri test etmeyi amaçlamaktadır. Bu renkler, ilgili devletin tarihinin, yerel kimliğinin ve geleneklerinin sembolleri olabilir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг земли Рейнланд-Пфальц?",
+        "question": "Какие цвета имеет флаг земли Рейнланд-Пфальц?",
         "a": "бело-красный",
         "b": "черно-красно-золотой",
         "c": "черно-желтый",
@@ -28734,7 +28734,7 @@
         "context": "راينلاند بالاتينات هي ولاية فيدرالية في ألمانيا لها علم الولاية الخاص بها. مثل جميع الولايات الألمانية ، تتمتع راينلاند بالاتينات بألوان محددة تشكلها التأثيرات التاريخية والثقافية. يلعب فهم الولايات الفيدرالية وأعلامها دورا في تحديد الخصائص الإقليمية في ألمانيا. يهدف السؤال إلى اختبار معرفة الأعلام الوطنية للولايات الألمانية ، مع إيلاء اهتمام خاص لألوان العلم. يمكن أن تكون هذه الألوان رموزا للتاريخ والهوية المحلية والتقاليد للدولة المعنية."
       },
       "uk": {
-        "question": "Які кольори має державний прапор землі Рейнланд-Пфальц?",
+        "question": "Які кольори має прапор землі Рейнланд-Пфальц?",
         "a": "біло-червоний",
         "b": "чорно-червоно-золотий",
         "c": "чорно-жовтий",
@@ -28777,7 +28777,7 @@
         "a": "Kiliselerde",
         "b": "Tüketici Danışma Merkezi'nde",
         "c": "Belediye Asayiş Bürosunda",
-        "d": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "d": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "context": "Soru, Rheinland-Pfalz'daki siyasi konular hakkında bilgi sunan olanaklar ve kurumlarla ilgilidir. Almanya'da siyasi eğitim ve bilgilendirme sağlayan çeşitli kuruluşlar var. Devlet Yurttaşlık Eğitimi Ajansı, özellikle yurttaşlık eğitimini teşvik etmesi ve vatandaşları siyasi süreçler ve konular hakkında bilgilendirmesiyle tanınır. Kiliseler, tüketici danışma merkezleri veya kamu düzeni ofisleri gibi diğer kurumların farklı sorumlulukları vardır ve genel siyasi eğitimden ziyade özel bilgiler sunarlar. Doğru cevap, güvenilir bir siyasi bilgi kaynağının belirlenmesine yardımcı olur."
       },
       "ru": {
@@ -28785,7 +28785,7 @@
         "a": "в церквях",
         "b": "в Центре защиты прав потребителей",
         "c": "в Управлении общественного порядка муниципалитета",
-        "d": "в Государственном агентстве по гражданскому образованию",
+        "d": "в Земельном агентстве по гражданскому образованию",
         "context": "Речь идет о возможностях и учреждениях, которые предлагают информацию на политические темы в земле Рейнланд-Пфальц. В Германии существуют различные организации, которые занимаются политическим просвещением и информированием. Государственное агентство по гражданскому образованию особенно известно тем, что продвигает гражданское образование и информирует граждан о политических процессах и темах. Другие учреждения, такие как церкви, центры защиты прав потребителей или службы общественного порядка, имеют другие обязанности и предлагают специализированную информацию, а не общее политическое образование. Правильный ответ помогает определить надежный источник политической информации."
       },
       "fr": {
@@ -28809,7 +28809,7 @@
         "a": "при церквах",
         "b": "у Центрі консультування споживачів",
         "c": "в управлінні охорони громадського порядку муніципалітету",
-        "d": "у Державному агентстві громадянської освіти",
+        "d": "у Земельному агентстві громадянської освіти",
         "context": "Питання стосується можливостей та інституцій, які пропонують інформацію на політичні теми в землі Рейнланд-Пфальц. У Німеччині існують різні організації, які надають політичну освіту та інформацію. Державне агентство громадянської освіти особливо відоме тим, що пропагує громадянську освіту та інформує громадян про політичні процеси та теми. Інші установи, такі як церкви, консультаційні центри для споживачів або органи охорони громадського порядку, мають інші обов'язки і пропонують спеціалізовану інформацію, а не загальну політичну освіту. Правильна відповідь допомагає визначити надійне джерело політичної інформації."
       },
       "hi": {
@@ -29302,7 +29302,7 @@
         "context": "برلمان الولاية (Landtag) في سارلاند هو برلمان ولاية سارلاند في ألمانيا. يتم انتخابه من قبل مواطني سارلاند وهو مسؤول عن تشريع الولاية وكذلك عن السيطرة على حكومة الولاية. تحدد الفترة الانتخابية، أي المدة التي ينتخب فيها برلمان الولاية، استقرار واستمرارية العمليات السياسية في سارلاند. يمكن أن يكون لطول المدة تأثير على التخطيط السياسي وصنع القرار في البلاد. من المهم معرفة عدد المرات التي تجرى فيها الانتخابات لتشجيع المشاركة السياسية والمشاركة الديمقراطية."
       },
       "uk": {
-        "question": "На скільки років обиратиметься парламент штату Саар?",
+        "question": "На скільки років обиратиметься парламент землі Саар?",
         "a": "3",
         "b": "4",
         "c": "5",
@@ -29420,7 +29420,7 @@
         "context": "Saarland, Almanya'nın güneybatısında yer alan federal bir eyalettir. Devlet bayrağı genellikle tarihi veya bölgesel anlamları yansıtır ve Saarland Federal Almanya Cumhuriyeti'nin bir parçası olduğu için genellikle Alman bayrağıyla bir bağlantısı vardır. Devlet bayrağının renkleri sorusu, Saarland'ın kimliğini ve kökenini temsil eden sembolleri bilmekle ilgilidir. Doğru cevap, Saarland'ın tarihini ve siyasi bağlantısını anlamaya yardımcı olur, çünkü bayrak Alman ulusal bayrağının renklerini, yani b seçeneğini, yani siyah-kırmızı-altın'ı gösterir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Саара?",
+        "question": "Какие цвета имеет флаг Саара?",
         "a": "бело-голубой",
         "b": "черно-красно-золотой",
         "c": "черно-желтый",
@@ -29444,7 +29444,7 @@
         "context": "سارلاند هي ولاية فيدرالية في جنوب غرب ألمانيا. غالبا ما يعكس علم الدولة المعاني التاريخية أو الإقليمية وعادة ما يكون له صلة بالعلم الألماني ، حيث أن سارلاند جزء من جمهورية ألمانيا الاتحادية. تتعلق مسألة ألوان علم الدولة بمعرفة الرموز التي تمثل هوية وأصل سارلاند. تساعد الإجابة الصحيحة على فهم التاريخ والانتماء السياسي لسارلاند ، حيث يظهر العلم ألوان العلم الوطني الألماني ، أي الخيار ب: الأسود والأحمر والذهبي."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Саару?",
+        "question": "Які кольори має прапор Саару?",
         "a": "біло-блакитний",
         "b": "чорно-червоно-золотий",
         "c": "чорно-жовтий",
@@ -29485,7 +29485,7 @@
       "tr": {
         "question": "Saarland'daki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Kiliselerde",
-        "b": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "b": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "c": "Tüketici Danışma Merkezi'nde",
         "d": "Belediye Asayiş Bürosunda",
         "context": "Saarland'da siyasi konular hakkında bilgi edinmenin çeşitli yolları vardır. Devlet Yurttaşlık Eğitimi Ajansı, vatandaşlara siyasi bilgi ve eğitim fırsatları sağlamak için özel olarak tasarlanmıştır. Güncel siyasi konularda etkinlikler, yayınlar ve atölye çalışmaları sunmaktadır. Kiliseler veya tüketici danışma merkezi gibi diğer kuruluşlar da bilgi sunabilir, ancak bunlar öncelikle siyasi eğitim konusunda uzmanlaşmazlar. Belediyenin asayiş dairesi esas olarak yerel idari konularla ilgilenir ve bu nedenle kapsamlı siyasi bilgiler için daha az uygundur."
@@ -29493,7 +29493,7 @@
       "ru": {
         "question": "Где можно узнать о политических темах в Сааре?",
         "a": "в церквях",
-        "b": "в Государственном агентстве по гражданскому образованию",
+        "b": "в Земельном агентстве по гражданскому образованию",
         "c": "в Центре защиты прав потребителей",
         "d": "в Управлении общественного порядка муниципалитета",
         "context": "В Сааре существуют различные способы узнать о политических темах. Государственное агентство по гражданскому образованию специально создано для предоставления гражданам политической информации и образовательных возможностей. Он предлагает мероприятия, публикации и семинары по актуальным политическим вопросам. Другие организации, такие как церкви или центры защиты прав потребителей, также могут предложить информацию, но они не специализируются в первую очередь на политическом образовании. Муниципальное управление по охране общественного порядка в основном занимается местными административными вопросами и поэтому в меньшей степени подходит для получения исчерпывающей политической информации."
@@ -29517,7 +29517,7 @@
       "uk": {
         "question": "Де можна дізнатися про політичні теми в Саарі?",
         "a": "при церквах",
-        "b": "у Державному агентстві громадянської освіти",
+        "b": "у Земельному агентстві громадянської освіти",
         "c": "у Центрі консультування споживачів",
         "d": "в управлінні охорони громадського порядку муніципалітету",
         "context": "У Саарі є різні способи дізнатися про політичні теми. Державне агентство громадянської освіти спеціально створене для забезпечення громадян політичною інформацією та освітніми можливостями. Він пропонує заходи, публікації та семінари з актуальних політичних питань. Інші організації, такі як церкви або консультаційні центри для споживачів, також можуть надавати інформацію, але вони не спеціалізуються в основному на політичній освіті. Управління громадського порядку муніципалітету в основному займається місцевими адміністративними питаннями і тому менш придатне для всебічної політичної інформації."
@@ -29586,7 +29586,7 @@
         "context": "سارلاند هي واحدة من 16 ولاية فيدرالية في ألمانيا وتقع في جنوب غرب البلاد ، على الحدود مع فرنسا ولوكسمبورغ. تشتهر بتاريخها الغني وثقافتها الصناعية. ساربروكن ، عاصمة سارلاند ، هي المركز السياسي والاقتصادي والثقافي للولاية. تلعب المدينة دورا مهما في المنطقة وهي موطن للعديد من المؤسسات والشركات. مدن أخرى في سارلاند ، مثل Neunkirchen و Völklingen و Homburg ، مهمة أيضا ، ولكنها ليست عاصمة الولاية."
       },
       "uk": {
-        "question": "Столиця держави Саар називається ...",
+        "question": "Столиця землі Саар називається ...",
         "a": "Нойнкірхен",
         "b": "Гомбург",
         "c": "Саарбрюкен",
@@ -30122,7 +30122,7 @@
         "context": "Saxony-Anhalt is a federal state in Germany, and like any other federal state, it has its own state flag. The question of the colors of the state flag is relevant for those who are interested in German geography or symbolism. The flags of the German states are often an expression of their history and culture. The choice of colours can have historical reasons and symbolises local identity. It is helpful to consider this question in the context of education or when preparing for a quiz about German states."
       },
       "tr": {
-        "question": "Saksonya-Anhalt devlet bayrağının renkleri nelerdir?",
+        "question": "Saksonya-Anhalt eyalet bayrağının renkleri nelerdir?",
         "a": "mavi-beyaz-kırmızı",
         "b": "sarı-siyah",
         "c": "yeşil-beyaz-kırmızı",
@@ -30130,7 +30130,7 @@
         "context": "Saksonya-Anhalt, Almanya'da federal bir eyalettir ve diğer federal eyaletler gibi kendi eyalet bayrağına sahiptir. Devlet bayrağının renkleri sorusu, Alman coğrafyası veya sembolizmi ile ilgilenenler için geçerlidir. Alman devletlerinin bayrakları genellikle tarihlerinin ve kültürlerinin bir ifadesidir. Renk seçiminin tarihsel nedenleri olabilir ve yerel kimliği sembolize eder. Bu soruyu eğitim bağlamında veya Alman eyaletleri hakkında bir sınava hazırlanırken göz önünde bulundurmak faydalı olacaktır."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Саксонии-Анхальт?",
+        "question": "Какие цвета имеет флаг Саксонии-Анхальт?",
         "a": "сине-бело-красный",
         "b": "желто-черный",
         "c": "зелено-бело-красный",
@@ -30154,7 +30154,7 @@
         "context": "ساكسونيا أنهالت هي ولاية فيدرالية في ألمانيا ، ومثل أي ولاية فيدرالية أخرى ، لها علم الولاية الخاص بها. مسألة ألوان علم الدولة ذات صلة بأولئك المهتمين بالجغرافيا أو الرمزية الألمانية. غالبا ما تكون أعلام الدول الألمانية تعبيرا عن تاريخها وثقافتها. يمكن أن يكون لاختيار الألوان أسباب تاريخية ويرمز إلى الهوية المحلية. من المفيد النظر في هذا السؤال في سياق التعليم أو عند التحضير لاختبار حول الولايات الألمانية."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Саксонії-Ангальт?",
+        "question": "Які кольори має прапор Саксонії-Ангальт?",
         "a": "синьо-біло-червоний",
         "b": "жовто-чорний",
         "c": "зелено-біло-червоний",
@@ -30195,7 +30195,7 @@
       "tr": {
         "question": "Saksonya-Anhalt'taki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Kiliselerde",
-        "b": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "b": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "c": "Belediye Asayiş Bürosunda",
         "d": "Tüketici Danışma Merkezi'nde",
         "context": "Saksonya-Anhalt, Almanya'da vatandaşların siyasi konularda bilgiye erişim arayabileceği bir eyalettir. Önemli bir kurum, siyasi ve sosyal konularda eğitim teklifleri sunan Devlet Sivil Eğitim Ajansı'dır. Alternatif olarak, kiliseler genellikle ağları içindeki sosyo-politik konular hakkında bilgi sağlarlar. Ayrıca, asayiş ofisi gibi belirli konularda bilgi verebilecek devlet kurumları da bulunmaktadır. Öte yandan, tüketici danışma merkezi, tüketici sorunlarına odaklanır, ancak zaman zaman siyasi eğitim de sunar. Bu farklı seçenekler, Saksonya-Anhalt'taki bilgi kaynaklarının çeşitliliğini yansıtıyor."
@@ -30203,7 +30203,7 @@
       "ru": {
         "question": "Где можно узнать о политических темах в Саксонии-Анхальт?",
         "a": "в церквях",
-        "b": "в Государственном агентстве по гражданскому образованию",
+        "b": "в Земельном агентстве по гражданскому образованию",
         "c": "в Управлении общественного порядка муниципалитета",
         "d": "в Центре защиты прав потребителей",
         "context": "Саксония-Анхальт – это земля в Германии, где граждане могут получить доступ к информации по политическим вопросам. Важным учреждением является Государственное агентство по гражданскому образованию, которое предоставляет образовательные предложения по политическим и социальным вопросам. Кроме того, церкви часто предоставляют информацию по социально-политическим вопросам в рамках своей сети. Кроме того, существуют государственные органы, такие как управление общественным порядком, которые могут предоставить информацию по определенным вопросам. Центр защиты прав потребителей, в свою очередь, занимается проблемами потребителей, но иногда также предлагает политическое просвещение. Эти различные варианты отражают разнообразие источников информации в Саксонии-Анхальт."
@@ -30227,7 +30227,7 @@
       "uk": {
         "question": "Де можна дізнатися на політичні теми в землі Саксонія-Ангальт?",
         "a": "при церквах",
-        "b": "у Державному агентстві громадянської освіти",
+        "b": "у Земельному агентстві громадянської освіти",
         "c": "в управлінні охорони громадського порядку муніципалітету",
         "d": "у Центрі консультування споживачів",
         "context": "Саксонія-Ангальт – земля в Німеччині, громадяни якої можуть отримати доступ до інформації з політичних питань. Важливою інституцією є Державне агентство громадянської освіти, яке надає освітні пропозиції з політичних та соціальних питань. Крім того, церкви часто надають інформацію з соціально-політичних питань у межах своєї мережі. Крім того, існують державні органи, такі як управління охорони громадського порядку, які можуть надати інформацію з певних питань. З іншого боку, консультаційний центр для споживачів зосереджується на проблемах споживачів, але іноді також пропонує політичну освіту. Ці різні варіанти відображають різноманітність джерел інформації в Саксонії-Ангальт."
@@ -30840,7 +30840,7 @@
         "context": "Saksonya, Almanya'nın doğusunda federal bir eyalettir. Ulusal bayrak, bölgesel kimliğin temsilinde önemli bir rol oynamaktadır. Bir bayraktaki renk seçiminin tarihi ve kültürel anlamları olabilir. Soru, bu bayrağın belirli renklerinin bilgisini test etmeyi amaçlamaktadır. Cevap seçenekleri, yalnızca biri doğru olan farklı renk kombinasyonları sunar. Doğru renk kombinasyonunu anlamak, bölgesel sembollere ve kimliklere aşina olanlar için önemlidir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Саксонии?",
+        "question": "Какие цвета имеет флаг Саксонии?",
         "a": "сине-бело-красный",
         "b": "бело-зеленый",
         "c": "зелено-бело-красный",
@@ -30864,7 +30864,7 @@
         "context": "ساكسونيا هي ولاية فيدرالية في شرق ألمانيا. يلعب العلم الوطني دورا مهما في تمثيل الهوية الإقليمية. يمكن أن يكون لاختيار الألوان في العلم معاني تاريخية وثقافية. يهدف السؤال إلى اختبار معرفة الألوان المحددة لهذا العلم. تقدم خيارات الإجابة مجموعات ألوان مختلفة ، واحد منها فقط صحيح. يعد فهم تركيبة الألوان الصحيحة أمرا مهما لأولئك الذين هم على دراية بالرموز والهويات الإقليمية."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Саксонії?",
+        "question": "Які кольори має прапор Саксонії?",
         "a": "синьо-біло-червоний",
         "b": "біло-зелений",
         "c": "зелено-біло-червоний",
@@ -30904,7 +30904,7 @@
       },
       "tr": {
         "question": "Saksonya'daki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
-        "a": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "a": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "b": "Belediye Asayiş Bürosunda",
         "c": "Kiliselerde",
         "d": "Tüketici Danışma Merkezi'nde",
@@ -30912,7 +30912,7 @@
       },
       "ru": {
         "question": "Где можно узнать о политических темах в Саксонии?",
-        "a": "в Государственном агентстве по гражданскому образованию",
+        "a": "в Земельном агентстве по гражданскому образованию",
         "b": "в Управлении общественного порядка муниципалитета",
         "c": "в церквях",
         "d": "в Центре защиты прав потребителей",
@@ -30936,7 +30936,7 @@
       },
       "uk": {
         "question": "Де можна дізнатися на політичні теми в Саксонії?",
-        "a": "у Державному агентстві громадянської освіти",
+        "a": "у Земельному агентстві громадянської освіти",
         "b": "в управлінні охорони громадського порядку муніципалітету",
         "c": "при церквах",
         "d": "у Центрі консультування споживачів",
@@ -31542,7 +31542,7 @@
         "context": "Schleswig-Holstein is the northernmost state in Germany, located between the North Sea and the Baltic Sea. The national flag is an important symbol of regional identity and history. This flag differs in colors from the German federal flag and represents specific historical and cultural influences within the country. Knowledge of the correct colors is important not only for the general educational background, but also for official celebrations and representative events. Therefore, it is important to know the exact color combination of the flag in order to represent the state correctly."
       },
       "tr": {
-        "question": "Schleswig-Holstein devlet bayrağının renkleri nelerdir?",
+        "question": "Schleswig-Holstein eyalet bayrağının renkleri nelerdir?",
         "a": "beyaz-mavi",
         "b": "mavi-beyaz-kırmızı",
         "c": "beyaz-kırmızı",
@@ -31550,7 +31550,7 @@
         "context": "Schleswig-Holstein, Kuzey Denizi ile Baltık Denizi arasında yer alan Almanya'nın en kuzeydeki eyaletidir. Ulusal bayrak, bölgesel kimliğin ve tarihin önemli bir sembolüdür. Bu bayrağın renkleri Alman federal bayrağından farklıdır ve ülke içindeki belirli tarihi ve kültürel etkileri temsil eder. Doğru renklerin bilinmesi sadece genel eğitim geçmişi için değil, aynı zamanda resmi kutlamalar ve temsili etkinlikler için de önemlidir. Bu nedenle, devleti doğru bir şekilde temsil etmek için bayrağın tam renk kombinasyonunu bilmek önemlidir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг земли Шлезвиг-Гольштейн?",
+        "question": "Какие цвета имеет флаг земли Шлезвиг-Гольштейн?",
         "a": "бело-голубой",
         "b": "сине-бело-красный",
         "c": "бело-красный",
@@ -31574,7 +31574,7 @@
         "context": "شليسفيغ هولشتاين هي الولاية الواقعة في أقصى شمال ألمانيا ، وتقع بين بحر الشمال وبحر البلطيق. العلم الوطني هو رمز مهم للهوية والتاريخ الإقليميين. يختلف هذا العلم في الألوان عن العلم الفيدرالي الألماني ويمثل تأثيرات تاريخية وثقافية محددة داخل البلاد. معرفة الألوان الصحيحة مهمة ليس فقط للخلفية التعليمية العامة ، ولكن أيضا للاحتفالات الرسمية والمناسبات التمثيلية. لذلك ، من المهم معرفة تركيبة الألوان الدقيقة للعلم من أجل تمثيل الحالة بشكل صحيح."
       },
       "uk": {
-        "question": "Які кольори має державний прапор землі Шлезвіг-Гольштейн?",
+        "question": "Які кольори має прапор землі Шлезвіг-Гольштейн?",
         "a": "біло-блакитний",
         "b": "синьо-біло-червоний",
         "c": "біло-червоний",
@@ -31616,7 +31616,7 @@
         "question": "Schleswig-Holstein'daki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Tüketici Danışma Merkezi'nde",
         "b": "Belediye Asayiş Bürosunda",
-        "c": "Yurttaşlık Eğitiminden Sorumlu Devlet Komiseri ile",
+        "c": "Yurttaşlık Eğitiminden Sorumlu Eyalet Komiseri ile",
         "d": "Kiliselerde",
         "context": "Schleswig-Holstein'da siyasi konular hakkında bilgi edinmek için çeşitli kaynaklar vardır. Sivil Eğitimden Sorumlu Devlet Komiseri, vatandaşlar arasında siyasi farkındalığı artırmak için hedefli bilgi ve eğitim materyalleri sunmaktadır. Bu kurum, siyasi süreçler ve kararlar hakkında tarafsız ve kapsamlı bilgiler sağlama konusunda uzmanlaşmıştır. Buna karşılık, kiliseler ve tüketici merkezleri belirli sosyal veya tüketiciyle ilgili kaygılara odaklanırken, kamu düzeni ofisi daha çok idari konulara odaklanır. Bu nedenle, cevap c, Schleswig-Holstein'daki en güvenilir ve kapsamlı siyasi eğitim kaynağını sunmaktadır."
       },
@@ -31624,7 +31624,7 @@
         "question": "Где можно узнать о политических темах в Шлезвиг-Гольштейне?",
         "a": "в Центре защиты прав потребителей",
         "b": "в Управлении общественного порядка муниципалитета",
-        "c": "с Уполномоченным штата по гражданскому образованию",
+        "c": "с Уполномоченным земли по гражданскому образованию",
         "d": "в церквях",
         "context": "В Шлезвиг-Гольштейне существуют различные источники информации на политические темы. Государственный уполномоченный по гражданскому образованию предлагает целевую информацию и образовательные материалы для повышения политической осведомленности граждан. Это учреждение специализируется на предоставлении нейтрального и всестороннего взгляда на политические процессы и решения. Напротив, церкви и потребительские центры сосредоточены на конкретных социальных или потребительских проблемах, в то время как управление общественного порядка больше концентрируется на административных вопросах. Таким образом, ответ c является наиболее надежным и всеобъемлющим источником политического образования в Шлезвиг-Гольштейне."
       },
@@ -31640,7 +31640,7 @@
         "question": "أين يمكنك التعرف على الموضوعات السياسية في شليسفيغ هولشتاين؟",
         "a": "في مركز استشارات المستهلك",
         "b": "في مكتب النظام العام في البلدية",
-        "c": "مع مفوض الدولة للتربية المدنية",
+        "c": "مع مفوض الولاية للتربية المدنية",
         "d": "في الكنائس",
         "context": "في شليسفيغ هولشتاين ، هناك مصادر مختلفة لمعرفة الموضوعات السياسية. ويقدم مفوض الدولة للتربية المدنية معلومات ومواد تعليمية هادفة لتعزيز الوعي السياسي بين المواطنين. تتخصص هذه المؤسسة في تقديم رؤى محايدة وشاملة للعمليات والقرارات السياسية. في المقابل ، تركز الكنائس ومراكز المستهلكين على اهتمامات اجتماعية محددة أو متعلقة بالمستهلك ، بينما يركز مكتب النظام العام بشكل أكبر على المسائل الإدارية. لذلك ، تقدم الإجابة (ج) المصدر الأكثر موثوقية وشمولية للتعليم السياسي في شليسفيغ هولشتاين."
       },
@@ -31648,7 +31648,7 @@
         "question": "Де можна дізнатися про політичні теми в Шлезвіг-Гольштейні?",
         "a": "у Центрі консультування споживачів",
         "b": "в управлінні охорони громадського порядку муніципалітету",
-        "c": "з Державним уповноваженим з громадянської освіти",
+        "c": "із земельним уповноваженим з громадянської освіти",
         "d": "при церквах",
         "context": "У Шлезвіг-Гольштейні є різні джерела для вивчення політичних тем. Державний уповноважений з громадянської освіти пропонує цільові інформаційні та освітні матеріали для популяризації політичної свідомості серед громадян. Ця установа спеціалізується на наданні нейтральної та всебічної інформації про політичні процеси та рішення. На противагу цьому, церкви та центри захисту прав споживачів зосереджуються на конкретних соціальних або споживчих проблемах, тоді як органи охорони громадського порядку більше зосереджуються на адміністративних питаннях. Таким чином, відповідь c є найбільш надійним і всеосяжним джерелом політичної освіти в Шлезвіг-Гольштейні."
       },
@@ -32142,7 +32142,7 @@
         "context": "في ألمانيا ، Landtag هي الجمعية التشريعية لدولة فيدرالية ، على غرار البرلمان على المستوى الوطني. تحدد انتخابات الولاية المدة التي يمكن لأعضاء برلمان الولاية فيها شغل مناصبهم والتأثير على الأحزاب التي يمكنها تشكيل الحكومة. يمكن أن تختلف المدة القانونية للمنصب قبل الانتخابات الجديدة حسب الولاية الفيدرالية. يشير هذا السؤال إلى المدة المحددة لأعضاء برلمان ولاية تورينغن ، وهي ولاية فيدرالية في وسط ألمانيا."
       },
       "uk": {
-        "question": "На скільки років буде обиратися державний парламент в Тюрингії?",
+        "question": "На скільки років буде обиратися земельний парламент в Тюрингії?",
         "a": "3",
         "b": "4",
         "c": "5",
@@ -32252,7 +32252,7 @@
         "context": "Thuringia is a state in Germany, known for its rich history and picturesque landscapes. The state flag of Thuringia reflects the historical connection and cultural identity of the region. It consists of specific colors that are often seen on official documents, buildings, and at cultural events. This question aims to test the knowledge of regional symbols and regional awareness, two important aspects of understanding and appreciating local identities in a diversified country like Germany. The right choice shows the knowledge of the symbols of Thuringia."
       },
       "tr": {
-        "question": "Thüringen devlet bayrağının renkleri nelerdir?",
+        "question": "Thüringen eyalet bayrağının renkleri nelerdir?",
         "a": "mavi-beyaz-kırmızı",
         "b": "beyaz-kırmızı",
         "c": "yeşil-beyaz-kırmızı",
@@ -32260,7 +32260,7 @@
         "context": "Thüringen, Almanya'da zengin tarihi ve pitoresk manzaraları ile tanınan bir eyalettir. Thüringen devlet bayrağı, bölgenin tarihi bağlantısını ve kültürel kimliğini yansıtmaktadır. Resmi belgelerde, binalarda ve kültürel etkinliklerde sıklıkla görülen belirli renklerden oluşur. Bu soru, Almanya gibi çeşitlendirilmiş bir ülkede yerel kimlikleri anlamanın ve takdir etmenin iki önemli yönü olan bölgesel semboller ve bölgesel farkındalık bilgisini test etmeyi amaçlamaktadır. Doğru seçim, Thüringen'in sembollerinin bilgisini gösterir."
       },
       "ru": {
-        "question": "Какие цвета имеет государственный флаг Тюрингии?",
+        "question": "Какие цвета имеет флаг Тюрингии?",
         "a": "сине-бело-красный",
         "b": "бело-красный",
         "c": "зелено-бело-красный",
@@ -32284,7 +32284,7 @@
         "context": "تورينغن هي ولاية في ألمانيا ، تشتهر بتاريخها الغني ومناظرها الطبيعية الخلابة. يعكس علم دولة تورينغن الارتباط التاريخي والهوية الثقافية للمنطقة. يتكون من ألوان محددة غالبا ما تظهر في الوثائق الرسمية والمباني وفي المناسبات الثقافية. يهدف هذا السؤال إلى اختبار معرفة الرموز الإقليمية والوعي الإقليمي، وهما جانبان مهمان لفهم وتقدير الهويات المحلية في بلد متنوع مثل ألمانيا. الاختيار الصحيح يظهر معرفة رموز تورينغن."
       },
       "uk": {
-        "question": "Які кольори має державний прапор Тюрингії?",
+        "question": "Які кольори має прапор Тюрингії?",
         "a": "синьо-біло-червоний",
         "b": "біло-червоний",
         "c": "зелено-біло-червоний",
@@ -32326,7 +32326,7 @@
         "question": "Thüringen'deki siyasi konular hakkında nereden bilgi edinebilirsiniz?",
         "a": "Kiliselerde",
         "b": "Tüketici Danışma Merkezi'nde",
-        "c": "Devlet Yurttaşlık Eğitimi Ajansı'nda",
+        "c": "Eyalet Yurttaşlık Eğitimi Ajansı'nda",
         "d": "Belediye Asayiş Bürosunda",
         "context": "Thüringen'de siyasi eğitim ve bilgi sunan çeşitli kurumlar var. Önemli bir irtibat noktası, siyasi konularda bağımsız bilgi sağlayan ve etkinlikler düzenleyen Devlet Yurttaşlık Eğitimi Merkezi'dir. Kamu düzeni ofisi esas olarak idari konularla ilgilenirken, kiliseler ve tüketici merkezleri başka hizmetler sunar, ancak açık bir siyasi eğitim yoktur. Bu nedenle, Devlet Yurttaşlık Eğitimi Ajansı, siyasi konularda kapsamlı bilgi edinmek ve eğitim fırsatlarından yararlanmak için en uygun kurumdur."
       },
@@ -32334,7 +32334,7 @@
         "question": "Где можно узнать о политических темах в Тюрингии?",
         "a": "в церквях",
         "b": "в Центре защиты прав потребителей",
-        "c": "в Государственном агентстве по гражданскому образованию",
+        "c": "в Земельном агентстве по гражданскому образованию",
         "d": "в Управлении общественного порядка муниципалитета",
         "context": "В Тюрингии есть различные учреждения, предлагающие политическое образование и информацию. Важным контактным пунктом является Государственный центр гражданского образования, который предоставляет независимую информацию на политические темы и организует мероприятия. В то время как управление общественного порядка в основном занимается административными вопросами, церкви и потребительские центры предлагают другие услуги, но не предлагают явного политического образования. Таким образом, Государственное агентство гражданского образования является наиболее подходящим учреждением для получения всесторонней информации на политические темы и использования образовательных возможностей."
       },
@@ -32358,7 +32358,7 @@
         "question": "Де можна дізнатися на політичні теми в Тюрингії?",
         "a": "при церквах",
         "b": "у Центрі консультування споживачів",
-        "c": "у Державному агентстві громадянської освіти",
+        "c": "у Земельному агентстві громадянської освіти",
         "d": "в управлінні охорони громадського порядку муніципалітету",
         "context": "У Тюрингії існують різні установи, які пропонують політичну освіту та інформацію. Важливою точкою контакту є Державний центр громадянської освіти, який надає незалежну інформацію на політичні теми та організовує заходи. У той час як управління охорони громадського порядку в основному займається адміністративними питаннями, церкви та споживчі центри пропонують інші послуги, але без явної політичної освіти. Тому Державне агентство громадянської освіти є найбільш підходящим закладом для отримання всебічної інформації на політичні теми та використання освітніх можливостей."
       },
@@ -32426,7 +32426,7 @@
         "context": "تورينغن هي دولة في وسط ألمانيا ، تشتهر بتاريخها الغني وأهميتها الثقافية. لديها العديد من المدن المعروفة ، بما في ذلك جينا ، المعروفة بجامعتها ومؤسساتها العلمية. جيرا ، التي تشتهر بالهندسة المعمارية والمعارض الفنية. وأيزيناخ ، مسقط رأس يوهان سيباستيان باخ وموقع فارتبورغ. العاصمة ، وهي مركز إداري وثقافي مهم ، هي إرفورت. يختبر هذا السؤال معرفتك بالهيكل الجغرافي والسياسي لدولة تورينغن."
       },
       "uk": {
-        "question": "Столиця держави Тюрингія називається ...",
+        "question": "Столиця землі Тюрингія називається ...",
         "a": "Айзенах",
         "b": "Ерфурт",
         "c": "Гера",
