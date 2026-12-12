@@ -6765,7 +6765,7 @@
       "tr": {
         "question": "Almanya'da Paskalya geleneği nedir?",
         "a": "Kapının önüne balkabağı koymak",
-        "b": "bir Noel ağacını süslemek için",
+        "b": "Noel ağacı süslemek",
         "c": "Boya yumurtaları",
         "d": "Havaya füzeler fırlatın",
         "context": "Paskalya, Almanya'da İsa'nın dirilişini kutlayan önemli bir Hıristiyan bayramıdır. Doğurganlığı ve yeni yaşamı temsil eden sembolik bir anlamı olan Paskalya yumurtalarını boyamak da dahil olmak üzere birçok geleneğe sahiptir. Bu boyalı yumurtalar genellikle Paskalya yumurtası avı sırasında gizlenir ve bulunur. Noel'den farklı olarak Noel ağaçlarını süsleme geleneği yoktur ve Cadılar Bayramı'ndan farklı olarak kapının önüne balkabağı konulmaz. Roketler geleneksel olarak Paskalya'da değil, Yılbaşı Gecesi'nde ateşlenir. Bu yüzden Paskalya'daki ana gelenek boyamak ve yumurta aramaktır."
@@ -6781,7 +6781,7 @@
       "fr": {
         "question": "Qu’est-ce qu’une coutume de Pâques en Allemagne ?",
         "a": "Mettre des citrouilles devant la porte",
-        "b": "pour décorer un sapin de Noël",
+        "b": "Décorer un sapin de Noël",
         "c": "Peindre des œufs",
         "d": "Tirez des missiles en l’air",
         "context": "Pâques est une fête chrétienne importante en Allemagne qui célèbre la résurrection de Jésus. Il a de nombreuses traditions, y compris la peinture d’œufs de Pâques, qui a une signification symbolique qui représente la fertilité et une nouvelle vie. Ces œufs peints sont souvent cachés et trouvés lors des chasses aux œufs de Pâques. Contrairement à Noël, il n’y a pas de coutume de décorer les arbres de Noël, et contrairement à Halloween, les citrouilles ne sont pas placées devant la porte. Les fusées ne sont pas traditionnellement allumées à Pâques, mais plutôt le soir du Nouvel An. Ainsi, la coutume principale à Pâques est la peinture et la recherche d’œufs."
@@ -6796,8 +6796,8 @@
       },
       "uk": {
         "question": "Який звичай на Великдень у Німеччині?",
-        "a": "Ставимо гарбузи перед дверима",
-        "b": "для прикраси новорічної ялинки",
+        "a": "Ставити гарбузи перед дверима",
+        "b": "Прикрашати ялинку",
         "c": "Розфарбовуємо яйця",
         "d": "Стріляти ракетами в повітря",
         "context": "Великдень є важливим християнським святом у Німеччині, яке святкує воскресіння Ісуса. Він має багато традицій, у тому числі розпис великодніх яєць, що має символічне значення, яке уособлює родючість і нове життя. Ці фарбовані яйця часто ховають і знаходять під час полювання за великодніми яйцями. На відміну від Різдва, тут немає звичаю прикрашати ялинки, і на відміну від Хеллоуїна, гарбузи не ставлять перед дверима. Ракети традиційно запалюють не на Великдень, а скоріше в новорічну ніч. Тож головний звичай на Великдень – це розпис та пошук яєць."
@@ -23230,7 +23230,7 @@
         "question": "What do you call the head of government of the city-state of Berlin?",
         "a": "Governing Mayor",
         "b": "President of the Senate",
-        "c": "Prime Minister",
+        "c": "Minister-President",
         "d": "Lord Mayor",
         "context": "Berlin is a city-state in Germany, which means that it is both a city and a federal state. Unlike ordinary cities, Berlin has a unique government structure. The head of government is at the head of the Berlin state government and represents the city-state at the federal political level. This position is comparable to a prime minister in other federal states, but with specific titles that reflect the urban and political character of Berlin. The inhabitants of Berlin elect him or her through the election of the House of Representatives."
       },
@@ -23238,7 +23238,7 @@
         "question": "Berlin şehir devletinin hükümet başkanına ne diyorsunuz?",
         "a": "İktidar Belediye Başkanı",
         "b": "Senato Başkanı",
-        "c": "Başbakan",
+        "c": "Eyalet Başbakanı",
         "d": "Belediye Başkanı",
         "context": "Berlin, Almanya'da bir şehir devletidir, yani hem şehir hem de federal bir devlettir. Sıradan şehirlerin aksine, Berlin'in kendine özgü bir hükümet yapısı vardır. Hükümet başkanı, Berlin eyalet hükümetinin başındadır ve şehir devletini federal siyasi düzeyde temsil eder. Bu pozisyon, diğer federal eyaletlerdeki bir başbakanla karşılaştırılabilir, ancak Berlin'in kentsel ve politik karakterini yansıtan belirli unvanlara sahiptir. Berlin sakinleri, Temsilciler Meclisi seçimleri yoluyla onu seçerler."
       },
@@ -23246,7 +23246,7 @@
         "question": "Как вы называете главу правительства города-государства Берлина?",
         "a": "Правящий мэр",
         "b": "Председатель Сената",
-        "c": "Премьер-министр",
+        "c": "Министр-президент",
         "d": "Лорд-мэр",
         "context": "Берлин является городом-государством в Германии, а это значит, что он одновременно и город, и федеральная земля. В отличие от обычных городов, Берлин имеет уникальную структуру управления. Глава правительства является главой правительства земли Берлин и представляет город-государство на федеральном политическом уровне. Эта должность сравнима с должностью премьер-министра в других федеральных землях, но с конкретными титулами, отражающими городской и политический характер Берлина. Жители Берлина избирают его путем выборов в Палату представителей."
       },
@@ -23254,7 +23254,7 @@
         "question": "Comment appelle-t-on le chef du gouvernement de la cité-État de Berlin ?",
         "a": "Maire en charge",
         "b": "Président du Sénat",
-        "c": "Premier ministre",
+        "c": "Ministre-président",
         "d": "Maire",
         "context": "Berlin est une cité-État en Allemagne, ce qui signifie qu’elle est à la fois une ville et un État fédéral. Contrairement aux villes ordinaires, Berlin a une structure gouvernementale unique. Le chef du gouvernement est à la tête du gouvernement du Land de Berlin et représente la cité-État au niveau politique fédéral. Ce poste est comparable à celui d’un Premier ministre dans d’autres Länder, mais avec des titres spécifiques qui reflètent le caractère urbain et politique de Berlin. Les Berlinois l’élisent par le biais de l’élection de la Chambre des représentants."
       },
@@ -23262,7 +23262,7 @@
         "question": "ماذا تسمي رئيس حكومة مدينة برلين؟",
         "a": "رئيس البلدية الحاكم",
         "b": "رئيس مجلس الشيوخ",
-        "c": "رئيس الوزراء",
+        "c": "رئيس وزراء الولاية",
         "d": "اللورد العمدة",
         "context": "برلين هي دولة مدينة في ألمانيا ، مما يعني أنها مدينة ودولة فيدرالية. على عكس المدن العادية ، تتمتع برلين بهيكل حكومي فريد. رئيس الحكومة على رأس حكومة ولاية برلين ويمثل دولة المدينة على المستوى السياسي الفيدرالي. هذا المنصب يمكن مقارنته برئيس وزراء في الولايات الفيدرالية الأخرى ، ولكن بألقاب محددة تعكس الطابع الحضري والسياسي لبرلين. ينتخبه سكان برلين من خلال انتخاب مجلس النواب."
       },
@@ -23270,7 +23270,7 @@
         "question": "Як ви називаєте главу уряду міста-держави Берлін?",
         "a": "Керуючий міський голова",
         "b": "Голова Сенату",
-        "c": "Прем'єр-міністр",
+        "c": "Міністр-президент",
         "d": "Лорд-мер",
         "context": "Берлін є містом-державою в Німеччині, а це означає, що він є одночасно і містом, і федеративною землею. На відміну від звичайних міст, Берлін має унікальну державну структуру. Глава уряду стоїть на чолі уряду землі Берлін і представляє місто-державу на федеральному політичному рівні. Цю посаду можна порівняти з посадою прем'єр-міністра в інших федеральних землях, але зі специфічними титулами, які відображають міський і політичний характер Берліна. Жителі Берліна обирають його шляхом обрання Палати представників."
       },
@@ -23278,7 +23278,7 @@
         "question": "आप बर्लिन के शहर-राज्य की सरकार के प्रमुख को क्या कहते हैं?",
         "a": "शासी महापौर",
         "b": "सीनेट के अध्यक्ष",
-        "c": "प्रधानमंत्री",
+        "c": "मंत्री-राष्ट्रपति",
         "d": "लॉर्ड मेयर",
         "context": "बर्लिन जर्मनी में एक शहर-राज्य है, जिसका अर्थ है कि यह एक शहर और संघीय राज्य दोनों है। सामान्य शहरों के विपरीत, बर्लिन में एक अद्वितीय सरकारी संरचना है। सरकार का प्रमुख बर्लिन राज्य सरकार के प्रमुख होता है और संघीय राजनीतिक स्तर पर शहर-राज्य का प्रतिनिधित्व करता है। यह स्थिति अन्य संघीय राज्यों में एक प्रधान मंत्री के बराबर है, लेकिन विशिष्ट शीर्षकों के साथ जो बर्लिन के शहरी और राजनीतिक चरित्र को दर्शाते हैं। बर्लिन के निवासी प्रतिनिधि सभा के चुनाव के माध्यम से उसे चुनते हैं।"
       }
@@ -24649,7 +24649,7 @@
       "en": {
         "question": "What do you call the head of government of the city-state of Bremen?",
         "a": "President of the Senate",
-        "b": "Prime Minister",
+        "b": "Minister-President",
         "c": "Governing Mayor",
         "d": "First Mayor",
         "context": "The city-state of Bremen is one of the 16 federal states of Germany and consists of the cities of Bremen and Bremerhaven. The head of government of the city-state has a special title that is unique compared to other federal states. While Berlin, for example, has a \"Governing Mayor\" and Hamburg has a \"First Mayor\", Bremen is organized differently. The answer options offer different titles that are used in different German regions for heads of government. The task is to identify the special title of the head of government of Bremen."
@@ -24657,7 +24657,7 @@
       "tr": {
         "question": "Bremen şehir devletinin hükümet başkanına ne diyorsunuz?",
         "a": "Senato Başkanı",
-        "b": "Başbakan",
+        "b": "Eyalet Başbakanı",
         "c": "İktidar Belediye Başkanı",
         "d": "İlk Belediye Başkanı",
         "context": "Bremen şehir devleti, Almanya'nın 16 federal eyaletinden biridir ve Bremen ve Bremerhaven şehirlerinden oluşur. Şehir devletinin hükümet başkanı, diğer federal eyaletlere kıyasla benzersiz olan özel bir unvana sahiptir. Örneğin Berlin'de bir \"İktidar Belediye Başkanı\" ve Hamburg'da bir \"Birinci Belediye Başkanı\" varken, Bremen farklı bir şekilde örgütlenmiştir. Yanıt seçenekleri, Almanya'nın farklı bölgelerinde hükümet başkanları için kullanılan farklı başlıklar sunuyor. Görev, Bremen hükümet başkanının özel unvanını belirlemektir."
@@ -24665,7 +24665,7 @@
       "ru": {
         "question": "Как вы называете главу правительства города-государства Бремен?",
         "a": "Председатель Сената",
-        "b": "Премьер-министр",
+        "b": "Министр-президент",
         "c": "Правящий мэр",
         "d": "Первый мэр",
         "context": "Город-государство Бремен является одной из 16 федеральных земель Германии и состоит из городов Бремен и Бремерхафен. Глава правительства города-государства имеет особый титул, который уникален по сравнению с другими федеральными землями. В то время как в Берлине, например, есть «правящий мэр», а в Гамбурге — «первый мэр», Бремен организован иначе. Варианты ответов предлагают различные должности, которые используются в разных регионах Германии для обозначения глав правительств. Задача состоит в том, чтобы определить специальный титул главы правительства Бремена."
@@ -24673,7 +24673,7 @@
       "fr": {
         "question": "Comment appelle-t-on le chef du gouvernement de la cité-État de Brême ?",
         "a": "Président du Sénat",
-        "b": "Premier ministre",
+        "b": "Ministre-président",
         "c": "Maire en charge",
         "d": "Premier maire",
         "context": "La cité-État de Brême est l’un des 16 Länder d’Allemagne et se compose des villes de Brême et de Bremerhaven. Le chef du gouvernement de la cité-État a un titre spécial qui est unique par rapport aux autres États fédéraux. Alors que Berlin, par exemple, a un « maire gouverneur » et Hambourg a un « premier maire », Brême est organisée différemment. Les options de réponse proposent différents titres qui sont utilisés dans différentes régions allemandes pour les chefs de gouvernement. Il s’agit d’identifier le titre spécial du chef du gouvernement de Brême."
@@ -24681,7 +24681,7 @@
       "ar": {
         "question": "ماذا تسمي رئيس حكومة مدينة بريمن؟",
         "a": "رئيس مجلس الشيوخ",
-        "b": "رئيس الوزراء",
+        "b": "رئيس وزراء الولاية",
         "c": "رئيس البلدية الحاكم",
         "d": "العمدة الأول",
         "context": "مدينة بريمن هي واحدة من 16 ولاية فيدرالية في ألمانيا وتتكون من مدينتي بريمن وبريمرهافن. رئيس حكومة المدينة يحمل لقبا خاصا فريدا مقارنة بالولايات الفيدرالية الأخرى. في حين أن برلين ، على سبيل المثال ، لديها \"عمدة حاكم\" وهامبورغ لديها \"عمدة أول\" ، فإن بريمن منظمة بشكل مختلف. تقدم خيارات الإجابة ألقابا مختلفة تستخدم في مناطق ألمانية مختلفة لرؤساء الحكومات. وتتمثل المهمة في تحديد اللقب الخاص لرئيس حكومة بريمن."
@@ -24689,7 +24689,7 @@
       "uk": {
         "question": "Як називають главу уряду міста-держави Бремен?",
         "a": "Голова Сенату",
-        "b": "Прем'єр-міністр",
+        "b": "Міністр-президент",
         "c": "Керуючий міський голова",
         "d": "Перший міський голова",
         "context": "Місто-земля Бремен є однією з 16 федеральних земель Німеччини і складається з міст Бремен і Бремерхафен. Глава уряду міста-держави має особливий титул, який є унікальним в порівнянні з іншими федеральними землями. У той час як у Берліні, наприклад, є «Керуючий мер», а в Гамбурзі – «Перший мер», у Бремені все організовано інакше. Варіанти відповідей пропонують різні назви, які використовуються в різних регіонах Німеччини для позначення глав урядів. Завдання полягає у визначенні особливого титулу глави уряду Бремена."
@@ -24697,7 +24697,7 @@
       "hi": {
         "question": "आप ब्रेमेन शहर-राज्य की सरकार के प्रमुख को क्या कहते हैं?",
         "a": "सीनेट के अध्यक्ष",
-        "b": "प्रधानमंत्री",
+        "b": "मंत्री-राष्ट्रपति",
         "c": "शासी महापौर",
         "d": "प्रथम महापौर",
         "context": "ब्रेमेन शहर-राज्य जर्मनी के 16 संघीय राज्यों में से एक है और इसमें ब्रेमेन और ब्रेमेरहेवन शहर शामिल हैं। शहर-राज्य की सरकार के प्रमुख का एक विशेष शीर्षक होता है जो अन्य संघीय राज्यों की तुलना में अद्वितीय होता है। जबकि बर्लिन, उदाहरण के लिए, एक \"गवर्निंग मेयर\" है और हैम्बर्ग में \"फर्स्ट मेयर\" है, ब्रेमेन अलग तरह से आयोजित किया जाता है। उत्तर विकल्प विभिन्न शीर्षक प्रदान करते हैं जो विभिन्न जर्मन क्षेत्रों में सरकार के प्रमुखों के लिए उपयोग किए जाते हैं। कार्य ब्रेमेन की सरकार के प्रमुख के विशेष शीर्षक की पहचान करना है।"
@@ -25360,7 +25360,7 @@
         "question": "What is the head of government of the city-state of Hamburg called?",
         "a": "First Mayor",
         "b": "Lord Mayor",
-        "c": "Prime Minister",
+        "c": "Minister-President",
         "d": "Governing Senator",
         "context": "Hamburg is a German city-state that is both a city and an independent federal state. As such, Hamburg has its own government with a head of government at the top. This position is comparable to a Minister-President in other German states, but in city-states the designation often differs. Since Hamburg has a unique political structure, the right title for the head of government is crucial to understand the administration and political processes of the city-state."
       },
@@ -25368,7 +25368,7 @@
         "question": "Hamburg şehir devletinin hükümet başkanına ne denir?",
         "a": "İlk Belediye Başkanı",
         "b": "Belediye Başkanı",
-        "c": "Başbakan",
+        "c": "Eyalet Başbakanı",
         "d": "Yönetim Senatörü",
         "context": "Hamburg, hem bir şehir hem de bağımsız bir federal devlet olan bir Alman şehir devletidir. Bu nedenle, Hamburg'un en tepesinde bir hükümet başkanı olan kendi hükümeti var. Bu pozisyon, diğer Alman eyaletlerindeki bir Başbakan ile karşılaştırılabilir, ancak şehir devletlerinde atama genellikle farklıdır. Hamburg benzersiz bir siyasi yapıya sahip olduğundan, hükümet başkanı için doğru unvan, şehir devletinin yönetimini ve siyasi süreçlerini anlamak için çok önemlidir."
       },
@@ -25376,7 +25376,7 @@
         "question": "Как называется глава правительства города-государства Гамбург?",
         "a": "Первый мэр",
         "b": "Лорд-мэр",
-        "c": "Премьер-министр",
+        "c": "Министр-президент",
         "d": "Правящий сенатор",
         "context": "Гамбург – немецкий город-государство, который является одновременно городом и независимой федеральной землей. Таким образом, в Гамбурге есть собственное правительство с главой правительства во главе. В других землях Германии эта должность сравнима с должностью министра-президента, но в городах-государствах это звание часто отличается. Поскольку Гамбург имеет уникальную политическую структуру, правильный титул главы правительства имеет решающее значение для понимания управления и политических процессов города-государства."
       },
@@ -25384,7 +25384,7 @@
         "question": "Comment s’appelle le chef du gouvernement de la cité-État de Hambourg ?",
         "a": "Premier maire",
         "b": "Maire",
-        "c": "Premier ministre",
+        "c": "Ministre-président",
         "d": "Sénateur au pouvoir",
         "context": "Hambourg est une cité-État allemande qui est à la fois une ville et un État fédéral indépendant. En tant que tel, Hambourg a son propre gouvernement avec un chef de gouvernement au sommet. Cette position est comparable à celle d’un ministre-président dans d’autres Länder allemands, mais dans les cités-États, la désignation diffère souvent. Étant donné que Hambourg a une structure politique unique, le bon titre pour le chef du gouvernement est crucial pour comprendre l’administration et les processus politiques de la cité-État."
       },
@@ -25392,7 +25392,7 @@
         "question": "ماذا يسمى رئيس حكومة مدينة هامبورغ؟",
         "a": "العمدة الأول",
         "b": "اللورد العمدة",
-        "c": "رئيس الوزراء",
+        "c": "رئيس وزراء الولاية",
         "d": "عضو مجلس الشيوخ الحاكم",
         "context": "هامبورغ هي دولة مدينة ألمانية وهي مدينة ودولة فيدرالية مستقلة. على هذا النحو ، فإن هامبورغ لديها حكومتها الخاصة مع رئيس حكومة في القمة. هذا المنصب يمكن مقارنته برئيس وزراء الولاية في الولايات الألمانية الأخرى ، ولكن غالبا ما يختلف التعيين في دول المدن. نظرا لأن هامبورغ لديها هيكل سياسي فريد من نوعه ، فإن اللقب المناسب لرئيس الحكومة أمر بالغ الأهمية لفهم الإدارة والعمليات السياسية لدولة المدينة."
       },
@@ -25400,7 +25400,7 @@
         "question": "Як називається глава уряду міста-держави Гамбург?",
         "a": "Перший міський голова",
         "b": "Лорд-мер",
-        "c": "Прем'єр-міністр",
+        "c": "Міністр-президент",
         "d": "Правлячий сенатор",
         "context": "Гамбург – німецьке місто-земля, яке є одночасно і містом, і самостійною федеральною землею. Таким чином, у Гамбурзі є власний уряд з главою уряду на чолі. Цю посаду можна порівняти з посадою міністра-президента в інших німецьких землях, але в містах-державах це позначення часто відрізняється. Оскільки Гамбург має унікальну політичну структуру, правильний титул глави уряду має вирішальне значення для розуміння адміністрації та політичних процесів міста-держави."
       },
@@ -25408,7 +25408,7 @@
         "question": "हैम्बर्ग शहर-राज्य की सरकार के प्रमुख को क्या कहा जाता है?",
         "a": "प्रथम महापौर",
         "b": "लॉर्ड मेयर",
-        "c": "प्रधानमंत्री",
+        "c": "मंत्री-राष्ट्रपति",
         "d": "शासी सीनेटर",
         "context": "हैम्बर्ग एक जर्मन शहर-राज्य है जो एक शहर और एक स्वतंत्र संघीय राज्य दोनों है। जैसे, हैम्बर्ग की अपनी सरकार है जिसमें शीर्ष पर सरकार का प्रमुख है। यह स्थिति अन्य जर्मन राज्यों में एक मंत्री-राष्ट्रपति के बराबर है, लेकिन शहर-राज्यों में पदनाम अक्सर भिन्न होता है। चूंकि हैम्बर्ग में एक अद्वितीय राजनीतिक संरचना है, इसलिए सरकार के प्रमुख के लिए सही शीर्षक शहर-राज्य के प्रशासन और राजनीतिक प्रक्रियाओं को समझने के लिए महत्वपूर्ण है।"
       }
