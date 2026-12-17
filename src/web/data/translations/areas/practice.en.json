@@ -26,6 +26,7 @@
   "practice_feedback_correct": "Correct!",
   "practice_feedback_wrong": "Not quite – the right answer is {letter}.",
   "practice_explanation_empty": "There is no explanation for this question yet.",
+  "practice_explanation_language": "Explanation language",
   "practice_translation_language": "Translation language",
   "practice_translation_empty": "There is no translation for this question yet.",
   "practice_keyboard_hint": "Keys: 1–4 answer · Enter check or next · S skip · F flag",

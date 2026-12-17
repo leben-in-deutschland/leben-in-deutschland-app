@@ -26,6 +26,7 @@
   "practice_feedback_correct": "Richtig!",
   "practice_feedback_wrong": "Leider nein – richtig ist {letter}.",
   "practice_explanation_empty": "Für diese Frage gibt es noch keine Erklärung.",
+  "practice_explanation_language": "Sprache der Erklärung",
   "practice_translation_language": "Sprache der Übersetzung",
   "practice_translation_empty": "Für diese Frage gibt es noch keine Übersetzung.",
   "practice_keyboard_hint": "Tasten: 1–4 Antwort · Enter prüfen oder weiter · S überspringen · F markieren",
