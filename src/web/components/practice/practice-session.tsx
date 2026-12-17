@@ -322,6 +322,7 @@ export function PracticeSession({ user, mode, category, sessionSize, startNum }:
                         key={`explain:${questionKey}:${appLanguage}`}
                         num={question.num}
                         language={appLanguage}
+                        translationLanguage={translationLanguage}
                         defaultOpen={!graded.correct}
                         t={t}
                     />
