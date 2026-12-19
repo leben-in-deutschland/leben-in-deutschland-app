@@ -615,7 +615,7 @@
         "b": "1930",
         "c": "1938",
         "d": "1945",
-        "context": "ويشير السؤال إلى الأحداث التاريخية لما يسمى ب \"ليلة الكريستال\"، التي وقعت ليلة 9 إلى 10 تشرين الثاني/نوفمبر 1938. في تلك الليلة، نظم النازيون هجمات عنيفة ضد المؤسسات اليهودية في ألمانيا، بما في ذلك المعابد اليهودية والشركات والمنازل. شكلت هذه الأحداث نقطة تحول دراماتيكية في اضطهاد النظام النازي المنهجي لليهود وغالبا ما ينظر إليها على أنها بداية للعنف المنظم الذي أدى إلى التصعيد النهائي لاضطهاد اليهود. وبالتالي فإن الإجابة الصحيحة على السؤال المطروح هي c: 1938."
+        "context": "ويشير السؤال إلى الأحداث التاريخية لما يسمى بـ\"ليلة الكريستال\"، التي وقعت ليلة 9 إلى 10 تشرين الثاني/نوفمبر 1938. في تلك الليلة، نظم النازيون هجمات عنيفة ضد المؤسسات اليهودية في ألمانيا، بما في ذلك المعابد اليهودية والشركات والمنازل. شكلت هذه الأحداث نقطة تحول دراماتيكية في اضطهاد النظام النازي المنهجي لليهود وغالبا ما ينظر إليها على أنها بداية للعنف المنظم الذي أدى إلى التصعيد النهائي لاضطهاد اليهود. وبالتالي فإن الإجابة الصحيحة على السؤال المطروح هي c: 1938."
       },
       "uk": {
         "question": "У якому році нацисти зруйнували синагоги та єврейські крамниці в Німеччині?",
@@ -823,7 +823,7 @@
         "context": "Claus Schenk Graf von Stauffenberg était une figure centrale de la résistance allemande contre Adolf Hitler pendant la Seconde Guerre mondiale. Il est surtout connu pour son rôle dans la tentative d’assassinat d’Hitler le 20 juillet 1944. Lui et d’autres officiers avaient l’intention de tuer Hitler afin de renverser le régime nazi et de mettre fin à la guerre. La tentative d’assassinat dans la Tanière du Loup échoua et Stauffenberg fut exécuté le même jour. Ses actions continuent d’être un symbole de résistance contre l’injustice du national-socialisme."
       },
       "ar": {
-        "question": "اشتهر كلاوس شينك جراف فون شتاوفنبرغ ب ...",
+        "question": "اشتهر كلاوس شينك جراف فون شتاوفنبرغ بـ...",
         "a": "فاز بميدالية ذهبية في دورة الألعاب الأولمبية الصيفية لعام 1936.",
         "b": "بناء مبنى الرايخستاغ.",
         "c": "تطور الفيرماخت.",
@@ -2243,7 +2243,7 @@
         "context": "La question fait référence aux « Stolpersteine », de petites plaques en laiton posées sur les trottoirs pour commémorer les victimes du national-socialisme. Les pierres d’achoppement sont un projet de l’artiste Gunter Demnig et portent le nom, la date de naissance et des informations sur le sort des victimes. Ils seront placés devant les anciennes maisons des victimes et ont pour but de faire réfléchir les passants sur l’histoire et le destin individuel des millions de personnes qui ont été persécutées et assassinées pendant l’Holocauste. Ces pierres offrent une culture personnelle et locale du souvenir."
       },
       "ar": {
-        "question": "ما الذي يذكرنا به ما يسمى ب \"ستولبرشتاين\" في ألمانيا؟",
+        "question": "ما الذي يذكرنا به ما يسمى بـ\"ستولبرشتاين\" في ألمانيا؟",
         "a": "إلى السياسيين الألمان المشهورين",
         "b": "إلى ضحايا الاشتراكية القومية",
         "c": "عدد الوفيات الناجمة عن حوادث المرور",
@@ -17793,7 +17793,7 @@
       },
       "ar": {
         "question": "ما هي شهادة ترك المدرسة التي تحتاجها عادة لبدء الدراسة في إحدى الجامعات في ألمانيا؟",
-        "a": "ال Abitur",
+        "a": "شهادة Abitur",
         "b": "دبلوم",
         "c": "التوكيل الرسمي",
         "d": "فحص الرجل المحترف",
@@ -18289,7 +18289,7 @@
         "context": "En Allemagne, l’année de la séparation est une obligation légale pour les couples qui souhaitent divorcer. Cette année permet aux époux de reconsidérer la décision finale de séparation. Pendant l’année de la séparation, les époux vivent séparément pour vérifier si le mariage ne peut effectivement plus être sauvé. Le respect de l’année de séparation est une condition préalable au divorce, qui peut ensuite être demandé devant le tribunal de la famille. Cette réglementation vise à prévenir les décisions impulsives et à offrir la possibilité d’une conciliation."
       },
       "ar": {
-        "question": "في ألمانيا، يسمح للأزواج بالطلاق. في معظم الأحيان، يتعين عليهم الامتثال ل \"سنة الانفصال\". ماذا يعني ذلك؟",
+        "question": "في ألمانيا، يسمح للأزواج بالطلاق. في معظم الأحيان، يتعين عليهم الامتثال لـ\"سنة الانفصال\". ماذا يعني ذلك؟",
         "a": "تستغرق عملية الطلاق سنة واحدة.",
         "b": "الزوجان متزوجان لمدة عام واحد، ثم الطلاق ممكن.",
         "c": "حق الزيارة للأطفال صالح لمدة سنة واحدة.",
@@ -18431,12 +18431,12 @@
         "context": "L’Abitur est l’examen final d’un lycée en Allemagne, qui est nécessaire pour accéder aux universités et aux collèges. Les adultes qui souhaitent rattraper leur retard sur l’Abitur ont la possibilité de le faire dans les lycées du soir. Ces établissements offrent des horaires de cours flexibles pour donner aux professionnels ou à ceux qui ont d’autres engagements la possibilité d’obtenir les qualifications nécessaires. Les universités privées, les collèges et les collèges n’offrent pas la possibilité de rattraper leur retard sur l’Abitur, mais se concentrent sur d’autres objectifs éducatifs et qualifications."
       },
       "ar": {
-        "question": "امرأة بالغة تريد اللحاق ب Abitur في ألمانيا. يمكنها أن تفعل ذلك في ...",
+        "question": "امرأة بالغة تريد اللحاق بـAbitur في ألمانيا. يمكنها أن تفعل ذلك في ...",
         "a": "جامعة.",
         "b": "مدرسة ثانوية مسائية.",
         "c": "مدرسة أساسية (Hauptschule).",
         "d": "جامعة خاصة.",
-        "context": "Abitur هو الامتحان النهائي في مدرسة قواعد اللغة في ألمانيا، وهو أمر ضروري للوصول إلى الجامعات والكليات. البالغون الذين يرغبون في اللحاق ب Abitur لديهم الفرصة للقيام بذلك في المدارس الثانوية المسائية. تقدم هذه المؤسسات أوقاتا دراسية مرنة لمنح المهنيين أو أولئك الذين لديهم التزامات أخرى الفرصة لاكتساب المؤهلات اللازمة. لا توفر الجامعات الخاصة والمدارس الإعدادية والكليات الفرصة للحاق بالركب، ولكنها تركز على الأهداف والمؤهلات التعليمية الأخرى."
+        "context": "Abitur هو الامتحان النهائي في مدرسة قواعد اللغة في ألمانيا، وهو أمر ضروري للوصول إلى الجامعات والكليات. البالغون الذين يرغبون في اللحاق بـAbitur لديهم الفرصة للقيام بذلك في المدارس الثانوية المسائية. تقدم هذه المؤسسات أوقاتا دراسية مرنة لمنح المهنيين أو أولئك الذين لديهم التزامات أخرى الفرصة لاكتساب المؤهلات اللازمة. لا توفر الجامعات الخاصة والمدارس الإعدادية والكليات الفرصة للحاق بالركب، ولكنها تركز على الأهداف والمؤهلات التعليمية الأخرى."
       },
       "uk": {
         "question": "Доросла жінка хоче отримати в Німеччині атестат зрілості (Abitur), якого в неї ще немає. Вона може зробити це в ...",
@@ -18649,7 +18649,7 @@
         "b": "البحث عن التلمذة الصناعية",
         "c": "الإقرار الضريبي",
         "d": "تأمين صحي",
-        "context": "مركز المعلومات المهنية (BIZ) هو مؤسسة تابعة لوكالة التوظيف الفيدرالية في ألمانيا تدعم الشباب والباحثين عن عمل في التوجيه المهني والتخطيط الوظيفي. يوفر الموارد والمشورة بشأن مختلف الفرص الوظيفية والتدريب. يمكن ل BIZ المساعدة في التعرف على المهن المختلفة وتحديد المهارات المهنية والعثور على التدريب المهني المناسب. يتمثل أحد الأهداف الرئيسية ل BIZ في دعم البحث عن التدريب المهني من خلال توفير معلومات حول أماكن التدريب المهني المفتوحة واستراتيجيات تطبيق التدريس."
+        "context": "مركز المعلومات المهنية (BIZ) هو مؤسسة تابعة لوكالة التوظيف الفيدرالية في ألمانيا تدعم الشباب والباحثين عن عمل في التوجيه المهني والتخطيط الوظيفي. يوفر الموارد والمشورة بشأن مختلف الفرص الوظيفية والتدريب. يمكن لـBIZ المساعدة في التعرف على المهن المختلفة وتحديد المهارات المهنية والعثور على التدريب المهني المناسب. يتمثل أحد الأهداف الرئيسية لـBIZ في دعم البحث عن التدريب المهني من خلال توفير معلومات حول أماكن التدريب المهني المفتوحة واستراتيجيات تطبيق التدريس."
       },
       "uk": {
         "question": "Інформаційний центр кар'єри BIZ при Федеральному агентстві зайнятості в Німеччині допомагає з ...",
@@ -18786,7 +18786,7 @@
         "context": "À l’âge de 30 ans, un homme qui veut rattraper son baccalauréat en Allemagne est à la recherche de possibilités d’éducation pour les adultes. Comme le diplôme d’études secondaires est une condition préalable à l’admission à l’université, il explore des options adaptées aux besoins des adultes qui travaillent. Les lycées du soir proposent des horaires d’apprentissage flexibles et des programmes spécialement développés pour l’acquisition ultérieure de l’Abitur. En comparaison, les établissements d’enseignement secondaire du premier cycle ne sont pas spécialisés dans l’attribution de l’Abitur. Les collèges et les universités privées exigent généralement un diplôme d’études secondaires déjà obtenu."
       },
       "ar": {
-        "question": "رجل يريد اللحاق ب Abitur في ألمانيا في سن الثلاثين. أين يمكنه أن يفعل ذلك؟ في...",
+        "question": "رجل يريد اللحاق بـAbitur في ألمانيا في سن الثلاثين. أين يمكنه أن يفعل ذلك؟ في...",
         "a": "جامعة.",
         "b": "مدرسة ثانوية مسائية.",
         "c": "مدرسة أساسية (Hauptschule).",
@@ -20490,7 +20490,7 @@
         "context": "Les « Traités de Rome » sont considérés comme la pierre angulaire de l’Union européenne et ont été signés le 25 mars 1957. Ils ont conduit à la création de la Communauté économique européenne (CEE), qui devait faciliter les échanges économiques entre les États membres. En plus de la CEE, la Communauté européenne de l’énergie atomique (Euratom) a été fondée. Ces traités ont encouragé le libre-échange et une coopération économique plus étroite en Europe. Les autres options proposées, telles que l’établissement de la ligne Oder-Neisse, l’adhésion de l’Allemagne à l’OTAN ou les réparations, ne font pas partie du traité de Rome. L’option b est donc correcte."
       },
       "ar": {
-        "question": "في عام 2007، تم الاحتفال بالذكرى الخمسين ل \"معاهدات روما\". ما هو محتوى العقود؟",
+        "question": "في عام 2007، تم الاحتفال بالذكرى الخمسين لـ\"معاهدات روما\". ما هو محتوى العقود؟",
         "a": "انضمام ألمانيا إلى حلف شمال الأطلسي",
         "b": "تأسيس الجماعة الاقتصادية الأوروبية (EEC)",
         "c": "التزام ألمانيا بدفع التعويضات",
@@ -30080,7 +30080,7 @@
         "b": "16",
         "c": "18",
         "d": "20",
-        "context": "في ساكسونيا أنهالت، هناك مناقشات حول سن التصويت في الانتخابات المحلية. في ألمانيا، يعد حق التصويت جزءا مهما من المشاركة الديمقراطية. في حين أن السن العام للتصويت في انتخابات البوندستاغ محدد ب 18 عاما، فإن الولايات الفيدرالية الفردية لديها لوائح مختلفة للانتخابات المحلية. في ساكسونيا أنهالت، تم تخفيض سن التصويت للانتخابات المحلية من أجل منح الشباب مزيدا من التأثير في العمليات السياسية. ويتماشى ذلك مع الاتجاه العام نحو زيادة المشاركة السياسية بين الشباب. ولكن في أي عمر يمكنك التصويت فيه بالفعل أمر متروك للقرار. يحق التصويت في هذه الانتخابات ابتداءً من سن 16."
+        "context": "في ساكسونيا أنهالت، هناك مناقشات حول سن التصويت في الانتخابات المحلية. في ألمانيا، يعد حق التصويت جزءا مهما من المشاركة الديمقراطية. في حين أن السن العام للتصويت في انتخابات البوندستاغ محدد بـ18 عاما، فإن الولايات الفيدرالية الفردية لديها لوائح مختلفة للانتخابات المحلية. في ساكسونيا أنهالت، تم تخفيض سن التصويت للانتخابات المحلية من أجل منح الشباب مزيدا من التأثير في العمليات السياسية. ويتماشى ذلك مع الاتجاه العام نحو زيادة المشاركة السياسية بين الشباب. ولكن في أي عمر يمكنك التصويت فيه بالفعل أمر متروك للقرار. يحق التصويت في هذه الانتخابات ابتداءً من سن 16."
       },
       "uk": {
         "question": "З якого віку можна голосувати на місцевих виборах у землі Саксонія-Ангальт?",
