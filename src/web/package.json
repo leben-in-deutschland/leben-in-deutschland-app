@@ -1,6 +1,6 @@
 {
   "name": "leben-in-deutschland",
-  "version": "2.1.64",
+  "version": "2.1.65",
   "private": true,
   "scripts": {
     "dev": "next dev",
