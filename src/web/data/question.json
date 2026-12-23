@@ -18471,10 +18471,10 @@
     "translation": {
       "en": {
         "question": "In Germany, you have the best chances of getting a well-paid job if you ...",
-        "a": "is Catholic.",
-        "b": "is well educated.",
-        "c": "is a woman.",
-        "d": "is a member of a political party.",
+        "a": "are Catholic.",
+        "b": "are well educated.",
+        "c": "are a woman.",
+        "d": "are a member of a political party.",
         "context": "In Germany, the labour market is highly dependent on qualifications and professional experience. Companies are often looking for well-trained specialists who bring special knowledge and skills to the table. Especially in technical and academic professions, a high level of qualification is crucial for access to well-paid jobs. Factors such as religion, gender or political affiliation play less of a role, as professional skills and qualifications determine success in the labour market. Therefore, the correct answer to the question is that you have the best chances if you are \"well educated\"."
       },
       "tr": {
@@ -18487,42 +18487,42 @@
       },
       "ru": {
         "question": "В Германии у вас больше шансов получить хорошо оплачиваемую работу, если вы...",
-        "a": "является католиком.",
-        "b": "хорошо образован.",
-        "c": "является женщиной.",
-        "d": "является членом политической партии.",
+        "a": "являетесь католиком.",
+        "b": "хорошо образованы.",
+        "c": "являетесь женщиной.",
+        "d": "являетесь членом политической партии.",
         "context": "В Германии рынок труда в значительной степени зависит от квалификации и профессионального опыта. Компании часто ищут хорошо подготовленных специалистов, которые привносят специальные знания и навыки. Особенно в технических и академических профессиях высокий уровень квалификации имеет решающее значение для доступа к хорошо оплачиваемой работе. Такие факторы, как религия, пол или политическая принадлежность, играют меньшую роль, поскольку профессиональные навыки и квалификация определяют успех на рынке труда. Поэтому правильный ответ на вопрос заключается в том, что у вас больше шансов, если вы «хорошо образованы»."
       },
       "fr": {
         "question": "En Allemagne, vous avez les meilleures chances d’obtenir un emploi bien rémunéré si vous ...",
-        "a": "est catholique.",
-        "b": "est bien éduqué.",
-        "c": "est une femme.",
-        "d": "est membre d’un parti politique.",
+        "a": "êtes catholique.",
+        "b": "êtes bien éduqué.",
+        "c": "êtes une femme.",
+        "d": "êtes membre d’un parti politique.",
         "context": "En Allemagne, le marché du travail dépend fortement des qualifications et de l’expérience professionnelle. Les entreprises sont souvent à la recherche de spécialistes bien formés qui apportent des connaissances et des compétences particulières. En particulier dans les professions techniques et académiques, un niveau de qualification élevé est crucial pour accéder à des emplois bien rémunérés. Des facteurs tels que la religion, le sexe ou l’appartenance politique jouent un rôle moindre, car les compétences et les qualifications professionnelles déterminent la réussite sur le marché du travail. Par conséquent, la bonne réponse à la question est que vous avez les meilleures chances si vous êtes « bien éduqué »."
       },
       "ar": {
         "question": "في ألمانيا، لديك أفضل الفرص للحصول على وظيفة بأجر جيد إذا كنت ...",
         "a": "كاثوليكي.",
-        "b": "متعلمة جيدا.",
-        "c": "هي امرأة.",
+        "b": "متعلما جيدا.",
+        "c": "امرأة.",
         "d": "عضو في حزب سياسي.",
         "context": "تعتمد سوق العمل في ألمانيا بشكل كبير على المؤهلات والخبرة المهنية. غالبا ما تبحث الشركات عن متخصصين مدربين تدريبا جيدا يجلبون معرفة ومهارات خاصة إلى الطاولة. خاصة في المهن الفنية والأكاديمية، يعد المستوى العالي من المؤهلات أمرا بالغ الأهمية للوصول إلى وظائف ذات رواتب جيدة. تلعب عوامل مثل الدين أو الجنس أو الانتماء السياسي دورا أقل، حيث تحدد المهارات والمؤهلات المهنية النجاح في سوق العمل. لذلك، فإن الإجابة الصحيحة على السؤال هي أن لديك أفضل الفرص إذا كنت \"متعلما جيدا\"."
       },
       "uk": {
         "question": "У Німеччині у вас є найкращі шанси отримати добре оплачувану роботу, якщо ви ...",
         "a": "є католиком.",
-        "b": "добре освічений.",
+        "b": "добре освічені.",
         "c": "є жінкою.",
         "d": "є членом політичної партії.",
         "context": "У Німеччині ринок праці сильно залежить від кваліфікації та професійного досвіду. Компанії часто шукають добре підготовлених фахівців, які привносять спеціальні знання та навички. Особливо в технічних та академічних професіях високий рівень кваліфікації має вирішальне значення для доступу до добре оплачуваної роботи. Такі фактори, як релігія, стать або політична приналежність, відіграють меншу роль, оскільки професійні навички та кваліфікація визначають успіх на ринку праці. Тому правильна відповідь на питання полягає в тому, що у вас є найкращі шанси, якщо ви «добре освічені»."
       },
       "hi": {
         "question": "जर्मनी में, आपके पास अच्छी तनख्वाह वाली नौकरी पाने की सबसे अच्छी संभावना है यदि आप...",
-        "a": "कैथोलिक है।",
-        "b": "अच्छी तरह से शिक्षित है।",
-        "c": "एक महिला है।",
-        "d": "एक राजनीतिक दल का सदस्य है।",
+        "a": "कैथोलिक हैं।",
+        "b": "अच्छी तरह से शिक्षित हैं।",
+        "c": "एक महिला हैं।",
+        "d": "एक राजनीतिक दल के सदस्य हैं।",
         "context": "जर्मनी में, श्रम बाजार योग्यता और पेशेवर अनुभव पर अत्यधिक निर्भर है। कंपनियां अक्सर अच्छी तरह से प्रशिक्षित विशेषज्ञों की तलाश में होती हैं जो टेबल पर विशेष ज्ञान और कौशल लाते हैं। विशेष रूप से तकनीकी और शैक्षणिक व्यवसायों में, अच्छी तरह से भुगतान वाली नौकरियों तक पहुंच के लिए उच्च स्तर की योग्यता महत्वपूर्ण है। धर्म, लिंग या राजनीतिक संबद्धता जैसे कारक कम भूमिका निभाते हैं, क्योंकि पेशेवर कौशल और योग्यता श्रम बाजार में सफलता का निर्धारण करती है। इसलिए, प्रश्न का सही उत्तर यह है कि यदि आप \"अच्छी तरह से शिक्षित\" हैं तो आपके पास सबसे अच्छा मौका है।"
       }
     },
