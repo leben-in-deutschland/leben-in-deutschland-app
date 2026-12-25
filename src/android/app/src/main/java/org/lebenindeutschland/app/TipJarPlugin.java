@@ -24,6 +24,7 @@ import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
@@ -32,7 +33,7 @@ import org.json.JSONException;
 /**
  * Tip jar on Google Play Billing. It does three things: list the tip
  * products, buy one and consume it right away so it can be bought again, and
- * consume anything that was paid for but never consumed (for example after a
+ * consume tips that were paid for but never consumed (for example after a
  * crash between payment and consumption).
  *
  * A tip counts as given when it is consumed. The JavaScript side therefore
@@ -43,6 +44,9 @@ import org.json.JSONException;
 public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
 
     private static final String TAG = "TipJar";
+    private static final List<String> TIP_IDS = Collections.unmodifiableList(
+        Arrays.asList("tip_small", "tip_medium", "tip_large")
+    );
 
     private interface ResultCallback {
         void onResult(@NonNull BillingResult result);
@@ -80,12 +84,17 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
         }
     }
 
-    /** Lists the given one-time products in the requested order; missing products are left out. */
+    /** Lists the given tips in the requested order; missing products are left out. */
     @PluginMethod
     public void getProducts(PluginCall call) {
         List<String> ids = stringList(call.getArray("ids"));
         if (ids.isEmpty()) {
             call.reject("ids must be a non-empty array");
+            return;
+        }
+        ids.retainAll(TIP_IDS);
+        if (ids.isEmpty()) {
+            call.resolve(productsResult(false, Collections.emptyList()));
             return;
         }
         connect(connection -> {
@@ -103,6 +112,10 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
         String id = call.getString("id");
         if (id == null || id.isEmpty()) {
             call.reject("id must be provided");
+            return;
+        }
+        if (!TIP_IDS.contains(id)) {
+            call.resolve(outcome("unavailable", null));
             return;
         }
         if (purchaseCall != null) {
@@ -124,7 +137,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
         });
     }
 
-    /** Consumes purchases that were paid for but never consumed and reports how many. */
+    /** Consumes tips that were paid for but never consumed and reports how many. */
     @PluginMethod
     public void recoverPurchases(PluginCall call) {
         connect(connection -> {
@@ -132,7 +145,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
                 call.resolve(countResult(0));
                 return;
             }
-            recover(count -> call.resolve(countResult(count)));
+            recover(null, count -> call.resolve(countResult(count)));
         });
     }
 
@@ -154,7 +167,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
             call.resolve(outcome("cancelled", null));
         } else if (code == BillingResponseCode.ITEM_ALREADY_OWNED) {
             // An earlier tip was never consumed; consuming it now is the honest outcome.
-            recover(count -> call.resolve(outcome(count > 0 ? "purchased" : "failed", result.getDebugMessage())));
+            recover(call.getString("id"), count -> call.resolve(outcome(count > 0 ? "purchased" : "failed", result.getDebugMessage())));
         } else {
             call.resolve(outcome("failed", result.getDebugMessage()));
         }
@@ -183,60 +196,60 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
             purchaseCall = null;
             Log.i(TAG, "launch failed: code " + code + " " + launched.getDebugMessage());
             if (code == BillingResponseCode.ITEM_ALREADY_OWNED) {
-                recover(count -> call.resolve(outcome(count > 0 ? "purchased" : "failed", launched.getDebugMessage())));
+                recover(product.getProductId(), count -> call.resolve(outcome(count > 0 ? "purchased" : "failed", launched.getDebugMessage())));
             } else {
                 call.resolve(outcome("failed", launched.getDebugMessage()));
             }
         });
     }
 
-    /** Consumes every purchased item of a finished flow and resolves the call once all are settled. */
+    /** Play consumes a whole token, never one item in a bundle. Only a single known tip is safe. */
+    private static boolean isTip(Purchase purchase, @Nullable String expectedId) {
+        List<String> ids = purchase.getProducts();
+        return ids.size() == 1 && TIP_IDS.contains(ids.get(0)) && (expectedId == null || expectedId.equals(ids.get(0)));
+    }
+
     private void settle(List<Purchase> purchases, PluginCall call) {
-        List<Purchase> paid = new ArrayList<>();
-        boolean pending = false;
-        for (Purchase purchase : purchases) {
-            if (purchase.getPurchaseState() == Purchase.PurchaseState.PURCHASED) {
-                paid.add(purchase);
-            } else if (purchase.getPurchaseState() == Purchase.PurchaseState.PENDING) {
-                pending = true;
-            }
-        }
-        if (paid.isEmpty()) {
-            call.resolve(outcome(pending ? "pending" : "failed", null));
+        String id = call.getString("id");
+        boolean matchingPayment = purchases.stream().anyMatch(purchase ->
+            isTip(purchase, id) && (purchase.getPurchaseState() == Purchase.PurchaseState.PURCHASED ||
+                purchase.getPurchaseState() == Purchase.PurchaseState.PENDING)
+        );
+        if (!matchingPayment) {
+            call.resolve(outcome("failed", null));
             return;
         }
-        consumeAll(paid, consumed -> {
-            // Paid but not consumed yet (rare): the next recoverPurchases call finishes it.
+        consumePaidTips(purchases, id, consumed -> {
+            // Pending payment or paid but not consumed yet: recoverPurchases will finish it later.
             call.resolve(outcome(consumed > 0 ? "purchased" : "pending", null));
         });
     }
 
-    private void recover(CountCallback callback) {
+    private void recover(@Nullable String expectedId, CountCallback callback) {
         QueryPurchasesParams params = QueryPurchasesParams.newBuilder().setProductType(ProductType.INAPP).build();
         client.queryPurchasesAsync(params, (result, purchases) -> {
             if (result.getResponseCode() != BillingResponseCode.OK || purchases == null) {
                 callback.onCount(0);
                 return;
             }
-            List<Purchase> paid = new ArrayList<>();
-            for (Purchase purchase : purchases) {
-                if (purchase.getPurchaseState() == Purchase.PurchaseState.PURCHASED) {
-                    paid.add(purchase);
-                }
-            }
-            Log.i(TAG, "recover: " + paid.size() + " unconsumed");
-            consumeAll(paid, callback);
+            consumePaidTips(purchases, expectedId, callback);
         });
     }
 
-    private void consumeAll(List<Purchase> purchases, CountCallback callback) {
-        if (purchases.isEmpty()) {
+    private void consumePaidTips(List<Purchase> purchases, @Nullable String expectedId, CountCallback callback) {
+        List<Purchase> paid = new ArrayList<>();
+        for (Purchase purchase : purchases) {
+            if (isTip(purchase, expectedId) && purchase.getPurchaseState() == Purchase.PurchaseState.PURCHASED) {
+                paid.add(purchase);
+            }
+        }
+        if (paid.isEmpty()) {
             callback.onCount(0);
             return;
         }
-        AtomicInteger remaining = new AtomicInteger(purchases.size());
+        AtomicInteger remaining = new AtomicInteger(paid.size());
         AtomicInteger consumed = new AtomicInteger(0);
-        for (Purchase purchase : purchases) {
+        for (Purchase purchase : paid) {
             ConsumeParams params = ConsumeParams.newBuilder().setPurchaseToken(purchase.getPurchaseToken()).build();
             client.consumeAsync(params, (result, token) -> {
                 if (result.getResponseCode() == BillingResponseCode.OK) {
@@ -263,7 +276,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
             List<ProductDetails> ordered = new ArrayList<>();
             for (String id : ids) {
                 for (ProductDetails details : found) {
-                    if (id.equals(details.getProductId())) {
+                    if (id.equals(details.getProductId()) && ProductType.INAPP.equals(details.getProductType())) {
                         ordered.add(details);
                     }
                 }

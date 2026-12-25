@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:material": "node scripts/material-preview.mjs",
     "build": "next build --webpack",
     "start": "npx serve@latest out",
     "build:android": "next build --webpack && bash scripts/prepare-native.sh && npx cap sync android",

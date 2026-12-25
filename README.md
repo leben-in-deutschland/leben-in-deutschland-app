@@ -85,6 +85,12 @@ make build-sync-ios    # install, build, sync iOS     -> open src/ios/App/App.xc
 
 The learner's data is a single record in `localStorage`; a dev build therefore starts with onboarding like a fresh install.
 
+### Local checkout rehearsal (sandbox only)
+
+The optional German lesson, two PDF editions and web tips are a **local preview**, not part of the deployed site or native apps. With Stripe CLI configured for the `lid-test` sandbox profile and its five one-time products, run `npm run dev:material` from `src/web` and open `http://127.0.0.1:3918/#material`. Use Stripe test data only. No live mode or automatic tax is configured.
+
+Keep `workbook.pdf` and `teacher.pdf` outside the public repository. Set `LID_MATERIAL_DIR` to their absolute directory (defaults to the session's `HIVE_ARTIFACTS`). The preview checks the file before opening checkout. It remembers each checkout in a browser cookie for 30 days and verifies the payment with Stripe on every download, including when the return trip from Stripe was interrupted. Clearing cookies or switching browsers loses that recovery route; save the PDF for offline use. A tip never unlocks material.
+
 ## Data
 
 - **Questions** come from the official BAMF catalogue. A daily check looks for a new publication; when one appears, an agent compares it with the bundled catalogue, applies the safe part and hands the rest to a human review; the apps also refresh the catalogue over the air, at most once a day, from this repository.
