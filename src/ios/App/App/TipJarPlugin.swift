@@ -2,6 +2,9 @@ import Capacitor
 import Foundation
 import StoreKit
 
+// StoreKit's update and recovery streams include every product in the app.
+private let tipIDs: Set<String> = ["tip_small", "tip_medium", "tip_large"]
+
 /**
  Tip jar on StoreKit 2, the iOS twin of `TipJarPlugin.java`. It does three
  things: list the tip products, buy one and finish the transaction right away
@@ -30,7 +33,7 @@ public class TipJarPlugin: CAPPlugin, CAPBridgedPlugin {
     private var updates: Task<Void, Never>?
 
     override public func load() {
-        // Transactions that do not come back from purchase(): finish them at
+        // Tips that do not come back from purchase(): finish them at
         // once (Apple asks for that) and keep the credit until the next
         // recoverPurchases call counts it - like Android, which leaves such a
         // purchase unconsumed until recoverPurchases consumes and counts it.
@@ -47,14 +50,19 @@ public class TipJarPlugin: CAPPlugin, CAPBridgedPlugin {
 
     /// Lists the given consumable products in the requested order; missing products are left out.
     @objc func getProducts(_ call: CAPPluginCall) {
-        guard let ids = call.getArray("ids", String.self), !ids.isEmpty else {
+        guard let requested = call.getArray("ids", String.self), !requested.isEmpty else {
             call.reject("ids must be a non-empty array")
+            return
+        }
+        let ids = requested.filter(tipIDs.contains)
+        guard !ids.isEmpty else {
+            call.resolve(["available": false, "products": []])
             return
         }
         Task {
             do {
                 let products = try await Product.products(for: ids)
-                let ordered = ids.compactMap { id in products.first { $0.id == id } }
+                let ordered = ids.compactMap { id in products.first { $0.id == id && $0.type == .consumable } }
                 call.resolve(["available": true, "products": ordered.map(Self.describe)])
             } catch {
                 CAPLog.print("TipJar: products failed: \(error.localizedDescription)")
@@ -69,6 +77,10 @@ public class TipJarPlugin: CAPPlugin, CAPBridgedPlugin {
             call.reject("id must be provided")
             return
         }
+        guard tipIDs.contains(id) else {
+            call.resolve(Self.outcome("unavailable", nil))
+            return
+        }
         Task { @MainActor [ledger] in
             guard ledger.beginPurchase() else {
                 call.resolve(Self.outcome("failed", "A purchase is already in progress"))
@@ -76,13 +88,14 @@ public class TipJarPlugin: CAPPlugin, CAPBridgedPlugin {
             }
             defer { ledger.endPurchase() }
             do {
-                guard let product = try await Product.products(for: [id]).first else {
+                let products = try await Product.products(for: [id])
+                guard let product = products.first(where: { $0.id == id && $0.type == .consumable }) else {
                     call.resolve(Self.outcome("unavailable", "Product not found: \(id)"))
                     return
                 }
                 switch try await product.purchase() {
                 case .success(let verification):
-                    switch await ledger.settle(verification, credit: false) {
+                    switch await ledger.settle(verification, credit: false, expectedID: id) {
                     case .counted:
                         call.resolve(Self.outcome("purchased", nil))
                     case .alreadyCredited:
@@ -143,7 +156,7 @@ private enum Settlement {
     case counted
     /// Finished and credited earlier in this process; nothing to count again.
     case alreadyCredited
-    /// Not verified by the App Store, or refunded; never counted.
+    /// Not a matching tip, unverified, or refunded; never counted.
     case rejected
 }
 
@@ -170,9 +183,13 @@ private final class TipLedger {
 
     /// Finishes the transaction if it is verified and new. With `credit`, the tip is remembered for recoverPurchases instead of being counted by the caller.
     @discardableResult
-    func settle(_ result: VerificationResult<StoreKit.Transaction>, credit: Bool) async -> Settlement {
+    func settle(_ result: VerificationResult<StoreKit.Transaction>, credit: Bool, expectedID: String? = nil) async -> Settlement {
         guard case .verified(let transaction) = result else {
             CAPLog.print("TipJar: unverified transaction ignored")
+            return .rejected
+        }
+        guard tipIDs.contains(transaction.productID), transaction.productType == .consumable,
+              expectedID == nil || transaction.productID == expectedID else {
             return .rejected
         }
         if handled.contains(transaction.id) {
