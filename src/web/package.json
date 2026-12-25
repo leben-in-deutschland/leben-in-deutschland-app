@@ -78,7 +78,7 @@
     "sharp": "$sharp",
     "uuid": "11.1.1",
     "minimatch": "11.0.10",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.2.1",
     "glob@>=13.0.0": "14.0.7",
     "vite": "8.4.2",
     "plist": "5.2.2"
