@@ -5692,17 +5692,17 @@
       "en": {
         "question": "Freedom of expression in Germany means that I ...",
         "a": "can express my opinion in letters to the editor.",
-        "b": "insulted passers-by on the street.",
-        "c": "I am only allowed to express my opinion as long as I do not contradict the government.",
-        "d": "Nazi, Hamas or Islamic State symbols in public.",
+        "b": "may insult passers-by on the street.",
+        "c": "am only allowed to express my opinion as long as I do not contradict the government.",
+        "d": "may wear Nazi, Hamas or Islamic State symbols in public.",
         "context": "In Germany, freedom of expression is a fundamental right that allows citizens to express their views freely, as long as they do not violate any laws. Article 5 of the German Basic Law guarantees the right to freedom of expression, freedom of the press and freedom of information, but with restrictions to preserve human dignity and public peace. Hate speech, discrimination or the public wearing of anti-constitutional symbols, such as Nazi emblems, are punishable by law. While you can write letters to the editor, insulting others in public is not covered by freedom of expression and can have legal consequences."
       },
       "tr": {
         "question": "Almanya'da ifade özgürlüğü şu anlama geliyor ki ben ...",
         "a": "Editöre mektuplarda fikrimi ifade edebilirim.",
-        "b": "sokaktan geçenlere hakaret etti.",
+        "b": "Sokakta yoldan geçenlere hakaret edebilirim.",
         "c": "Sadece hükümetle çelişmediğim sürece fikrimi ifade etmeme izin verilir.",
-        "d": "Halka açık yerlerde Nazi, Hamas veya İslam Devleti sembolleri.",
+        "d": "Nazi, Hamas veya İslam Devleti sembollerini halka açık yerlerde taşıyabilirim.",
         "context": "Almanya'da ifade özgürlüğü, herhangi bir yasayı ihlal etmedikleri sürece vatandaşların görüşlerini özgürce ifade etmelerine izin veren temel bir haktır. Alman Anayasası'nın 5. maddesi, ifade özgürlüğü, basın özgürlüğü ve bilgi edinme özgürlüğü hakkını güvence altına alır, ancak insan onurunu ve kamu barışını korumaya yönelik kısıtlamalar getirir. Nefret söylemi, ayrımcılık veya Nazi amblemleri gibi anayasaya aykırı sembollerin toplum içinde giyilmesi yasalarca cezalandırılır. Editöre mektup yazabilirsiniz, ancak toplum içinde başkalarına hakaret etmek ifade özgürlüğü kapsamında değildir ve yasal sonuçlar doğurabilir."
       },
       "ru": {
@@ -5715,34 +5715,34 @@
       },
       "fr": {
         "question": "La liberté d’expression en Allemagne signifie que je ...",
-        "a": "Je peux exprimer mon opinion dans des lettres à la rédaction.",
-        "b": "insulté les passants dans la rue.",
-        "c": "Je n’ai le droit d’exprimer mon opinion que tant que je ne contredis pas le gouvernement.",
-        "d": "Symboles nazis, du Hamas ou de l’État islamique en public.",
+        "a": "peux exprimer mon opinion dans des lettres à la rédaction.",
+        "b": "peux insulter les passants dans la rue.",
+        "c": "n’ai le droit d’exprimer mon opinion que tant que je ne contredis pas le gouvernement.",
+        "d": "peux porter en public des symboles nazis, du Hamas ou de l’État islamique.",
         "context": "En Allemagne, la liberté d’expression est un droit fondamental qui permet aux citoyens d’exprimer librement leurs opinions, à condition qu’ils n’enfreignent aucune loi. L’article 5 de la Loi fondamentale allemande garantit le droit à la liberté d’expression, à la liberté de la presse et à la liberté d’information, mais avec des restrictions visant à préserver la dignité humaine et la paix publique. Les discours de haine, la discrimination ou le port public de symboles anticonstitutionnels, tels que les emblèmes nazis, sont punis par la loi. Bien que vous puissiez écrire des lettres à la rédaction, insulter d’autres personnes en public n’est pas couvert par la liberté d’expression et peut avoir des conséquences juridiques."
       },
       "ar": {
         "question": "حرية التعبير في ألمانيا تعني أنني ...",
         "a": "يمكنني التعبير عن رأيي في رسائل إلى المحرر.",
-        "b": "إهانة المارة في الشارع.",
+        "b": "يمكنني إهانة المارة في الشارع.",
         "c": "لا يسمح لي بالتعبير عن رأيي إلا طالما أنني لا أعارض الحكومة.",
-        "d": "النازية أو حماس أو رموز الدولة الإسلامية في الأماكن العامة.",
+        "d": "يمكنني ارتداء رموز النازية أو حماس أو الدولة الإسلامية علنًا.",
         "context": "حرية التعبير في ألمانيا هي حق أساسي يسمح للمواطنين بالتعبير عن آرائهم بحرية، طالما أنهم لا ينتهكون أي قوانين. تضمن المادة 5 من القانون الأساسي الألماني الحق في حرية التعبير وحرية الصحافة وحرية المعلومات، ولكن مع قيود للحفاظ على كرامة الإنسان والسلم العام. يعاقب القانون على خطاب الكراهية أو التمييز أو ارتداء الرموز المناهضة للدستور علنا، مثل الشعارات النازية. بينما يمكنك كتابة رسائل إلى المحرر، فإن إهانة الآخرين في الأماكن العامة لا تشملها حرية التعبير ويمكن أن تكون لها عواقب قانونية."
       },
       "uk": {
         "question": "Свобода вираження поглядів у Німеччині означає, що я ...",
         "a": "можу висловити свою думку в листах до редакції.",
-        "b": "ображали перехожих на вулиці.",
-        "c": "Я маю право висловлювати свою думку лише доти, доки я не суперечу владі.",
-        "d": "Символи нацистів, ХАМАСу чи Ісламської держави на публіці.",
+        "b": "можу ображати перехожих на вулиці.",
+        "c": "маю право висловлювати свою думку лише доти, доки не суперечу владі.",
+        "d": "можу публічно носити символіку нацистів, ХАМАСу чи «Ісламської держави».",
         "context": "У Німеччині свобода вираження поглядів є фундаментальним правом, яке дозволяє громадянам вільно висловлювати свої погляди, якщо вони не порушують жодних законів. Стаття 5 Основного закону Німеччини гарантує право на свободу вираження поглядів, свободу друку та свободу інформації, але з обмеженнями для збереження людської гідності та громадського спокою. Мова ворожнечі, дискримінація або публічне носіння антиконституційної символіки, наприклад, нацистських емблем, караються законом. Хоча ви можете писати листи до редактора, публічні образи інших не підпадають під свободу вираження поглядів і можуть мати правові наслідки."
       },
       "hi": {
         "question": "जर्मनी में अभिव्यक्ति की स्वतंत्रता का मतलब है कि मैं...",
         "a": "संपादक को पत्रों में अपनी राय व्यक्त कर सकता हूं।",
-        "b": "सड़क पर राहगीरों का अपमान किया।",
+        "b": "सड़क पर राहगीरों का अपमान कर सकता हूं।",
         "c": "मुझे केवल अपनी राय व्यक्त करने की अनुमति है, जब तक कि मैं सरकार का विरोध नहीं करता।",
-        "d": "सार्वजनिक रूप से नाजी, हमास या इस्लामिक स्टेट के प्रतीक।",
+        "d": "सार्वजनिक रूप से नाजी, हमास या इस्लामिक स्टेट के प्रतीक पहन सकता हूं।",
         "context": "जर्मनी में, अभिव्यक्ति की स्वतंत्रता एक मौलिक अधिकार है जो नागरिकों को अपने विचारों को स्वतंत्र रूप से व्यक्त करने की अनुमति देता है, जब तक कि वे किसी भी कानून का उल्लंघन नहीं करते हैं। जर्मन बेसिक लॉ का अनुच्छेद 5 अभिव्यक्ति की स्वतंत्रता, प्रेस की स्वतंत्रता और सूचना की स्वतंत्रता के अधिकार की गारंटी देता है, लेकिन मानव गरिमा और सार्वजनिक शांति को बनाए रखने के प्रतिबंधों के साथ। अभद्र भाषा, भेदभाव या जनता द्वारा संविधान विरोधी प्रतीकों, जैसे नाजी प्रतीकों को पहनना, कानून द्वारा दंडनीय हैं। जबकि आप संपादक को पत्र लिख सकते हैं, सार्वजनिक रूप से दूसरों का अपमान करना अभिव्यक्ति की स्वतंत्रता द्वारा कवर नहीं किया जाता है और इसके कानूनी परिणाम हो सकते हैं।"
       }
     },
