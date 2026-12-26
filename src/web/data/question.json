@@ -8747,7 +8747,7 @@
         "a": "Union of States.",
         "b": "Federal state.",
         "c": "Confederation.",
-        "d": "Government.",
+        "d": "Centralized state.",
         "context": "The question relates to the political system of the Federal Republic of Germany. Germany is known for its federal structure, which divides power between the national government and individual states. This structure is laid down in the Basic Law, which forms the foundation of German democracy. A central term here is \"federal state\", which emphasizes the federal organization, as opposed to a \"central state\", where all power lies with a central government. This distinguishes Germany from a loosely organised \"confederation of states\" or a \"confederation of states\"."
       },
       "tr": {
@@ -8755,7 +8755,7 @@
         "a": "Devletler Birliği.",
         "b": "Federal devlet.",
         "c": "Konfederasyonu.",
-        "d": "Hükümet.",
+        "d": "Merkezî devlet.",
         "context": "Soru, Federal Almanya Cumhuriyeti'nin siyasi sistemi ile ilgilidir. Almanya, gücü ulusal hükümet ve tek tek eyaletler arasında bölüştüren federal yapısıyla tanınır. Bu yapı, Alman demokrasisinin temelini oluşturan Temel Yasa'da belirtilmiştir. Buradaki merkezi bir terim, tüm gücün merkezi bir hükümete ait olduğu bir \"merkezi devlet\" in aksine, federal organizasyonu vurgulayan \"federal devlet\" tir. Bu, Almanya'yı gevşek bir şekilde örgütlenmiş bir \"devletler konfederasyonu\" veya bir \"devletler konfederasyonu\"ndan ayırır."
       },
       "ru": {
@@ -8763,7 +8763,7 @@
         "a": "Союз Штатов.",
         "b": "Федеральное государство.",
         "c": "Конфедерация.",
-        "d": "Правительство.",
+        "d": "Централизованное государство.",
         "context": "Вопрос касается политического устройства Федеративной Республики Германия. Германия известна своим федеративным устройством, которое делит власть между национальным правительством и отдельными землями. Эта структура закреплена в Основном законе, который составляет основу немецкой демократии. Центральным термином здесь является «федеративное государство», которое подчеркивает федеративную организацию, в отличие от «центрального государства», где вся власть принадлежит центральному правительству. Это отличает Германию от слабо организованной «конфедерации земель» или «конфедерации земель»."
       },
       "fr": {
@@ -8771,7 +8771,7 @@
         "a": "Union des États.",
         "b": "État fédéral.",
         "c": "Confédération.",
-        "d": "Gouvernement.",
+        "d": "État centralisé.",
         "context": "La question porte sur le système politique de la République fédérale d’Allemagne. L’Allemagne est connue pour sa structure fédérale, qui divise le pouvoir entre le gouvernement national et les États individuels. Cette structure est définie dans la Loi fondamentale, qui constitue le fondement de la démocratie allemande. Un terme central ici est « État fédéral », qui met l’accent sur l’organisation fédérale, par opposition à un « État central », où tout le pouvoir est entre les mains d’un gouvernement central. C’est ce qui distingue l’Allemagne d’une « confédération d’États » ou d’une « confédération d’États » vaguement organisée."
       },
       "ar": {
@@ -8779,15 +8779,15 @@
         "a": "اتحاد الدول.",
         "b": "الدولة الفيدرالية.",
         "c": "الاتحاد.",
-        "d": "حكومة.",
+        "d": "دولة مركزية.",
         "context": "يتعلق السؤال بالنظام السياسي لجمهورية ألمانيا الاتحادية. تشتهر ألمانيا بهيكلها الفيدرالي الذي يقسم السلطة بين الحكومة الوطنية والولايات الفردية. تم وضع هذا الهيكل في القانون الأساسي، الذي يشكل أساس الديمقراطية الألمانية. المصطلح المركزي هنا هو \"الدولة الفيدرالية\"، والذي يؤكد على التنظيم الفيدرالي، على عكس \"الدولة المركزية\"، حيث تقع كل السلطة في يد الحكومة المركزية. هذا يميز ألمانيا عن \"اتحاد الدول\" أو \"اتحاد الدول\" المنظم بشكل فضفاض."
       },
       "uk": {
         "question": "Федеративна Республіка Німеччина є демократичним і соціальним ...",
         "a": "Союз держав.",
-        "b": "Федеральна земля.",
+        "b": "Федеративна держава.",
         "c": "Конфедерація.",
-        "d": "Уряд.",
+        "d": "Централізована держава.",
         "context": "Питання стосується політичної системи Федеративної Республіки Німеччина. Німеччина відома своїм федеративним устроєм, який ділить владу між національним урядом і окремими землями. Ця структура закладена в Основному законі, який становить основу німецької демократії. Центральним терміном тут є «федеральна земля», який підкреслює федеральну організацію, на відміну від «центральної держави», де вся влада належить центральному уряду. Це відрізняє Німеччину від слабо організованої «конфедерації держав» або «конфедерації держав»."
       },
       "hi": {
@@ -8795,7 +8795,7 @@
         "a": "राज्यों का संघ।",
         "b": "संघीय राज्य।",
         "c": "परिसंघ।",
-        "d": "सरकार।",
+        "d": "केंद्रीकृत राज्य।",
         "context": "यह प्रश्न जर्मनी के संघीय गणराज्य की राजनीतिक प्रणाली से संबंधित है। जर्मनी अपने संघीय ढांचे के लिए जाना जाता है, जो राष्ट्रीय सरकार और व्यक्तिगत राज्यों के बीच शक्ति को विभाजित करता है। यह संरचना मूल कानून में रखी गई है, जो जर्मन लोकतंत्र की नींव बनाती है। यहां एक केंद्रीय शब्द \"संघीय राज्य\" है, जो \"केंद्रीय राज्य\" के विपरीत संघीय संगठन पर जोर देता है, जहां सभी शक्ति केंद्र सरकार के पास होती है। यह जर्मनी को एक शिथिल संगठित \"राज्यों के परिसंघ\" या \"राज्यों के परिसंघ\" से अलग करता है।"
       }
     },
@@ -15775,7 +15775,7 @@
         "question": "Who do the trade unions in Germany represent?",
         "a": "large companies",
         "b": "small businesses",
-        "c": "Independent",
+        "c": "Self-employed people",
         "d": "Employees",
         "context": "In Germany, trade unions play a decisive role in working life. They are committed to representing the interests of their members, enforcing better working conditions and negotiating fair wages. In the context of the question, the aim is to understand which group of people or companies are typically represented by trade unions. The tradition and core mission of trade unions is historically and practically to represent workers in order to protect and promote their rights and interests vis-à-vis employers. This is essential to determine the answer to the question."
       },
@@ -15783,7 +15783,7 @@
         "question": "Almanya'daki sendikalar kimi temsil ediyor?",
         "a": "Büyük Şirketler",
         "b": "Küçük İşletmeler",
-        "c": "Bağımsız",
+        "c": "Serbest çalışanlar",
         "d": "Çalışanlar",
         "context": "Almanya'da sendikalar çalışma hayatında belirleyici bir rol oynamaktadır. Üyelerinin çıkarlarını temsil etmeye, daha iyi çalışma koşulları sağlamaya ve adil ücretler müzakere etmeye kararlıdırlar. Soru bağlamında amaç, sendikalar tarafından tipik olarak hangi insan grubunun veya şirketlerin temsil edildiğini anlamaktır. Sendikaların geleneği ve temel misyonu, işverenlere karşı haklarını ve çıkarlarını korumak ve geliştirmek için işçileri tarihsel ve pratik olarak temsil etmektir. Bu, sorunun cevabını belirlemek için çok önemlidir."
       },
@@ -15791,7 +15791,7 @@
         "question": "Кого представляют профсоюзы в Германии?",
         "a": "Крупные компании",
         "b": "Малый бизнес",
-        "c": "Независимый",
+        "c": "Самозанятых",
         "d": "Сотрудников",
         "context": "В Германии профсоюзы играют решающую роль в трудовой жизни. Они обязуются представлять интересы своих членов, добиваться улучшения условий труда и вести переговоры о справедливой заработной плате. В контексте данного вопроса цель состоит в том, чтобы понять, какую группу людей или компании обычно представляют профсоюзы. Традиция и основная миссия профсоюзов исторически и практически заключается в том, чтобы представлять интересы работников в целях защиты и продвижения их прав и интересов в отношениях с работодателями. Это важно для определения ответа на вопрос."
       },
@@ -15799,7 +15799,7 @@
         "question": "Qui représentent les syndicats en Allemagne ?",
         "a": "Grandes entreprises",
         "b": "Petites entreprises",
-        "c": "Indépendant",
+        "c": "Travailleurs indépendants",
         "d": "Salariés",
         "context": "En Allemagne, les syndicats jouent un rôle décisif dans la vie professionnelle. Ils s’engagent à représenter les intérêts de leurs membres, à faire respecter de meilleures conditions de travail et à négocier des salaires équitables. Dans le contexte de la question, il s’agit de comprendre quel groupe de personnes ou d’entreprises est généralement représenté par les syndicats. La tradition et la mission fondamentale des syndicats sont historiquement et pratiquement de représenter les travailleurs afin de protéger et de promouvoir leurs droits et intérêts vis-à-vis des employeurs. C’est essentiel pour déterminer la réponse à la question."
       },
@@ -15807,7 +15807,7 @@
         "question": "من تمثل النقابات العمالية في ألمانيا؟",
         "a": "الشركات الكبرى",
         "b": "الشركات الصغيرة",
-        "c": "مستقل",
+        "c": "العاملين لحسابهم الخاص",
         "d": "الموظفين",
         "context": "تلعب النقابات العمالية في ألمانيا دورا حاسما في الحياة العملية. إنهم ملتزمون بتمثيل مصالح أعضائهم، وفرض ظروف عمل أفضل والتفاوض على أجور عادلة. في سياق السؤال، الهدف هو فهم مجموعة الأشخاص أو الشركات التي تمثلها النقابات العمالية عادة. تتمثل التقاليد والرسالة الأساسية للنقابات العمالية تاريخيا وعمليا في تمثيل العمال من أجل حماية وتعزيز حقوقهم ومصالحهم تجاه أرباب العمل. هذا ضروري لتحديد الإجابة على السؤال."
       },
@@ -15815,7 +15815,7 @@
         "question": "Кого представляють профспілки в Німеччині?",
         "a": "великих компаній",
         "b": "Малий бізнес",
-        "c": "Незалежний",
+        "c": "Самозайнятих",
         "d": "Співробітників",
         "context": "У Німеччині профспілки відіграють вирішальну роль у трудовому житті. Вони зобов'язуються представляти інтереси своїх членів, забезпечувати кращі умови праці та вести переговори про справедливу заробітну плату. У контексті питання мета полягає в тому, щоб зрозуміти, яка група людей або компанії зазвичай представлені профспілками. Традиція та основна місія профспілок історично та практично полягає в тому, щоб представляти інтереси працівників з метою захисту та просування їхніх прав та інтересів перед роботодавцями. Це важливо для визначення відповіді на поставлене запитання."
       },
@@ -15823,7 +15823,7 @@
         "question": "जर्मनी में ट्रेड यूनियन किसका प्रतिनिधित्व करते हैं?",
         "a": "बड़ी कंपनियां",
         "b": "छोटे व्यवसाय",
-        "c": "अलग",
+        "c": "स्व-नियोजित लोग",
         "d": "कर्मचारियों",
         "context": "जर्मनी में, ट्रेड यूनियन कामकाजी जीवन में निर्णायक भूमिका निभाते हैं। वे अपने सदस्यों के हितों का प्रतिनिधित्व करने, बेहतर काम करने की स्थिति लागू करने और उचित मजदूरी पर बातचीत करने के लिए प्रतिबद्ध हैं। प्रश्न के संदर्भ में, उद्देश्य यह समझना है कि लोगों या कंपनियों के किस समूह का प्रतिनिधित्व आमतौर पर ट्रेड यूनियनों द्वारा किया जाता है। ट्रेड यूनियनों की परंपरा और मुख्य मिशन ऐतिहासिक और व्यावहारिक रूप से नियोक्ताओं के साथ-साथ उनके अधिकारों और हितों की रक्षा और बढ़ावा देने के लिए श्रमिकों का प्रतिनिधित्व करना है। प्रश्न का उत्तर निर्धारित करने के लिए यह आवश्यक है।"
       }
@@ -17125,7 +17125,7 @@
         "a": "Program",
         "b": "Procedure",
         "c": "Protocol",
-        "d": "Process",
+        "d": "Trial",
         "context": "In Germany, there are different terms for a trial in court, but the most common expression is \"Prozess\". A trial refers to the entire course of a court proceeding in which legal conflicts are decided. The term includes the phase of oral hearings as well as the decision-making process. Other terms such as \"protocol,\" \"program,\" and \"procedure\" refer to specific elements or flows within the process, but are not synonymous with the entire procedure. A lawsuit can involve both civil and criminal matters."
       },
       "tr": {
@@ -17133,7 +17133,7 @@
         "a": "Program",
         "b": "Prosedür",
         "c": "Protokol",
-        "d": "İşlem",
+        "d": "Dava",
         "context": "Almanya'da mahkemede yargılanmak için farklı terimler vardır, ancak en yaygın ifade \"Prozess\" dir. Duruşma, hukuki ihtilafların karara bağlandığı bir mahkeme sürecinin tamamını ifade eder. Bu terim, sözlü duruşma aşamasını ve karar verme sürecini içerir. \"Protokol\", \"program\" ve \"prosedür\" gibi diğer terimler, süreç içindeki belirli öğelere veya akışlara atıfta bulunur, ancak tüm prosedürle eşanlamlı değildir. Bir dava hem hukuki hem de cezai konuları içerebilir."
       },
       "ru": {
@@ -17149,7 +17149,7 @@
         "a": "Programme",
         "b": "Procédure",
         "c": "Protocole",
-        "d": "Processus",
+        "d": "Procès",
         "context": "En Allemagne, il existe différents termes pour désigner un procès devant un tribunal, mais l’expression la plus courante est « Prozess ». Un procès fait référence à l’ensemble du déroulement d’une procédure judiciaire au cours de laquelle des conflits juridiques sont tranchés. Le terme comprend la phase des audiences orales ainsi que le processus décisionnel. D’autres termes tels que « protocole », « programme » et « procédure » font référence à des éléments ou à des flux spécifiques au sein du processus, mais ne sont pas synonymes de l’ensemble de la procédure. Une poursuite peut porter à la fois sur des affaires civiles et pénales."
       },
       "ar": {
@@ -17157,7 +17157,7 @@
         "a": "برنامج",
         "b": "إجراء",
         "c": "بروتوكول",
-        "d": "عملية",
+        "d": "محاكمة",
         "context": "في ألمانيا، هناك مصطلحات مختلفة للمحاكمة في المحكمة، ولكن التعبير الأكثر شيوعا هو \"Prozess\". تشير المحاكمة إلى المسار الكامل لإجراءات المحكمة التي يتم فيها البت في النزاعات القانونية. يشمل المصطلح مرحلة جلسات الاستماع الشفوية بالإضافة إلى عملية صنع القرار. تشير المصطلحات الأخرى مثل \"البروتوكول\" و\"البرنامج\" و\"الإجراء\" إلى عناصر أو تدفقات محددة داخل العملية، ولكنها ليست مرادفة للإجراء بأكمله. يمكن أن تنطوي الدعوى القضائية على مسائل مدنية وجنائية."
       },
       "uk": {
