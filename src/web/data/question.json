@@ -8888,7 +8888,7 @@
         "question": "To which insurance does long-term care insurance belong?",
         "a": "Social security",
         "b": "Accident insurance",
-        "c": "Household",
+        "c": "Household contents insurance",
         "d": "Liability and fire insurance",
         "context": "Long-term care insurance is part of the German social security system, which aims to provide financial support to citizens in need of care. Social insurance covers various areas such as pension insurance, health insurance, unemployment insurance and long-term care insurance. It is mandatory and is financed by contributions from employees and employers. In contrast, household contents, liability and fire insurance as well as accident insurance are usually private and voluntary. Long-term care insurance is specifically geared to the increasing need for care in an ageing society."
       },
@@ -8896,7 +8896,7 @@
         "question": "Bakım sigortası hangi sigortaya aittir?",
         "a": "Sosyal güvenlik",
         "b": "Kaza sigortası",
-        "c": "Ev halkı",
+        "c": "Ev eşyası sigortası",
         "d": "Sorumluluk ve yangın sigortası",
         "context": "Bakım sigortası, bakıma muhtaç vatandaşlara mali destek sağlamayı amaçlayan Alman sosyal güvenlik sisteminin bir parçasıdır. Sosyal sigorta, emeklilik sigortası, sağlık sigortası, işsizlik sigortası ve bakım sigortası gibi çeşitli alanları kapsar. Zorunludur ve çalışanların ve işverenlerin katkılarıyla finanse edilir. Buna karşılık, ev eşyaları, sorumluluk ve yangın sigortası ile kaza sigortası genellikle özel ve isteğe bağlıdır. Bakım sigortası, özellikle yaşlanan bir toplumda artan bakım ihtiyacına yöneliktir."
       },
@@ -8904,7 +8904,7 @@
         "question": "К какой страховке относится страхование на случай длительного ухода?",
         "a": "Социальное обеспечение",
         "b": "Страхование от несчастных случаев",
-        "c": "Домашнее хозяйство",
+        "c": "Страхование домашнего имущества",
         "d": "Страхование ответственности и страхования от пожара",
         "context": "Страхование на случай длительного ухода является частью немецкой системы социального обеспечения, целью которой является оказание финансовой поддержки гражданам, нуждающимся в уходе. Социальное страхование охватывает различные сферы, такие как пенсионное страхование, медицинское страхование, страхование по безработице и страхование на случай длительного ухода. Он является обязательным и финансируется за счет взносов работников и работодателей. В отличие от этого, страхование домашнего имущества, страхование ответственности и страхования от пожара, а также страхование от несчастных случаев, как правило, являются частными и добровольными. Страхование на случай длительного ухода специально ориентировано на растущую потребность в уходе в стареющем обществе."
       },
@@ -8912,7 +8912,7 @@
         "question": "À quelle assurance l’assurance dépendance fait-elle partie ?",
         "a": "Sécurité sociale",
         "b": "Assurance accident",
-        "c": "Ménage",
+        "c": "Assurance inventaire du ménage",
         "d": "Assurance responsabilité civile et incendie",
         "context": "L’assurance dépendance fait partie du système de sécurité sociale allemand, qui vise à fournir un soutien financier aux citoyens ayant besoin de soins. L’assurance sociale couvre différents domaines tels que l’assurance retraite, l’assurance maladie, l’assurance chômage et l’assurance dépendance. Il est obligatoire et est financé par les cotisations des salariés et des employeurs. En revanche, l’assurance inventaire du ménage, l’assurance responsabilité civile et l’assurance incendie ainsi que l’assurance accident sont généralement privées et facultatives. L’assurance dépendance est spécialement adaptée aux besoins croissants en matière de soins dans une société vieillissante."
       },
@@ -8920,7 +8920,7 @@
         "question": "ما هو التأمين الذي ينتمي إليه تأمين الرعاية طويلة الأجل؟",
         "a": "الضمان الاجتماعي",
         "b": "التأمين ضد الحوادث",
-        "c": "الاسر المعيشيه",
+        "c": "تأمين محتويات المنزل",
         "d": "التأمين ضد المسؤولية والحريق",
         "context": "تأمين الرعاية طويلة الأجل هو جزء من نظام الضمان الاجتماعي الألماني، والذي يهدف إلى تقديم الدعم المالي للمواطنين الذين يحتاجون إلى رعاية. يغطي التأمين الاجتماعي مجالات مختلفة مثل تأمين المعاشات التقاعدية والتأمين الصحي والتأمين ضد البطالة والتأمين على الرعاية طويلة الأجل. إنه إلزامي ويتم تمويله من مساهمات من الموظفين وأصحاب العمل. في المقابل، عادة ما تكون محتويات الأسرة والتأمين ضد المسؤولية والحريق وكذلك التأمين ضد الحوادث خاصة وطوعية. تأمين الرعاية طويلة الأجل موجه بشكل خاص للحاجة المتزايدة للرعاية في مجتمع شيخوخة."
       },
@@ -8928,7 +8928,7 @@
         "question": "До якого страхування належить страхування на випадок потреби в догляді?",
         "a": "Соціальне забезпечення",
         "b": "Страхування від нещасних випадків",
-        "c": "Побутові",
+        "c": "Страхування домашнього майна",
         "d": "Страхування відповідальності та від вогню",
         "context": "Страхування на випадок потреби в догляді є частиною німецької системи соціального забезпечення, яка спрямована на надання фінансової підтримки громадянам, які потребують догляду. Соціальне страхування охоплює різні сфери, такі як пенсійне страхування, медичне страхування, страхування на випадок безробіття та страхування на випадок потреби в догляді. Він є обов'язковим і фінансується за рахунок внесків працівників та роботодавців. На противагу цьому, страхування домашнього майна, відповідальності та від вогню, а також страхування від нещасних випадків, як правило, є приватними та добровільними. Страхування на випадок потреби в догляді спеціально орієнтоване на зростаючу потребу в догляді в суспільстві, що старіє."
       },
@@ -8936,7 +8936,7 @@
         "question": "दीर्घकालिक देखभाल बीमा किस बीमा से संबंधित है?",
         "a": "सामाजिक सुरक्षा",
         "b": "दुर्घटना बीमा",
-        "c": "गृहस्थी",
+        "c": "घरेलू सामग्री बीमा",
         "d": "देयता और अग्नि बीमा",
         "context": "दीर्घकालिक देखभाल बीमा जर्मन सामाजिक सुरक्षा प्रणाली का हिस्सा है, जिसका उद्देश्य देखभाल की आवश्यकता वाले नागरिकों को वित्तीय सहायता प्रदान करना है। सामाजिक बीमा पेंशन बीमा, स्वास्थ्य बीमा, बेरोजगारी बीमा और दीर्घकालिक देखभाल बीमा जैसे विभिन्न क्षेत्रों को कवर करता है। यह अनिवार्य है और कर्मचारियों और नियोक्ताओं के योगदान से वित्तपोषित है। इसके विपरीत, घरेलू सामग्री, देयता और अग्नि बीमा के साथ-साथ दुर्घटना बीमा आमतौर पर निजी और स्वैच्छिक होते हैं। दीर्घकालिक देखभाल बीमा विशेष रूप से उम्र बढ़ने वाले समाज में देखभाल की बढ़ती आवश्यकता के लिए तैयार है।"
       }
