@@ -8748,7 +8748,7 @@
         "b": "Federal state.",
         "c": "Confederation.",
         "d": "Centralized state.",
-        "context": "The question relates to the political system of the Federal Republic of Germany. Germany is known for its federal structure, which divides power between the national government and individual states. This structure is laid down in the Basic Law, which forms the foundation of German democracy. A central term here is \"federal state\", which emphasizes the federal organization, as opposed to a \"central state\", where all power lies with a central government. This distinguishes Germany from a loosely organised \"confederation of states\" or a \"confederation of states\"."
+        "context": "The question relates to the political system of the Federal Republic of Germany. Germany is known for its federal structure, which divides power between the national government and individual states. This structure is laid down in the Basic Law, which forms the foundation of German democracy. A central term here is \"federal state\", which emphasizes the federal organization, as opposed to a \"central state\", where all power lies with a central government. This distinguishes Germany from a loosely organised \"confederation\" or a \"union of states\"."
       },
       "tr": {
         "question": "Federal Almanya Cumhuriyeti, demokratik ve sosyal bir ...",
@@ -8756,7 +8756,7 @@
         "b": "Federal devlet.",
         "c": "Konfederasyonu.",
         "d": "Merkezî devlet.",
-        "context": "Soru, Federal Almanya Cumhuriyeti'nin siyasi sistemi ile ilgilidir. Almanya, gücü ulusal hükümet ve tek tek eyaletler arasında bölüştüren federal yapısıyla tanınır. Bu yapı, Alman demokrasisinin temelini oluşturan Temel Yasa'da belirtilmiştir. Buradaki merkezi bir terim, tüm gücün merkezi bir hükümete ait olduğu bir \"merkezi devlet\" in aksine, federal organizasyonu vurgulayan \"federal devlet\" tir. Bu, Almanya'yı gevşek bir şekilde örgütlenmiş bir \"devletler konfederasyonu\" veya bir \"devletler konfederasyonu\"ndan ayırır."
+        "context": "Soru, Federal Almanya Cumhuriyeti'nin siyasi sistemi ile ilgilidir. Almanya, gücü ulusal hükümet ve tek tek eyaletler arasında bölüştüren federal yapısıyla tanınır. Bu yapı, Alman demokrasisinin temelini oluşturan Temel Yasa'da belirtilmiştir. Buradaki merkezi bir terim, tüm gücün merkezi bir hükümete ait olduğu bir \"merkezi devlet\" in aksine, federal organizasyonu vurgulayan \"federal devlet\" tir. Bu, Almanya'yı gevşek bir şekilde örgütlenmiş bir \"konfederasyon\" veya bir \"devletler birliği\"nden ayırır."
       },
       "ru": {
         "question": "Федеративная Республика Германия является демократическим и социальным ...",
@@ -8772,7 +8772,7 @@
         "b": "État fédéral.",
         "c": "Confédération.",
         "d": "État centralisé.",
-        "context": "La question porte sur le système politique de la République fédérale d’Allemagne. L’Allemagne est connue pour sa structure fédérale, qui divise le pouvoir entre le gouvernement national et les États individuels. Cette structure est définie dans la Loi fondamentale, qui constitue le fondement de la démocratie allemande. Un terme central ici est « État fédéral », qui met l’accent sur l’organisation fédérale, par opposition à un « État central », où tout le pouvoir est entre les mains d’un gouvernement central. C’est ce qui distingue l’Allemagne d’une « confédération d’États » ou d’une « confédération d’États » vaguement organisée."
+        "context": "La question porte sur le système politique de la République fédérale d’Allemagne. L’Allemagne est connue pour sa structure fédérale, qui divise le pouvoir entre le gouvernement national et les États individuels. Cette structure est définie dans la Loi fondamentale, qui constitue le fondement de la démocratie allemande. Un terme central ici est « État fédéral », qui met l’accent sur l’organisation fédérale, par opposition à un « État central », où tout le pouvoir est entre les mains d’un gouvernement central. C’est ce qui distingue l’Allemagne d’une « confédération » ou d’une « union des États » vaguement organisée."
       },
       "ar": {
         "question": "جمهورية ألمانيا الاتحادية هي دولة ديمقراطية واجتماعية ...",
@@ -8780,7 +8780,7 @@
         "b": "الدولة الفيدرالية.",
         "c": "الاتحاد.",
         "d": "دولة مركزية.",
-        "context": "يتعلق السؤال بالنظام السياسي لجمهورية ألمانيا الاتحادية. تشتهر ألمانيا بهيكلها الفيدرالي الذي يقسم السلطة بين الحكومة الوطنية والولايات الفردية. تم وضع هذا الهيكل في القانون الأساسي، الذي يشكل أساس الديمقراطية الألمانية. المصطلح المركزي هنا هو \"الدولة الفيدرالية\"، والذي يؤكد على التنظيم الفيدرالي، على عكس \"الدولة المركزية\"، حيث تقع كل السلطة في يد الحكومة المركزية. هذا يميز ألمانيا عن \"اتحاد الدول\" أو \"اتحاد الدول\" المنظم بشكل فضفاض."
+        "context": "يتعلق السؤال بالنظام السياسي لجمهورية ألمانيا الاتحادية. تشتهر ألمانيا بهيكلها الفيدرالي الذي يقسم السلطة بين الحكومة الوطنية والولايات الفردية. تم وضع هذا الهيكل في القانون الأساسي، الذي يشكل أساس الديمقراطية الألمانية. المصطلح المركزي هنا هو \"الدولة الفيدرالية\"، والذي يؤكد على التنظيم الفيدرالي، على عكس \"الدولة المركزية\"، حيث تقع كل السلطة في يد الحكومة المركزية. هذا يميز ألمانيا عن \"الاتحاد\" أو \"اتحاد الدول\" المنظم بشكل فضفاض."
       },
       "uk": {
         "question": "Федеративна Республіка Німеччина є демократичним і соціальним ...",
@@ -8796,7 +8796,7 @@
         "b": "संघीय राज्य।",
         "c": "परिसंघ।",
         "d": "केंद्रीकृत राज्य।",
-        "context": "यह प्रश्न जर्मनी के संघीय गणराज्य की राजनीतिक प्रणाली से संबंधित है। जर्मनी अपने संघीय ढांचे के लिए जाना जाता है, जो राष्ट्रीय सरकार और व्यक्तिगत राज्यों के बीच शक्ति को विभाजित करता है। यह संरचना मूल कानून में रखी गई है, जो जर्मन लोकतंत्र की नींव बनाती है। यहां एक केंद्रीय शब्द \"संघीय राज्य\" है, जो \"केंद्रीय राज्य\" के विपरीत संघीय संगठन पर जोर देता है, जहां सभी शक्ति केंद्र सरकार के पास होती है। यह जर्मनी को एक शिथिल संगठित \"राज्यों के परिसंघ\" या \"राज्यों के परिसंघ\" से अलग करता है।"
+        "context": "यह प्रश्न जर्मनी के संघीय गणराज्य की राजनीतिक प्रणाली से संबंधित है। जर्मनी अपने संघीय ढांचे के लिए जाना जाता है, जो राष्ट्रीय सरकार और व्यक्तिगत राज्यों के बीच शक्ति को विभाजित करता है। यह संरचना मूल कानून में रखी गई है, जो जर्मन लोकतंत्र की नींव बनाती है। यहां एक केंद्रीय शब्द \"संघीय राज्य\" है, जो \"केंद्रीय राज्य\" के विपरीत संघीय संगठन पर जोर देता है, जहां सभी शक्ति केंद्र सरकार के पास होती है। यह जर्मनी को एक शिथिल संगठित \"परिसंघ\" या \"राज्यों के संघ\" से अलग करता है।"
       }
     },
     "category": "Federal System",
