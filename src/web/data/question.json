@@ -3468,7 +3468,7 @@
       "hi": {
         "question": "निम्नलिखित में से किस सूची में केवल संघीय राज्य शामिल हैं जो पूर्व GDR के क्षेत्र से संबंधित थे?",
         "a": "लोअर सैक्सोनी, नॉर्थ राइन-वेस्टफेलिया, हेस्से, श्लेस्विग-होल्स्टीन, ब्रांडेनबर्ग",
-        "b": "मेक्लेनबर्ग-वेस्टर्न पोमेरानिया, ब्रांडेनबर्ग, सैक्सोनी, सैक्सोनी-अनहाल्ट, थुरिंगिया",
+        "b": "मेक्लेनबर्ग-वेस्टर्न पोमेरानिया, ब्रांडेनबर्ग, सैक्सोनी, सैक्सोनी-एनहाल्ट, थुरिंगिया",
         "c": "बवेरिया, बाडेन-वुर्टेमबर्ग, राइनलैंड-पैलेटिनेट, थुरिंगिया, सैक्सोनी",
         "d": "सैक्सोनी, थुरिंगिया, हेस्से, लोअर सैक्सोनी, ब्रांडेनबर्ग",
         "context": "प्रश्न 1949 से 1990 तक जर्मनी के जीडीआर (जर्मन डेमोक्रेटिक रिपब्लिक) और एफआरजी (जर्मनी के संघीय गणराज्य) में ऐतिहासिक विभाजन को संदर्भित करता है। जीडीआर में पूर्वी संघीय राज्य शामिल थे, जो पुनर्मिलन के बाद जर्मनी के थे। इस प्रश्न के लिए महत्वपूर्ण यह है कि वर्तमान संघीय राज्य ऐतिहासिक रूप से जीडीआर से संबंधित थे। सही उत्तर में GDR के सभी संघीय राज्य शामिल होने चाहिए और FRG में से कोई भी शामिल नहीं होना चाहिए। जीडीआर में मेक्लेनबर्ग-वेस्टर्न पोमेरानिया, ब्रांडेनबर्ग, सैक्सोनी, सैक्सोनी-एनहाल्ट और थुरिंगिया शामिल थे। प्रश्न का उद्देश्य पूर्व जीडीआर क्षेत्रों की भौगोलिक स्थिति की समझ का परीक्षण करना है।"
@@ -4704,7 +4704,7 @@
         "context": "The \"Eastern Treaties\" refer to a series of treaties between the Federal Republic of Germany and Eastern European countries in the 1970s. These were initiated as part of the policy of détente in order to improve relations and reduce tensions during the Cold War. Willy Brandt, then Federal Chancellor, was a central figure in concluding them. The treaties included, among other things, agreements with Poland and the Soviet Union that recognized peace and the reorganization of Europe's borders after World War II. This policy was an important step towards a united Europe and East-West rapprochement."
       },
       "tr": {
-        "question": "Hangi politikacı \"Doğu Antlaşmaları\" nı savunuyor?",
+        "question": "Hangi politikacının adı \"Doğu Antlaşmaları\" ile özdeşleşmiştir?",
         "a": "Helmut Kohl",
         "b": "Willy Brandt",
         "c": "Mihail Gorbaçov",
@@ -4712,7 +4712,7 @@
         "context": "\"Doğu Antlaşmaları\", 1970'lerde Federal Almanya Cumhuriyeti ile Doğu Avrupa ülkeleri arasında yapılan bir dizi antlaşmayı ifade eder. Bunlar, Soğuk Savaş sırasında ilişkileri geliştirmek ve gerginliği azaltmak için yumuşama politikasının bir parçası olarak başlatılmıştır. Dönemin Federal Şansölyesi Willy Brandt, bu antlaşmaların imzalanmasında merkezi bir figürdü. Antlaşmalar, diğer şeylerin yanı sıra, Polonya ve Sovyetler Birliği ile barışı tanıyan ve II. Dünya Savaşı'ndan sonra Avrupa sınırlarının yeniden düzenlenmesini tanıyan anlaşmaları içeriyordu. Bu politika, birleşik bir Avrupa ve Doğu-Batı yakınlaşması için önemli bir adımdı."
       },
       "ru": {
-        "question": "Какой политик выступает за «Восточные договоры»?",
+        "question": "С именем какого политика связаны «Восточные договоры»?",
         "a": "Гельмут Коль",
         "b": "Вилли Брандт",
         "c": "Михаил Горбачев",
@@ -4720,7 +4720,7 @@
         "context": "Под «восточными договорами» понимается ряд договоров между Федеративной Республикой Германия и странами Восточной Европы в 1970-х годах. Они были инициированы в рамках политики разрядки с целью улучшения отношений и снижения напряженности во время холодной войны. Вилли Брандт, тогдашний федеральный канцлер, был центральной фигурой в его заключении. Договоры включали, в частности, соглашения с Польшей и Советским Союзом, которые признавали мир и реорганизацию границ Европы после Второй мировой войны. Эта политика стала важным шагом на пути к объединению Европы и сближению Востока и Запада."
       },
       "fr": {
-        "question": "Quel homme politique est en faveur des « traités orientaux » ?",
+        "question": "Quel homme politique incarne les « traités orientaux » ?",
         "a": "Helmut Kohl",
         "b": "Willy Brandt",
         "c": "Mikhaïl Gorbatchev",
@@ -4736,7 +4736,7 @@
         "context": "تشير \"المعاهدات الشرقية\" إلى سلسلة من المعاهدات بين جمهورية ألمانيا الاتحادية ودول أوروبا الشرقية في السبعينيات. وقد بدأت هذه المبادرات كجزء من سياسة الانفراج من أجل تحسين العلاقات والحد من التوترات خلال الحرب الباردة. كان ويلي براندت، المستشار الفيدرالي آنذاك، شخصية محورية في إبرامها. تضمنت المعاهدات، من بين أمور أخرى، اتفاقيات مع بولندا والاتحاد السوفيتي تعترف بالسلام وإعادة تنظيم حدود أوروبا بعد الحرب العالمية الثانية. كانت هذه السياسة خطوة مهمة نحو أوروبا موحدة والتقارب بين الشرق والغرب."
       },
       "uk": {
-        "question": "Хто з політиків виступає за «східні договори»?",
+        "question": "З іменем якого політика пов’язані «східні договори»?",
         "a": "Гельмут Коль",
         "b": "Віллі Брандт",
         "c": "Михайло Горбачов",
