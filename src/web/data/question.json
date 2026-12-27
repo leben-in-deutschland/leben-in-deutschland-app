@@ -14920,7 +14920,7 @@
     "image": "-",
     "translation": {
       "en": {
-        "question": "In Germany, elections are held by the people ...",
+        "question": "In Germany, the people elect ...",
         "a": "the Federal Chancellor.",
         "b": "the Minister-President of a federal state.",
         "c": "the Bundestag.",
@@ -14928,7 +14928,7 @@
         "context": "In Germany, only the Bundestag is directly elected by the people. The members of the Bundestag are elected in general, free, secret and direct elections. The Federal President or Chancellor is not elected directly by the population, but by other political mechanisms. The Federal President is elected by the Federal Assembly, while the Federal Chancellor is elected by the Bundestag. The Prime Minister of a federal state is also not elected directly by the population, but by the state parliament."
       },
       "tr": {
-        "question": "Almanya'da seçimler halk tarafından yapılır ...",
+        "question": "Almanya'da halk şunu seçer: ...",
         "a": "Federal Şansölye.",
         "b": "bir federal eyaletin Başbakanı.",
         "c": "Federal Meclis.",
@@ -14936,7 +14936,7 @@
         "context": "Almanya'da sadece Federal Meclis doğrudan halk tarafından seçilir. Federal Meclis üyeleri genel, serbest, gizli ve doğrudan seçimlerle seçilir. Federal Cumhurbaşkanı veya Şansölye, doğrudan halk tarafından değil, diğer siyasi mekanizmalar tarafından seçilir. Federal Cumhurbaşkanı Federal Konvansiyon (Bundesversammlung) tarafından, Şansölye ise Federal Meclis (Bundestag) tarafından seçilir. Federal bir devletin Başbakanı da doğrudan halk tarafından değil, eyalet parlamentosu tarafından seçilir."
       },
       "ru": {
-        "question": "В Германии выборы проводит народ...",
+        "question": "В Германии народом избирается ...",
         "a": "Федеральный канцлер.",
         "b": "министр-президент федеральной земли.",
         "c": "Бундестаг.",
@@ -14944,7 +14944,7 @@
         "context": "В Германии только Бундестаг избирается непосредственно народом. Депутаты Бундестага избираются на всеобщих, свободных, тайных и прямых выборах. Федеральный президент или канцлер избирается не непосредственно населением, а другими политическими механизмами. Федеральный президент избирается Федеральным собранием, а федеральный канцлер избирается Бундестагом. Премьер-министр федеральной земли также избирается не непосредственно населением, а земельным парламентом."
       },
       "fr": {
-        "question": "En Allemagne, les élections sont organisées par le peuple ...",
+        "question": "En Allemagne, le peuple élit ...",
         "a": "le chancelier fédéral.",
         "b": "le ministre-président d’un État fédéral.",
         "c": "le Bundestag.",
@@ -14952,7 +14952,7 @@
         "context": "En Allemagne, seul le Bundestag est élu au suffrage direct par le peuple. Les membres du Bundestag sont élus au suffrage universel, libre, secret et direct. Le président ou le chancelier fédéral n’est pas élu directement par la population, mais par d’autres mécanismes politiques. Le président fédéral est élu par l’Assemblée fédérale, tandis que le chancelier fédéral est élu par le Bundestag. Le Premier ministre d’un Land n’est pas non plus élu directement par la population, mais par le parlement du Land."
       },
       "ar": {
-        "question": "في ألمانيا، يتم إجراء الانتخابات من قبل الشعب ...",
+        "question": "في ألمانيا، ينتخب الشعب ...",
         "a": "المستشار الاتحادي.",
         "b": "رئيس وزراء ولاية اتحادية.",
         "c": "البوندستاغ.",
@@ -14960,7 +14960,7 @@
         "context": "في ألمانيا، يتم انتخاب البوندستاغ فقط من قبل الشعب. يتم انتخاب أعضاء البوندستاغ في انتخابات عامة وحرة وسرية ومباشرة. لا ينتخب الرئيس أو المستشار الاتحادي مباشرة من قبل السكان، ولكن من قبل آليات سياسية أخرى. وتنتخب الجمعية الاتحادية الرئيس الاتحادي، بينما ينتخب البوندستاغ المستشار الاتحادي. كما أن رئيس وزراء الدولة الفيدرالية لا ينتخب مباشرة من قبل السكان، ولكن من قبل برلمان الولاية."
       },
       "uk": {
-        "question": "У Німеччині вибори проводить народ ...",
+        "question": "У Німеччині народом обирається ...",
         "a": "Федеральний канцлер.",
         "b": "міністр-президент федеральної землі.",
         "c": "Бундестаг.",
@@ -14968,7 +14968,7 @@
         "context": "У Німеччині тільки Бундестаг обирається безпосередньо народом. Депутати Бундестагу обираються на загальних, вільних, таємних і прямих виборах. Федеральний президент або канцлер обирається не безпосередньо населенням, а іншими політичними механізмами. Федеральний президент обирається Федеральними зборами, а Федеральний канцлер — Бундестагом. Прем'єр-міністр федеральної землі також обирається не безпосередньо населенням, а парламентом землі."
       },
       "hi": {
-        "question": "जर्मनी में, चुनाव लोगों द्वारा आयोजित किए जाते हैं ...",
+        "question": "जर्मनी में लोगों द्वारा चुना जाता है ...",
         "a": "संघीय चांसलर।",
         "b": "एक संघीय राज्य के मंत्री-राष्ट्रपति।",
         "c": "बुंडेस्टाग।",
