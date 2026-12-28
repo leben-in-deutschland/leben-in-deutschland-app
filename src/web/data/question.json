@@ -12819,7 +12819,7 @@
         "b": "serait plus facile s’il intégrait de nouveaux partis au Conseil fédéral.",
         "c": "plus difficile si elle change la majorité au Bundesrat.",
         "d": "Plus facile s’il s’agit d’un État fédéral riche.",
-        "context": "La politique allemande est fortement influencée par la structure fédérale du pays. L’Allemagne se compose de 16 Länder, chacun d’entre eux ayant son propre gouvernement et des possibilités spécifiques d’influencer la politique nationale. Le Bundesrat est un organe important au sein duquel les Länder participent à l’élaboration de la législation au niveau fédéral. La composition du Bundesrat peut changer en cas de changement de gouvernement dans un Länder. Cela peut conduire à des changements dans la politique nationale, surtout si cela change de majorité, ce qui affecte la gouvernance au niveau fédéral."
+        "context": "La politique allemande est fortement influencée par la structure fédérale du pays. L’Allemagne se compose de 16 Länder, chacun d’entre eux ayant son propre gouvernement et des possibilités spécifiques d’influencer la politique nationale. Le Bundesrat est un organe important au sein duquel les Länder participent à l’élaboration de la législation au niveau fédéral. La composition du Bundesrat peut changer en cas de changement de gouvernement dans un Land. Cela peut conduire à des changements dans la politique nationale, surtout si cela change de majorité, ce qui affecte la gouvernance au niveau fédéral."
       },
       "ar": {
         "question": "في ألمانيا، يمكن أن يكون لتغيير الحكومة في ولاية اتحادية تأثير على السياسة الفيدرالية. سوف يحكم ...",
@@ -26806,7 +26806,7 @@
         "b": "Ministre-président",
         "c": "Premier ministre",
         "d": "Premier maire",
-        "context": "Le Mecklembourg-Poméranie-Occidentale est l’un des 16 Länder allemands. En Allemagne, les Länder ont leur propre gouvernement, et le chef du gouvernement d’un Länder est appelé le ministre-président. C’est différent d’un maire qui dirige une ville ou une municipalité et d’un premier ministre qui opère au niveau national. Le titre de « premier maire » est spécifique à certaines régions, dont la ville de Hambourg. Le terme correct pour désigner le chef du gouvernement de Mecklembourg-Poméranie occidentale est donc ministre-président."
+        "context": "Le Mecklembourg-Poméranie-Occidentale est l’un des 16 Länder allemands. En Allemagne, les Länder ont leur propre gouvernement, et le chef du gouvernement d’un Land est appelé le ministre-président. C’est différent d’un maire qui dirige une ville ou une municipalité et d’un premier ministre qui opère au niveau national. Le titre de « premier maire » est spécifique à certaines régions, dont la ville de Hambourg. Le terme correct pour désigner le chef du gouvernement de Mecklembourg-Poméranie occidentale est donc ministre-président."
       },
       "ar": {
         "question": "ماذا يسمى رئيس الحكومة في مكلنبورغ - بوميرانيا الغربية؟",
