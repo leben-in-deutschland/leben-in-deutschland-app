@@ -1,0 +1,4 @@
+# `vercel build` in the deploy workflow leaves the exported site here. Vercel
+# builds the site again from the sources, so uploading this copy only adds
+# hundreds of files, most of them new on every build, to each deploy.
+/src/web/out
