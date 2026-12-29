@@ -8,6 +8,9 @@
  *   - public/data/context/{lang}.json    (~280KB each) — lazy-loaded after answer
  *   - public/data/translations/{lang}.json (~340KB each) — lazy-loaded on demand
  *
+ * The files under public/data have one entry per line, so that fixes to
+ * different questions of one language do not rewrite the same line in git.
+ *
  * Run: node scripts/split-questions.js
  */
 
@@ -42,6 +45,12 @@ const ORIGIN = websiteOrigin();
 // (utils/question-pictures.ts).
 const coreImage = (image) => (/^\/questions\/[A-Za-z0-9-]+\.webp$/.test(image) ? `${ORIGIN}${image}` : image);
 
+// One entry per line; parses to the same value as JSON.stringify(entries).
+function writeEntries(file, entries) {
+  const lines = Object.entries(entries).map(([num, entry]) => `${JSON.stringify(num)}:${JSON.stringify(entry)}`);
+  fs.writeFileSync(file, `{\n${lines.join(",\n")}\n}\n`, "utf8");
+}
+
 // ---------- 1. Core questions (statically imported) ----------
 const core = questions.map((q) => ({
   num: q.num,
@@ -69,7 +78,7 @@ for (const q of questions) {
   }
 }
 const deContextPath = path.join(CONTEXT_DIR, "de.json");
-fs.writeFileSync(deContextPath, JSON.stringify(deContext), "utf8");
+writeEntries(deContextPath, deContext);
 console.log(`  context/de.json: ${(fs.statSync(deContextPath).size / 1024).toFixed(1)} KB`);
 
 // ---------- 3. Translation contexts ----------
@@ -81,7 +90,7 @@ for (const lang of TRANSLATION_LANGS) {
     }
   }
   const langContextPath = path.join(CONTEXT_DIR, `${lang}.json`);
-  fs.writeFileSync(langContextPath, JSON.stringify(langContext), "utf8");
+  writeEntries(langContextPath, langContext);
   console.log(`  context/${lang}.json: ${(fs.statSync(langContextPath).size / 1024).toFixed(1)} KB`);
 }
 
@@ -103,7 +112,7 @@ for (const lang of TRANSLATION_LANGS) {
     }
   }
   const langTransPath = path.join(TRANSLATION_DIR, `${lang}.json`);
-  fs.writeFileSync(langTransPath, JSON.stringify(langTranslation), "utf8");
+  writeEntries(langTransPath, langTranslation);
   console.log(`  translations/${lang}.json: ${(fs.statSync(langTransPath).size / 1024).toFixed(1)} KB`);
 }
 
