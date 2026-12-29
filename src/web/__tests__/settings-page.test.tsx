@@ -6,7 +6,7 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { User } from "@/types/user";
 import type { SettingsSectionId } from "@/components/preferences/settings-sections";
 
@@ -121,6 +121,14 @@ async function mount(...sections: SettingsSectionId[]) {
         </>,
     );
 }
+
+// Load the two pages once before the first test. The first import transforms a
+// large module graph; on a loaded 4-core runner that took 14 of the test's 15 s,
+// and a timeout there failed eight following tests with "element not found".
+beforeAll(async () => {
+    await import("@/app/settings/page");
+    await import("@/components/preferences/settings-section-screen");
+}, 60_000);
 
 beforeEach(() => {
     (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
