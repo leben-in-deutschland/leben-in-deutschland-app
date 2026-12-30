@@ -2432,12 +2432,12 @@
         "context": "The question refers to the flag of the German Democratic Republic (GDR), which existed from 1949 to 1990. This flag had the traditional German colors of black-red-gold, but with an additional emblem. In the middle were a hammer and compass, surrounded by a wreath of wheat, which was supposed to symbolize the working class and intellectual creation. The GDR was a socialist state and the part of Germany that emerged under Soviet influence after World War II, until reunification with the Federal Republic of Germany in 1990."
       },
       "tr": {
-        "question": "Hangi Alman devletinde çekiç, pusula ve buğday çelengi olan siyah-kırmızı-altın bir bayrak vardı?",
+        "question": "Hangi Alman devletinde çekiç, pergel ve buğday çelengi olan siyah-kırmızı-altın bir bayrak vardı?",
         "a": "Prusya",
         "b": "Federal Almanya Cumhuriyeti",
         "c": "Üçüncü Reich",
         "d": "DDR",
-        "context": "Soru, 1949'dan 1990'a kadar var olan Alman Demokratik Cumhuriyeti'nin (GDR) bayrağına atıfta bulunuyor. Bu bayrak, geleneksel Alman siyah-kırmızı-altın renklerine sahipti, ancak ek bir amblem vardı. Ortada, işçi sınıfını ve entelektüel yaratımı simgelemesi gereken bir buğday çelengi ile çevrili bir çekiç ve pusula vardı. Doğu Almanya, sosyalist bir devletti ve II. Dünya Savaşı'ndan sonra 1990'da Federal Almanya Cumhuriyeti ile yeniden birleşene kadar Sovyet etkisi altında ortaya çıkan Almanya'nın bir parçasıydı."
+        "context": "Soru, 1949'dan 1990'a kadar var olan Alman Demokratik Cumhuriyeti'nin (GDR) bayrağına atıfta bulunuyor. Bu bayrak, geleneksel Alman siyah-kırmızı-altın renklerine sahipti, ancak ek bir amblem vardı. Ortada, işçi sınıfını ve entelektüel yaratımı simgelemesi gereken bir buğday çelengi ile çevrili bir çekiç ve pergel vardı. Doğu Almanya, sosyalist bir devletti ve II. Dünya Savaşı'ndan sonra 1990'da Federal Almanya Cumhuriyeti ile yeniden birleşene kadar Sovyet etkisi altında ortaya çıkan Almanya'nın bir parçasıydı."
       },
       "ru": {
         "question": "В каком немецком государстве был черно-красно-золотой флаг с молотком, циркулем и венком из пшеницы?",
