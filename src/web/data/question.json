@@ -9892,7 +9892,7 @@
         "b": "kendi başına bir para birimi",
         "c": "kendi başına bir ordu",
         "d": "kendi başına bir hükümet",
-        "context": "Almanya, 16 federal eyaletten oluşan federal bir eyalettir. Her federal devletin belirli özerk hakları ve kendi siyasi kurumları vardır. Bu, esas olarak bir başbakan tarafından yönetilen eyalet hükümetini içerir. Dış politika ve savunma Federal Hükümet'in görevidir. Bu nedenle, federal eyaletlerin kendi dışişleri bakanları veya orduları yoktur. Aynı şekilde, Almanya'daki para birimi ulusal bir meseledir ve tüm federal eyaletler euro kullanmaktadır. Bu nedenle, \"ayrı bir hükümet\" sorusuna doğru cevaptır."
+        "context": "Almanya, 16 federal eyaletten oluşan federal bir eyalettir. Her federal devletin belirli özerk hakları ve kendi siyasi kurumları vardır. Bu, esas olarak bir Eyalet Başbakanı tarafından yönetilen eyalet hükümetini içerir. Dış politika ve savunma Federal Hükümet'in görevidir. Bu nedenle, federal eyaletlerin kendi dışişleri bakanları veya orduları yoktur. Aynı şekilde, Almanya'daki para birimi ulusal bir meseledir ve tüm federal eyaletler euro kullanmaktadır. Bu nedenle, \"ayrı bir hükümet\" sorusuna doğru cevaptır."
       },
       "ru": {
         "question": "Что есть в каждой немецкой земле?",
@@ -12377,7 +12377,7 @@
         "b": "Federal Hükümetin Bakanları",
         "c": "Federal eyaletlerin hükümet temsilcileri",
         "d": "Partililer",
-        "context": "Alman Federal Konseyi (Bundesrat), Federal Meclis (Bundestag) ile birlikte var olan önemli bir anayasal organdır. Federal eyaletleri federal düzeyde temsil eder ve yasama sürecinde belirleyici bir rol oynar. Üyeleri parlamento üyeleri değil, tek tek federal eyaletlerin hükümet temsilcileridir. Genellikle eyalet hükümetlerinin başbakanları veya bakanları olan bu temsilciler, eyaletlerinin çıkarlarını federal siyasete getirirler. Federal Konsey'in yasama girişimlerini başlatma, değiştirme ve hatta engelleme hakkına sahip olması, onu Almanya'nın federal sisteminde önemli bir unsur haline getiriyor."
+        "context": "Alman Federal Konseyi (Bundesrat), Federal Meclis (Bundestag) ile birlikte var olan önemli bir anayasal organdır. Federal eyaletleri federal düzeyde temsil eder ve yasama sürecinde belirleyici bir rol oynar. Üyeleri parlamento üyeleri değil, tek tek federal eyaletlerin hükümet temsilcileridir. Genellikle Eyalet Başbakanları veya eyalet hükümetlerinin bakanları olan bu temsilciler, eyaletlerinin çıkarlarını federal siyasete getirirler. Federal Konsey'in yasama girişimlerini başlatma, değiştirme ve hatta engelleme hakkına sahip olması, onu Almanya'nın federal sisteminde önemli bir unsur haline getiriyor."
       },
       "ru": {
         "question": "Кто формирует немецкий Бундесрат?",
@@ -23240,7 +23240,7 @@
         "b": "Senato Başkanı",
         "c": "Eyalet Başbakanı",
         "d": "Belediye Başkanı",
-        "context": "Berlin, Almanya'da bir şehir devletidir, yani hem şehir hem de federal bir devlettir. Sıradan şehirlerin aksine, Berlin'in kendine özgü bir hükümet yapısı vardır. Hükümet başkanı, Berlin eyalet hükümetinin başındadır ve şehir devletini federal siyasi düzeyde temsil eder. Bu pozisyon, diğer federal eyaletlerdeki bir başbakanla karşılaştırılabilir, ancak Berlin'in kentsel ve politik karakterini yansıtan belirli unvanlara sahiptir. Berlin sakinleri, Temsilciler Meclisi seçimleri yoluyla onu seçerler. Bu nedenle doğru cevap \"a: İktidar Belediye Başkanı\"."
+        "context": "Berlin, Almanya'da bir şehir devletidir, yani hem şehir hem de federal bir devlettir. Sıradan şehirlerin aksine, Berlin'in kendine özgü bir hükümet yapısı vardır. Hükümet başkanı, Berlin eyalet hükümetinin başındadır ve şehir devletini federal siyasi düzeyde temsil eder. Bu pozisyon, diğer federal eyaletlerdeki bir Eyalet Başbakanı ile karşılaştırılabilir, ancak Berlin'in kentsel ve politik karakterini yansıtan belirli unvanlara sahiptir. Berlin sakinleri, Temsilciler Meclisi seçimleri yoluyla onu seçerler. Bu nedenle doğru cevap \"a: İktidar Belediye Başkanı\"."
       },
       "ru": {
         "question": "Как вы называете главу правительства города-государства Берлина?",
