@@ -10949,7 +10949,7 @@
         "b": "an eastern state and a western state.",
         "c": "16 cantons.",
         "d": "federal, state and local governments.",
-        "context": "The question relates to the political and administrative structure of Germany. Since the founding of the Federal Republic of Germany in 1949, the federal structure of the country has been decisive. After reunification in 1990, Germany consists of 16 federal states, each with its own competences in different areas such as education and policing. The historical terms \"occupation zones\" or \"eastern state and western state\" refer to the period after the Second World War and the division of Germany until 1990. The correct structure today is \"federal, state and local governments\", which represents the federal level."
+        "context": "The question relates to the political and administrative structure of Germany. Since the founding of the Federal Republic of Germany in 1949, the federal structure of the country has been decisive. After reunification in 1990, Germany consists of 16 federal states, each with its own competences in different areas such as education and policing. The historical terms \"occupation zones\" or \"eastern state and western state\" refer to the period after the Second World War and the division of Germany until 1990. The correct structure today is \"federal, state and local governments\", three levels that together form Germany's federal structure."
       },
       "tr": {
         "question": "Bugün, Federal Almanya Cumhuriyeti ayrılmıştır ...",
@@ -10957,7 +10957,7 @@
         "b": "bir doğu devleti ve bir batı eyaleti.",
         "c": "16 kanton.",
         "d": "federal, eyalet ve yerel yönetimler.",
-        "context": "Soru, Almanya'nın siyasi ve idari yapısı ile ilgilidir. 1949 yılında Federal Almanya Cumhuriyeti'nin kurulmasından bu yana, ülkenin federal yapısı belirleyici olmuştur. 1990'daki yeniden birleşmeden sonra Almanya, her biri eğitim ve polislik gibi farklı alanlarda kendi yetkilerine sahip 16 federal eyaletten oluşuyor. Tarihsel terimler \"işgal bölgeleri\" veya \"doğu devleti ve batı devleti\", İkinci Dünya Savaşı'ndan sonraki dönemi ve Almanya'nın 1990'a kadar olan bölünmesini ifade eder. Bugün doğru yapı, federal düzeyi temsil eden \"federal, eyalet ve yerel yönetimler\" dir."
+        "context": "Soru, Almanya'nın siyasi ve idari yapısı ile ilgilidir. 1949 yılında Federal Almanya Cumhuriyeti'nin kurulmasından bu yana, ülkenin federal yapısı belirleyici olmuştur. 1990'daki yeniden birleşmeden sonra Almanya, her biri eğitim ve polislik gibi farklı alanlarda kendi yetkilerine sahip 16 federal eyaletten oluşuyor. Tarihsel terimler \"işgal bölgeleri\" veya \"doğu devleti ve batı devleti\", İkinci Dünya Savaşı'ndan sonraki dönemi ve Almanya'nın 1990'a kadar olan bölünmesini ifade eder. Bugün doğru yapı, birlikte Almanya'nın federal yapısını oluşturan üç düzeydir: \"federal, eyalet ve yerel yönetimler\"."
       },
       "ru": {
         "question": "Сегодня Федеративная Республика Германия разделена на...",
@@ -10981,7 +10981,7 @@
         "b": "دولة شرقية ودولة غربية.",
         "c": "16 كانتونا.",
         "d": "الحكومة الفيدرالية وحكومات الولايات والحكومات المحلية.",
-        "context": "يتعلق السؤال بالهيكل السياسي والإداري لألمانيا. منذ تأسيس جمهورية ألمانيا الاتحادية في عام 1949، كان الهيكل الفيدرالي للبلاد حاسما. بعد إعادة توحيد ألمانيا في عام 1990، تتكون ألمانيا من 16 ولاية فيدرالية، لكل منها اختصاصاتها الخاصة في مجالات مختلفة مثل التعليم والشرطة. تشير المصطلحات التاريخية \"مناطق الاحتلال\" أو \"الدولة الشرقية والدولة الغربية\" إلى الفترة التي أعقبت الحرب العالمية الثانية وتقسيم ألمانيا حتى عام 1990. الهيكل الصحيح اليوم هو \"الحكومات الفيدرالية وحكومات الولايات والحكومات المحلية\"، والتي تمثل المستوى الفيدرالي."
+        "context": "يتعلق السؤال بالهيكل السياسي والإداري لألمانيا. منذ تأسيس جمهورية ألمانيا الاتحادية في عام 1949، كان الهيكل الفيدرالي للبلاد حاسما. بعد إعادة توحيد ألمانيا في عام 1990، تتكون ألمانيا من 16 ولاية فيدرالية، لكل منها اختصاصاتها الخاصة في مجالات مختلفة مثل التعليم والشرطة. تشير المصطلحات التاريخية \"مناطق الاحتلال\" أو \"الدولة الشرقية والدولة الغربية\" إلى الفترة التي أعقبت الحرب العالمية الثانية وتقسيم ألمانيا حتى عام 1990. الهيكل الصحيح اليوم هو \"الحكومات الفيدرالية وحكومات الولايات والحكومات المحلية\"، وهي ثلاثة مستويات تشكل معا الهيكل الفيدرالي لألمانيا."
       },
       "uk": {
         "question": "На сьогоднішній день Федеративна Республіка Німеччина розділена на ...",
@@ -10989,7 +10989,7 @@
         "b": "Східна держава і західна держава.",
         "c": "16 кантонів.",
         "d": "федерацію, федеральні землі та муніципалітети.",
-        "context": "Питання стосується політичного та адміністративного устрою Німеччини. З моменту заснування Федеративної Республіки Німеччина в 1949 році федеративний устрій країни має визначальний характер. Після возз'єднання в 1990 році Німеччина складається з 16 федеральних земель, кожна з яких має свою компетенцію в різних сферах, таких як освіта та поліція. Історичні терміни «окупаційні зони» або «східна держава та західна держава» стосуються періоду після Другої світової війни та поділу Німеччини до 1990 року. Правильна відповідь: на сьогоднішній день Німеччина розділена на «федерацію, федеральні землі та муніципалітети», що представляє федеральний рівень."
+        "context": "Питання стосується політичного та адміністративного устрою Німеччини. З моменту заснування Федеративної Республіки Німеччина в 1949 році федеративний устрій країни має визначальний характер. Після возз'єднання в 1990 році Німеччина складається з 16 федеральних земель, кожна з яких має свою компетенцію в різних сферах, таких як освіта та поліція. Історичні терміни «окупаційні зони» або «східна держава та західна держава» стосуються періоду після Другої світової війни та поділу Німеччини до 1990 року. Правильна відповідь: на сьогоднішній день Німеччина розділена на «федерацію, федеральні землі та муніципалітети», тобто на три рівні, які разом утворюють федеративний устрій Німеччини."
       },
       "hi": {
         "question": "आज, जर्मनी के संघीय गणराज्य को विभाजित किया गया है ...",
@@ -10997,11 +10997,11 @@
         "b": "एक पूर्वी राज्य और एक पश्चिमी राज्य।",
         "c": "16 कैंटन।",
         "d": "संघीय, राज्य और स्थानीय सरकारें।",
-        "context": "यह प्रश्न जर्मनी के राजनीतिक और प्रशासनिक ढांचे से संबंधित है। 1949 में जर्मनी के संघीय गणराज्य की स्थापना के बाद से, देश का संघीय ढांचा निर्णायक रहा है। 1990 में पुनर्मिलन के बाद, जर्मनी में 16 संघीय राज्य शामिल हैं, जिनमें से प्रत्येक शिक्षा और पुलिसिंग जैसे विभिन्न क्षेत्रों में अपनी क्षमताओं के साथ है। ऐतिहासिक शब्द \"कब्जे वाले क्षेत्र\" या \"पूर्वी राज्य और पश्चिमी राज्य\" द्वितीय विश्व युद्ध और 1990 तक जर्मनी के विभाजन के बाद की अवधि को संदर्भित करते हैं। सही संरचना आज \"संघीय, राज्य और स्थानीय सरकारें\" है, जो संघीय स्तर का प्रतिनिधित्व करती है।"
+        "context": "यह प्रश्न जर्मनी के राजनीतिक और प्रशासनिक ढांचे से संबंधित है। 1949 में जर्मनी के संघीय गणराज्य की स्थापना के बाद से, देश का संघीय ढांचा निर्णायक रहा है। 1990 में पुनर्मिलन के बाद, जर्मनी में 16 संघीय राज्य शामिल हैं, जिनमें से प्रत्येक शिक्षा और पुलिसिंग जैसे विभिन्न क्षेत्रों में अपनी क्षमताओं के साथ है। ऐतिहासिक शब्द \"कब्जे वाले क्षेत्र\" या \"पूर्वी राज्य और पश्चिमी राज्य\" द्वितीय विश्व युद्ध और 1990 तक जर्मनी के विभाजन के बाद की अवधि को संदर्भित करते हैं। सही संरचना आज \"संघीय, राज्य और स्थानीय सरकारें\" है, यानी तीन स्तर, जो मिलकर जर्मनी का संघीय ढांचा बनाते हैं।"
       }
     },
     "category": "Federal System",
-    "context": "Die Frage bezieht sich auf die politische und administrative Struktur Deutschlands. Seit der Gründung der Bundesrepublik im Jahr 1949 ist der föderale Aufbau des Landes entscheidend. Nach der Wiedervereinigung 1990 besteht Deutschland aus 16 Bundesländern, die jeweils eigene Kompetenzen in verschiedenen Bereichen wie Bildung und Polizei haben. Die historischen Begriffe \"Besatzungszonen\" oder \"Oststaat und Weststaat\" beziehen sich auf die Zeit nach dem Zweiten Weltkrieg und die deutsche Teilung bis 1990. Die korrekte Struktur heute ist \"Bund, Länder und Kommunen\", was die föderale Ebene darstellt.",
+    "context": "Die Frage bezieht sich auf die politische und administrative Struktur Deutschlands. Seit der Gründung der Bundesrepublik im Jahr 1949 ist der föderale Aufbau des Landes entscheidend. Nach der Wiedervereinigung 1990 besteht Deutschland aus 16 Bundesländern, die jeweils eigene Kompetenzen in verschiedenen Bereichen wie Bildung und Polizei haben. Die historischen Begriffe \"Besatzungszonen\" oder \"Oststaat und Weststaat\" beziehen sich auf die Zeit nach dem Zweiten Weltkrieg und die deutsche Teilung bis 1990. Die korrekte Struktur heute ist \"Bund, Länder und Kommunen\", also drei Ebenen, die zusammen den föderalen Aufbau Deutschlands bilden.",
     "id": "2395fe58e39bfe77f7cb56dcc520a17771c6fac470b01b0bc342872efd3beea6"
   },
   {
