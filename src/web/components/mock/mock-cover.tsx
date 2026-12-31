@@ -78,7 +78,7 @@ export function MockCover({ examType, timed, stateName, total, stateCount, t, la
 
                 <Surface tone="sunken" padding="md" className="flex flex-col gap-4">
                     <h3 className="font-display text-base font-semibold text-foreground">{t.exam_cover_example_title}</h3>
-                    <p lang="de" className="question-text font-display font-bold tracking-[-0.01em] text-foreground">
+                    <p lang="de" className="question-text break-words font-display font-bold tracking-[-0.01em] text-foreground">
                         {SAMPLE_QUESTION.question}
                     </p>
                     <div role="group" aria-label={t.exam_cover_example_aria} className="flex flex-col gap-3">
