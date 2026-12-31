@@ -9884,7 +9884,7 @@
         "b": "a currency of its own",
         "c": "an army of its own",
         "d": "a government of its own",
-        "context": "Germany is a federal state consisting of 16 federal states. Each federal state has certain autonomous rights and its own political institutions. This mainly includes the state government, which is headed by a prime minister. Foreign policy and defence are tasks of the Federal Government. Therefore, the federal states do not have their own foreign ministers or armies. Likewise, the currency in Germany is a national matter, with all federal states using the euro. Thus, \"a government of its own\" is the correct answer to the question."
+        "context": "Germany is a federal state consisting of 16 federal states. Each federal state has certain autonomous rights and its own political institutions. This mainly includes the state government, which is headed by a Minister-President. Foreign policy and defence are tasks of the Federal Government. Therefore, the federal states do not have their own foreign ministers or armies. Likewise, the currency in Germany is a national matter, with all federal states using the euro. Thus, \"a government of its own\" is the correct answer to the question."
       },
       "tr": {
         "question": "Her Alman eyaletinde ne var?",
@@ -12369,7 +12369,7 @@
         "b": "the Ministers of the Federal Government",
         "c": "the government representatives of the federal states",
         "d": "the party members",
-        "context": "The German Bundesrat is an important constitutional body that exists alongside the Bundestag. It represents the federal states at the federal level and plays a decisive role in the legislative process. Its members are not members of parliament, but government representatives of the individual federal states. These representatives, who are often prime ministers or ministers of the state governments, bring the interests of their states into federal politics. The Bundesrat has the right to start, amend, and even block legislative initiatives, making it an important element in Germany's federal system."
+        "context": "The German Bundesrat is an important constitutional body that exists alongside the Bundestag. It represents the federal states at the federal level and plays a decisive role in the legislative process. Its members are not members of parliament, but government representatives of the individual federal states. These representatives, who are often Minister-Presidents or ministers of the state governments, bring the interests of their states into federal politics. The Bundesrat has the right to start, amend, and even block legislative initiatives, making it an important element in Germany's federal system."
       },
       "tr": {
         "question": "Alman Federal Konseyi'ni (Bundesrat) kim oluşturuyor?",
@@ -23232,7 +23232,7 @@
         "b": "President of the Senate",
         "c": "Minister-President",
         "d": "Lord Mayor",
-        "context": "Berlin is a city-state in Germany, which means that it is both a city and a federal state. Unlike ordinary cities, Berlin has a unique government structure. The head of government is at the head of the Berlin state government and represents the city-state at the federal political level. This position is comparable to a prime minister in other federal states, but with specific titles that reflect the urban and political character of Berlin. The inhabitants of Berlin elect him or her through the election of the House of Representatives. Therefore, the correct answer is \"a: Governing Mayor\"."
+        "context": "Berlin is a city-state in Germany, which means that it is both a city and a federal state. Unlike ordinary cities, Berlin has a unique government structure. The head of government is at the head of the Berlin state government and represents the city-state at the federal political level. This position is comparable to a Minister-President in other federal states, but with specific titles that reflect the urban and political character of Berlin. The inhabitants of Berlin elect him or her through the election of the House of Representatives. Therefore, the correct answer is \"a: Governing Mayor\"."
       },
       "tr": {
         "question": "Berlin şehir devletinin hükümet başkanına ne diyorsunuz?",
