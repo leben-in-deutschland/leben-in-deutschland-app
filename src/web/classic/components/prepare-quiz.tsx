@@ -19,6 +19,7 @@ import { remark } from 'remark';
 import html from 'remark-html';
 import { loadQuestionContext } from "@/utils/question-loader";
 import { normalizeCategory } from "@/utils/question-bank";
+import { BreakableText } from "@/components/question/breakable-text";
 
 
 export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, translations }:
@@ -370,14 +371,14 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                     > {translations.skip}</Button>
                 </div>
 
-                <div className="flex gap-6">
+                <div className="flex max-w-full gap-6">
                     {currentQuestion ?
-                        <Card>
+                        <Card className="min-w-0">
                             <CardHeader className="flex flex-col">
                                 {currentQuestion.category && <Chip variant="dot" color="secondary">{normalizeCategory(currentQuestion.category)}</Chip>}
                                 <div className="flex gap-3">
                                     <p className="font-extrabold text-xl">{currentQuestion?.num}. </p>
-                                    <p className="font-bold text-xl">{currentQuestion.question}</p>
+                                    <p className="min-w-0 break-words font-bold text-xl"><BreakableText text={currentQuestion.question} /></p>
                                 </div>
                             </CardHeader>
                             <CardBody>
@@ -412,7 +413,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                                                             >
                                                                 {option.toUpperCase()}
                                                             </Chip>
-                                                            <span className="text-foreground text-sm md:text-base">{currentQuestion[option]}</span>
+                                                            <span className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuestion[option]} /></span>
                                                         </div>
                                                     </CardBody>
                                                 </Card>
@@ -451,17 +452,17 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                                     <Button
                                         onPress={openTranslate}
                                         aria-label={translations.translate ?? "Translate"}
-                                        className="text-foreground" color="primary" variant="light" startContent={<TranslateIcon size={44} />}></Button>
+                                        className="min-w-0 px-2 text-foreground sm:min-w-20 sm:px-4" color="primary" variant="light" startContent={<TranslateIcon size={44} />}></Button>
                                 </Tooltip>
                                 <Tooltip content={translations.more_info_ai ?? "More Information - AI Generated"}>
                                     <Button
                                         onPress={openQuestionContext}
                                         aria-label={translations.more_info_ai ?? "More Information - AI Generated"}
-                                        className="text-foreground" color="primary" variant="light" startContent={<AssistantIcon size={44} />}></Button>
+                                        className="min-w-0 px-2 text-foreground sm:min-w-20 sm:px-4" color="primary" variant="light" startContent={<AssistantIcon size={44} />}></Button>
                                 </Tooltip>
                                 <div className="flex justify-end gap-1 md:gap-4">
                                     <Tooltip content={translations.flag_for_review ?? "Flag for review"}>
-                                        <Button onPress={handleFlag} disableRipple variant="light" aria-label={translations.flag_for_review ?? "Flag for review"} className={`${flagPressed ? "text-danger" : "text-foreground"}`} startContent={<FlagIcon />} />
+                                        <Button onPress={handleFlag} disableRipple variant="light" aria-label={translations.flag_for_review ?? "Flag for review"} className={`min-w-0 px-2 sm:min-w-20 sm:px-4 ${flagPressed ? "text-danger" : "text-foreground"}`} startContent={<FlagIcon />} />
                                     </Tooltip>
                                     {!nextEnabled && <Button variant="solid" color="primary" onPress={handleSubmit} disabled={submitDisabled}>{translations.submit}</Button>}
                                     {nextEnabled && <Button disabled={!nextEnabled} variant="solid" color="primary" onPress={handleNext}>{translations.next}</Button>}

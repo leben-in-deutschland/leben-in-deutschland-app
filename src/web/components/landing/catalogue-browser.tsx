@@ -16,6 +16,7 @@ import { ANSWER_OPTIONS, getQuestionBank, getStateQuestions, isGeneralQuestion, 
 import { questionImageAlt } from "@/utils/question-pictures";
 import { useTranslations } from "@/utils/user-store";
 import { StatePicker } from "./state-picker";
+import { BreakableText } from "@/components/question/breakable-text";
 
 const PAGE_SIZE = 50;
 const SEARCH_DELAY_MS = 250;
@@ -194,8 +195,8 @@ function QuestionCard({ question, t }: { question: Question; t: Translations }) 
                     </span>
                     <span className="rounded-full bg-content2 px-2.5 py-1 text-xs font-medium text-default-600">{t[category] ?? category}</span>
                 </header>
-                <p id={`q-${question.num}-text`} className="question-text mt-2 font-display text-lg font-semibold leading-snug text-foreground">
-                    {question.question}
+                <p id={`q-${question.num}-text`} className="question-text mt-2 break-words font-display text-lg font-semibold leading-snug text-foreground">
+                    <BreakableText text={question.question} />
                 </p>
                 {question.image && question.image !== "-" ? (
                     // eslint-disable-next-line @next/next/no-img-element
