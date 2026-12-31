@@ -11,6 +11,7 @@ import { ANSWER_OPTIONS } from "@/utils/question-bank";
 import { questionImageAlt } from "@/utils/question-pictures";
 import { passMarkOf } from "@/utils/user-defaults";
 import { AnswerOption } from "@/components/question/answer-option";
+import { WorkbookSample } from "@/components/workbook/sample";
 import { AppLink } from "@/components/ui/app-link";
 import { ChoiceChips } from "@/components/ui/choice-chips";
 import { InlineNotice } from "@/components/ui/feedback";
@@ -371,6 +372,7 @@ export function MockResults({ test, entries, mode, timedOut = false, haptics = f
                     </Accordion>
                 )}
             </section>
+            {!test.cancelled && <WorkbookSample />}
         </div>
     );
 }
