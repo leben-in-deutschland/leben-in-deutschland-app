@@ -9908,7 +9908,7 @@
         "b": "Une monnaie à part",
         "c": "Une armée à part",
         "d": "Un gouvernement à part entière",
-        "context": "L’Allemagne est un État fédéral composé de 16 États fédéraux. Chaque État fédéral dispose de certains droits autonomes et de ses propres institutions politiques. Il s’agit principalement du gouvernement de l’État, qui est dirigé par un Premier ministre. La politique étrangère et la défense sont des tâches du gouvernement fédéral. Par conséquent, les Länder n’ont pas leurs propres ministres des Affaires étrangères ou armées. De même, la monnaie en Allemagne est une affaire nationale, tous les Länder utilisant l’euro. Ainsi, « un gouvernement à part entière » est la bonne réponse à la question."
+        "context": "L’Allemagne est un État fédéral composé de 16 États fédéraux. Chaque État fédéral dispose de certains droits autonomes et de ses propres institutions politiques. Il s’agit principalement du gouvernement de l’État, qui est dirigé par un ministre-président. La politique étrangère et la défense sont des tâches du gouvernement fédéral. Par conséquent, les Länder n’ont pas leurs propres ministres des Affaires étrangères ou armées. De même, la monnaie en Allemagne est une affaire nationale, tous les Länder utilisant l’euro. Ainsi, « un gouvernement à part entière » est la bonne réponse à la question."
       },
       "ar": {
         "question": "ماذا تمتلك كل ولاية ألمانية؟",
@@ -12393,7 +12393,7 @@
         "b": "les ministres du gouvernement fédéral",
         "c": "Les représentants gouvernementaux des Länder",
         "d": "Les membres du parti",
-        "context": "Le Bundesrat allemand est un organe constitutionnel important qui existe parallèlement au Bundestag. Il représente les Länder au niveau fédéral et joue un rôle déterminant dans le processus législatif. Ses membres ne sont pas des membres du Parlement, mais des représentants des gouvernements des différents Länder. Ces représentants, qui sont souvent des premiers ministres ou des ministres des gouvernements des États, font entrer les intérêts de leurs États dans la politique fédérale. Le Bundesrat a le droit de lancer, d’amender et même de bloquer les initiatives législatives, ce qui en fait un élément important du système fédéral allemand."
+        "context": "Le Bundesrat allemand est un organe constitutionnel important qui existe parallèlement au Bundestag. Il représente les Länder au niveau fédéral et joue un rôle déterminant dans le processus législatif. Ses membres ne sont pas des membres du Parlement, mais des représentants des gouvernements des différents Länder. Ces représentants, qui sont souvent des ministres-présidents ou des ministres des gouvernements des États, font entrer les intérêts de leurs États dans la politique fédérale. Le Bundesrat a le droit de lancer, d’amender et même de bloquer les initiatives législatives, ce qui en fait un élément important du système fédéral allemand."
       },
       "ar": {
         "question": "من يشكل البوندسرات الألماني؟",
@@ -12819,7 +12819,7 @@
         "b": "serait plus facile s’il intégrait de nouveaux partis au Conseil fédéral.",
         "c": "plus difficile si elle change la majorité au Bundesrat.",
         "d": "Plus facile s’il s’agit d’un État fédéral riche.",
-        "context": "La politique allemande est fortement influencée par la structure fédérale du pays. L’Allemagne se compose de 16 Länder, chacun d’entre eux ayant son propre gouvernement et des possibilités spécifiques d’influencer la politique nationale. Le Bundesrat est un organe important au sein duquel les Länder participent à l’élaboration de la législation au niveau fédéral. La composition du Bundesrat peut changer en cas de changement de gouvernement dans un Länder. Cela peut conduire à des changements dans la politique nationale, surtout si cela change de majorité, ce qui affecte la gouvernance au niveau fédéral."
+        "context": "La politique allemande est fortement influencée par la structure fédérale du pays. L’Allemagne se compose de 16 Länder, chacun d’entre eux ayant son propre gouvernement et des possibilités spécifiques d’influencer la politique nationale. Le Bundesrat est un organe important au sein duquel les Länder participent à l’élaboration de la législation au niveau fédéral. La composition du Bundesrat peut changer en cas de changement de gouvernement dans un Land. Cela peut conduire à des changements dans la politique nationale, surtout si cela change de majorité, ce qui affecte la gouvernance au niveau fédéral."
       },
       "ar": {
         "question": "في ألمانيا، يمكن أن يكون لتغيير الحكومة في ولاية اتحادية تأثير على السياسة الفيدرالية. سوف يحكم ...",
@@ -14949,7 +14949,7 @@
         "b": "le ministre-président d’un État fédéral.",
         "c": "le Bundestag.",
         "d": "le président fédéral.",
-        "context": "En Allemagne, seul le Bundestag est élu au suffrage direct par le peuple. Les membres du Bundestag sont élus au suffrage universel, libre, secret et direct. Le président ou le chancelier fédéral n’est pas élu directement par la population, mais par d’autres mécanismes politiques. Le président fédéral est élu par l’Assemblée fédérale, tandis que le chancelier fédéral est élu par le Bundestag. Le Premier ministre d’un Land n’est pas non plus élu directement par la population, mais par le parlement du Land."
+        "context": "En Allemagne, seul le Bundestag est élu au suffrage direct par le peuple. Les membres du Bundestag sont élus au suffrage universel, libre, secret et direct. Le président ou le chancelier fédéral n’est pas élu directement par la population, mais par d’autres mécanismes politiques. Le président fédéral est élu par l’Assemblée fédérale, tandis que le chancelier fédéral est élu par le Bundestag. Le ministre-président d’un Land n’est pas non plus élu directement par la population, mais par le parlement du Land."
       },
       "ar": {
         "question": "في ألمانيا، ينتخب الشعب ...",
@@ -23256,7 +23256,7 @@
         "b": "Président du Sénat",
         "c": "Ministre-président",
         "d": "Maire",
-        "context": "Berlin est une cité-État en Allemagne, ce qui signifie qu’elle est à la fois une ville et un État fédéral. Contrairement aux villes ordinaires, Berlin a une structure gouvernementale unique. Le chef du gouvernement est à la tête du gouvernement du Land de Berlin et représente la cité-État au niveau politique fédéral. Ce poste est comparable à celui d’un Premier ministre dans d’autres Länder, mais avec des titres spécifiques qui reflètent le caractère urbain et politique de Berlin. Les Berlinois l’élisent par le biais de l’élection de la Chambre des représentants. Par conséquent, la bonne réponse est « a : Maire en charge »."
+        "context": "Berlin est une cité-État en Allemagne, ce qui signifie qu’elle est à la fois une ville et un État fédéral. Contrairement aux villes ordinaires, Berlin a une structure gouvernementale unique. Le chef du gouvernement est à la tête du gouvernement du Land de Berlin et représente la cité-État au niveau politique fédéral. Ce poste est comparable à celui d’un ministre-président dans d’autres Länder, mais avec des titres spécifiques qui reflètent le caractère urbain et politique de Berlin. Les Berlinois l’élisent par le biais de l’élection de la Chambre des représentants. Par conséquent, la bonne réponse est « a : Maire en charge »."
       },
       "ar": {
         "question": "ماذا تسمي رئيس حكومة مدينة برلين؟",
@@ -26806,7 +26806,7 @@
         "b": "Ministre-président",
         "c": "Premier ministre",
         "d": "Premier maire",
-        "context": "Le Mecklembourg-Poméranie-Occidentale est l’un des 16 Länder allemands. En Allemagne, les Länder ont leur propre gouvernement, et le chef du gouvernement d’un Länder est appelé le ministre-président. C’est différent d’un maire qui dirige une ville ou une municipalité et d’un premier ministre qui opère au niveau national. Le titre de « premier maire » est spécifique à certaines régions, dont la ville de Hambourg. Le terme correct pour désigner le chef du gouvernement de Mecklembourg-Poméranie occidentale est donc ministre-président."
+        "context": "Le Mecklembourg-Poméranie-Occidentale est l’un des 16 Länder allemands. En Allemagne, les Länder ont leur propre gouvernement, et le chef du gouvernement d’un Land est appelé le ministre-président. C’est différent d’un maire qui dirige une ville ou une municipalité et d’un premier ministre qui opère au niveau national. Le titre de « premier maire » est spécifique à certaines régions, dont la ville de Hambourg. Le terme correct pour désigner le chef du gouvernement de Mecklembourg-Poméranie occidentale est donc ministre-président."
       },
       "ar": {
         "question": "ماذا يسمى رئيس الحكومة في مكلنبورغ - بوميرانيا الغربية؟",
@@ -29291,7 +29291,7 @@
         "b": "4",
         "c": "5",
         "d": "6",
-        "context": "Le Landtag de la Sarre est le parlement du Land de la Sarre en Allemagne. Il est élu par les citoyens de la Sarre et est responsable de la législation de l’État ainsi que du contrôle du gouvernement du Land. La période électorale, c’est-à-dire la durée de l’élection du parlement régional, détermine la stabilité et la continuité des processus politiques en Sarre. La durée du mandat peut avoir un impact sur la planification politique et la prise de décision dans le pays. Il est important de savoir à quelle fréquence des élections sont organisées pour encourager l’engagement politique et la participation démocratique. La législature dure 5 ans."
+        "context": "Le Landtag de la Sarre est le parlement du Land de la Sarre en Allemagne. Il est élu par les citoyens de la Sarre et est responsable de la législation de l’État ainsi que du contrôle du gouvernement du Land. La période électorale, c’est-à-dire la durée de l’élection du parlement régional, détermine la stabilité et la continuité des processus politiques en Sarre. La durée du mandat peut avoir un impact sur la planification politique et la prise de décision dans le Land. Il est important de savoir à quelle fréquence des élections sont organisées pour encourager l’engagement politique et la participation démocratique. La législature dure 5 ans."
       },
       "ar": {
         "question": "كم سنة سيتم انتخاب برلمان ولاية سارلاند؟",
@@ -31421,7 +31421,7 @@
         "b": "4",
         "c": "5",
         "d": "6",
-        "context": "Le Landtag du Schleswig-Holstein est l’organe législatif de l’État du Schleswig-Holstein, dans le nord de l’Allemagne. Sa tâche principale est d’adopter des lois qui affectent le pays. Les membres du parlement du Land sont élus à intervalles réguliers par les citoyens de l’État. Le mandat, ou période législative, indique la durée pendant laquelle les membres élus du parlement font leur travail au parlement de l’État avant la tenue de nouvelles élections. Cette durée affecte la stabilité politique et le continuum du travail politique dans le pays. La législature dure 5 ans."
+        "context": "Le Landtag du Schleswig-Holstein est l’organe législatif de l’État du Schleswig-Holstein, dans le nord de l’Allemagne. Sa tâche principale est d’adopter des lois qui affectent le Land. Les membres du parlement du Land sont élus à intervalles réguliers par les citoyens de l’État. Le mandat, ou période législative, indique la durée pendant laquelle les membres élus du parlement font leur travail au parlement de l’État avant la tenue de nouvelles élections. Cette durée affecte la stabilité politique et le continuum du travail politique dans le Land. La législature dure 5 ans."
       },
       "ar": {
         "question": "كم سنة سيتم انتخاب برلمان الولاية في شليسفيغ هولشتاين؟",
