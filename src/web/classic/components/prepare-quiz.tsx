@@ -19,6 +19,7 @@ import { remark } from 'remark';
 import html from 'remark-html';
 import { loadQuestionContext } from "@/utils/question-loader";
 import { normalizeCategory } from "@/utils/question-bank";
+import { BreakableText } from "@/components/question/breakable-text";
 
 
 export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, translations }:
@@ -377,7 +378,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                                 {currentQuestion.category && <Chip variant="dot" color="secondary">{normalizeCategory(currentQuestion.category)}</Chip>}
                                 <div className="flex gap-3">
                                     <p className="font-extrabold text-xl">{currentQuestion?.num}. </p>
-                                    <p className="font-bold text-xl">{currentQuestion.question}</p>
+                                    <p className="min-w-0 break-words font-bold text-xl"><BreakableText text={currentQuestion.question} /></p>
                                 </div>
                             </CardHeader>
                             <CardBody>
@@ -412,7 +413,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                                                             >
                                                                 {option.toUpperCase()}
                                                             </Chip>
-                                                            <span className="text-foreground text-sm md:text-base">{currentQuestion[option]}</span>
+                                                            <span className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuestion[option]} /></span>
                                                         </div>
                                                     </CardBody>
                                                 </Card>

@@ -5,6 +5,7 @@ import { Question } from "@/types/question";
 import { MockTestProgress, UserQuestionProgress } from "@/types/user";
 import { Button, Card, CardBody, CardFooter, CardHeader, Chip, Image, Tooltip } from "@heroui/react";
 import { useEffect, useState } from "react";
+import { BreakableText } from "@/components/question/breakable-text";
 
 export const QuizAnswer = ({ translation, mockExam, questions, handleQuizCancel }: { translation: any, mockExam: MockTestProgress, questions: Question[], handleQuizCancel: any }) => {
     const [currentQuestion, setCurrentQuestion] = useState<UserQuestionProgress>(mockExam.questions[0]);
@@ -66,7 +67,7 @@ export const QuizAnswer = ({ translation, mockExam, questions, handleQuizCancel 
                             </div>
                         </div>
                     </div>
-                    <p className="font-bold text-lg md:text-xl text-foreground leading-snug">{currentQuizQuestion.question}</p>
+                    <p className="min-w-0 break-words font-bold text-lg md:text-xl text-foreground leading-snug"><BreakableText text={currentQuizQuestion.question} /></p>
                 </CardHeader>
                 <CardBody className="justify-center pt-2">
                     <div className="grid gap-4">
@@ -96,7 +97,7 @@ export const QuizAnswer = ({ translation, mockExam, questions, handleQuizCancel 
                                                 >
                                                     {option.toUpperCase()}
                                                 </Chip>
-                                                <span className="text-foreground text-sm md:text-base">{currentQuizQuestion[option]}</span>
+                                                <span className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuizQuestion[option]} /></span>
                                             </div>
                                         </CardBody>
                                     </Card>
