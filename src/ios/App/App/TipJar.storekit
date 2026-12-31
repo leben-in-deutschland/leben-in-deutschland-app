@@ -61,6 +61,26 @@
       "productID": "tip_large",
       "referenceName": "Abendessen",
       "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "6E1D0000-0000-4000-8000-000000000014",
+      "localizations": [
+        {
+          "description": "7 Tage üben, 2 Tests, Lerntagebuch und PDF",
+          "displayName": "Deutsch für den Test",
+          "locale": "de_DE"
+        },
+        {
+          "description": "7-day plan, 2 mock tests, journal and PDF",
+          "displayName": "Deutsch für den Test",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "workbook_v1",
+      "referenceName": "Deutsch für den Test",
+      "type": "NonConsumable"
     }
   ],
   "settings": {
