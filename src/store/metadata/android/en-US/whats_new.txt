@@ -1,1 +1,4 @@
-Bug fixes and improvements. Questions or ideas? Use "Feedback" in the settings to reach us.
+• In practice, you can now switch the explanation to your translation language.
+• Many corrections to translations and explanations in Arabic, English, French, Hindi, Russian, Turkish and Ukrainian, and to German explanations.
+• Long German words and the classic practice card now fit phone screens better.
+Questions or ideas? Use "Feedback" in the settings to reach us.
