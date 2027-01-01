@@ -7,6 +7,7 @@ import { Question } from "@/types/question";
 import { User, UserQuestionProgress } from "@/types/user";
 import { Button, Card, CardBody, CardFooter, CardHeader, Chip, Tooltip, Image, Alert } from "@heroui/react";
 import { useEffect, useState } from "react";
+import { buildQuestionsForAction, filterQuestionsForUser, getNextQuestion } from "@/classic/utils/prepare-logic";
 import { createUserStats } from "@/classic/utils/user-mapping";
 import { TranslateIcon } from "@/classic/icons/TranslateIcon";
 import { Translation } from "./modals/translation";
@@ -19,6 +20,7 @@ import { remark } from 'remark';
 import html from 'remark-html';
 import { loadQuestionContext } from "@/utils/question-loader";
 import { normalizeCategory } from "@/utils/question-bank";
+import { BreakableText } from "@/components/question/breakable-text";
 
 
 export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, translations }:
@@ -28,8 +30,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
         prepareQuestion: PrepareQuestionType,
         translations: any
     }) {
-    const isNumeric = (val: string): boolean => !isNaN(Number(val));
-    const [questions, setPrepareQuestions] = useState<Question[]>(originalQuestions.filter(x => x?.num.startsWith(user.state.stateCode) || isNumeric(x?.num)));
+    const [questions, setPrepareQuestions] = useState<Question[]>([]);
     const [currentQuestion, setCurrentQuestion] = useState<Question>();
     const [isPreviousEnabled, setPreviousEnable] = useState<boolean>(false);
     const [optionSelected, setOptionSelected] = useState<string | null>(null);
@@ -43,105 +44,24 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
     const [contextHtml, setContextHtml] = useState<string | null>(null);
     const router = useRouter();
     useEffect(() => {
-        if (currentAction === PrepareQuestionActions.Prepare) {
-            let tempQuestion: Question[] = [];
-            for (let i = 0; i < questions.length; i++) {
-                if (user.questionProgress.findIndex(x => x?.num === questions[i]?.num) > -1) {
-                    continue;
-                }
-                tempQuestion.push(questions[i]);
-            }
-            setCurrentQuestion(tempQuestion[0]);
-            setPrepareQuestions(tempQuestion);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.State) {
-            let stateQuestion: Question[] = [];
-            let current: Question[] = questions.filter(x => x?.num.startsWith(user.state.stateCode));
-
-            //Incorrect
-            let incorrectStatesQuestion = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && !x.answeredCorrectly);
-            for (let i = 0; i < incorrectStatesQuestion.length; i++) {
-                let incorrectQ = current.findIndex(x => x?.num === incorrectStatesQuestion[i]?.num);
-                if (incorrectQ > -1) {
-                    stateQuestion.push(current[incorrectQ]);
-                    current.splice(incorrectQ, 1);
-                }
-            }
-            //Skipped
-            let skippedStateQuestion = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && x.skipped);
-            let otherSkipped = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && x.answeredCorrectly === null && !x.flagged);
-            skippedStateQuestion = [...skippedStateQuestion, ...otherSkipped];
-            for (let i = 0; i < skippedStateQuestion.length; i++) {
-                let skippedQ = current.findIndex(x => x?.num === skippedStateQuestion[i]?.num);
-                if (skippedQ > -1) {
-                    stateQuestion.push(current[skippedQ]);
-                    current.splice(skippedQ, 1);
-                }
-            }
-            //Flagged
-            let flaggedStateQuestion = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && x.flagged);
-            for (let i = 0; i < flaggedStateQuestion.length; i++) {
-                let flaggedQ = current.findIndex(x => x?.num === flaggedStateQuestion[i]?.num);
-                if (flaggedQ > -1) {
-                    stateQuestion.push(current[flaggedQ]);
-                    current.splice(flaggedQ, 1);
-                }
-            }
-            stateQuestion.push(...current);
-
-            setPrepareQuestions(stateQuestion);
-            setCurrentQuestion(stateQuestion[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Skipped) {
-            let tempSkipped: Question[] = [];
-            let otherSkipped = user.questionProgress.filter(x => x.answeredCorrectly === null && !x.flagged);
-            let skipped = user.questionProgress.filter(x => x.skipped);
-            skipped = [...otherSkipped, ...skipped];
-            for (let i = 0; i < skipped.length; i++) {
-                let indexSkipped = questions.findIndex(x => x?.num === skipped[i]?.num);
-                if (indexSkipped > -1) {
-                    tempSkipped.push(questions[indexSkipped]);
-                }
-            }
-            setPrepareQuestions(tempSkipped);
-            setCurrentQuestion(tempSkipped[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Flagged) {
-            let tempFlagged: Question[] = [];
-            let skipped = user.questionProgress.filter(x => x.flagged);
-            for (let i = 0; i < skipped.length; i++) {
-                let indexSkipped = questions.findIndex(x => x?.num === skipped[i]?.num);
-                if (indexSkipped > -1) {
-                    tempFlagged.push(questions[indexSkipped]);
-                }
-            }
-            setPrepareQuestions(tempFlagged);
-            setCurrentQuestion(tempFlagged[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Correct) {
-            let tempCorrect: Question[] = [];
-            let skipped = user.questionProgress.filter(x => x.answeredCorrectly);
-            for (let i = 0; i < skipped.length; i++) {
-                let indexSkipped = questions.findIndex(x => x?.num === skipped[i]?.num);
-                if (indexSkipped > -1) {
-                    tempCorrect.push(questions[indexSkipped]);
-                }
-            }
-            setPrepareQuestions(tempCorrect);
-            setCurrentQuestion(tempCorrect[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Incorrect) {
-            let tempIncorrect: Question[] = [];
-            let incorrect = user.questionProgress.filter(x => x.answeredCorrectly !== null && !x.answeredCorrectly);
-            for (let i = 0; i < incorrect.length; i++) {
-                let indexIncorrect = questions.findIndex(x => x?.num === incorrect[i]?.num);
-                if (indexIncorrect > -1) {
-                    tempIncorrect.push(questions[indexIncorrect]);
-                }
-            }
-            setPrepareQuestions(tempIncorrect);
-            setCurrentQuestion(tempIncorrect[0]);
-        }
+        // Always start from every question of the state: the list on screen
+        // belongs to the previous state or mode.
+        const list = buildQuestionsForAction(
+            prepareQuestion.action,
+            filterQuestionsForUser(originalQuestions, user.state.stateCode),
+            user.questionProgress,
+            user.state.stateCode
+        );
+        setPrepareQuestions(list);
+        setCurrentQuestion(list[0]);
+        setPreviousEnable(false);
+        setOptionSelected(null);
+        setShowSolution(false);
+        setNextEnabled(false);
+        setSubmitDisabled(true);
+        setBlockAnsweChange(false);
+        setFlagPressed(false);
+        setDisableSkip(false);
         setCurrentAction(prepareQuestion.action);
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [prepareQuestion.action, user.state.stateCode]);
@@ -165,7 +85,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
             }
         }
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [currentAction, currentQuestion]);
+    }, [currentAction, currentQuestion, questions]);
 
     useEffect(() => {
         if (showSolution && currentQuestion) {
@@ -191,20 +111,9 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
         }
     };
 
-    const nextQuestion = () => {
-        let indexCurrentQuestion = questions.findIndex((e) => e?.num === currentQuestion?.num);
-        if (indexCurrentQuestion >= 0) {
-            if (indexCurrentQuestion != questions.length - 1) {
-                let nextIndex = indexCurrentQuestion + 1;
-                return questions[nextIndex];
-            }
-        }
-        return null;
-    };
-
     const handleSkip = () => {
         if (!disableSkip) {
-            let newQuestion = nextQuestion();
+            const newQuestion = getNextQuestion(questions, currentQuestion!);
             if (newQuestion !== null) {
                 let quesIndex = user.questionProgress.findIndex(x => x?.num === currentQuestion?.num);
                 if (quesIndex > -1) {
@@ -319,7 +228,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
             setSubmitDisabled(false);
             setFlagPressed(false);
             setDisableSkip(false);
-            let newQuestion = nextQuestion();
+            const newQuestion = getNextQuestion(questions, currentQuestion!);
             if (newQuestion !== null) {
                 setCurrentQuestion(newQuestion);
                 setPreviousEnable(true);
@@ -370,14 +279,14 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                     > {translations.skip}</Button>
                 </div>
 
-                <div className="flex gap-6">
+                <div className="flex max-w-full gap-6">
                     {currentQuestion ?
-                        <Card>
+                        <Card className="min-w-0">
                             <CardHeader className="flex flex-col">
                                 {currentQuestion.category && <Chip variant="dot" color="secondary">{normalizeCategory(currentQuestion.category)}</Chip>}
                                 <div className="flex gap-3">
                                     <p className="font-extrabold text-xl">{currentQuestion?.num}. </p>
-                                    <p className="font-bold text-xl">{currentQuestion.question}</p>
+                                    <p lang="de" className="min-w-0 break-words font-bold text-xl"><BreakableText text={currentQuestion.question} /></p>
                                 </div>
                             </CardHeader>
                             <CardBody>
@@ -412,7 +321,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                                                             >
                                                                 {option.toUpperCase()}
                                                             </Chip>
-                                                            <span className="text-foreground text-sm md:text-base">{currentQuestion[option]}</span>
+                                                            <span lang="de" className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuestion[option]} /></span>
                                                         </div>
                                                     </CardBody>
                                                 </Card>
@@ -451,17 +360,17 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
                                     <Button
                                         onPress={openTranslate}
                                         aria-label={translations.translate ?? "Translate"}
-                                        className="text-foreground" color="primary" variant="light" startContent={<TranslateIcon size={44} />}></Button>
+                                        className="min-w-0 px-2 text-foreground sm:min-w-20 sm:px-4" color="primary" variant="light" startContent={<TranslateIcon size={44} />}></Button>
                                 </Tooltip>
                                 <Tooltip content={translations.more_info_ai ?? "More Information - AI Generated"}>
                                     <Button
                                         onPress={openQuestionContext}
                                         aria-label={translations.more_info_ai ?? "More Information - AI Generated"}
-                                        className="text-foreground" color="primary" variant="light" startContent={<AssistantIcon size={44} />}></Button>
+                                        className="min-w-0 px-2 text-foreground sm:min-w-20 sm:px-4" color="primary" variant="light" startContent={<AssistantIcon size={44} />}></Button>
                                 </Tooltip>
                                 <div className="flex justify-end gap-1 md:gap-4">
                                     <Tooltip content={translations.flag_for_review ?? "Flag for review"}>
-                                        <Button onPress={handleFlag} disableRipple variant="light" aria-label={translations.flag_for_review ?? "Flag for review"} className={`${flagPressed ? "text-danger" : "text-foreground"}`} startContent={<FlagIcon />} />
+                                        <Button onPress={handleFlag} disableRipple variant="light" aria-label={translations.flag_for_review ?? "Flag for review"} className={`min-w-0 px-2 sm:min-w-20 sm:px-4 ${flagPressed ? "text-danger" : "text-foreground"}`} startContent={<FlagIcon />} />
                                     </Tooltip>
                                     {!nextEnabled && <Button variant="solid" color="primary" onPress={handleSubmit} disabled={submitDisabled}>{translations.submit}</Button>}
                                     {nextEnabled && <Button disabled={!nextEnabled} variant="solid" color="primary" onPress={handleNext}>{translations.next}</Button>}
