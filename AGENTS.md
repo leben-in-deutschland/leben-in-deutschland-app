@@ -12,6 +12,7 @@ src/android/    Native Android project generated and maintained with Capacitor
 src/ios/        Native iOS project (Xcode, CocoaPods) generated and maintained with Capacitor
 src/store/      Play Console and App Store Connect configuration and the scripts that publish it
 src/catalogue/  Official BAMF question-catalogue pipeline
+src/shop/       Delivery service for the optional paid workbook (the web app's `/workbook`), off by default and not deployed; `README.md` has its contract, launch blockers and tests (`node --test src/shop/*.test.mjs`, from the repository root)
 src/termine/    Exam-date pipeline: reads the exam centres' own course pages and publishes them (registry, adapters, sync, publish)
 scripts/        The repository's own checks (`check.sh`, `verify.sh`) and the BAMF data sync (`bamf-data-sync.mjs`, `lib/xlsx.mjs`)
 .hive/automations/  Standing work the Hive daemon runs from main: one YAML file per automation plus its watch script (`<name>.yaml` + `<name>.sh`)

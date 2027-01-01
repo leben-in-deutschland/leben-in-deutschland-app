@@ -18,6 +18,7 @@
 		90FCD55204BCBD0C104C38BF /* AppSystemBarsPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13AAD4F0494EB91821AAD46 /* AppSystemBarsPlugin.swift */; };
 		A084ECDBA7D38E1E42DFC39D /* Pods_App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */; };
 		D7C805B5F3F3377659BA5A30 /* TipJarPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7852CBE3E39B40FFEF4B2DA4 /* TipJarPlugin.swift */; };
+		DA39B633E0FA468596D2D59D /* WorkbookStorePlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A7494CC086B404A93A60343 /* WorkbookStorePlugin.swift */; };
 		F34B89D96358B4A0E49EF1D6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 85DA0F786315C293AE12C9C3 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
@@ -35,6 +36,7 @@
 		7852CBE3E39B40FFEF4B2DA4 /* TipJarPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TipJarPlugin.swift; sourceTree = "<group>"; };
 		85DA0F786315C293AE12C9C3 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		937507F23A45AE3C933FDB5B /* TipJar.storekit */ = {isa = PBXFileReference; includeInIndex = 1; path = TipJar.storekit; sourceTree = "<group>"; };
+		9A7494CC086B404A93A60343 /* WorkbookStorePlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WorkbookStorePlugin.swift; sourceTree = "<group>"; };
 		AF277DCFFFF123FFC6DF26C7 /* Pods_App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AF51FD2D460BCFE21FA515B2 /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.release.xcconfig"; path = "Pods/Target Support Files/Pods-App/Pods-App.release.xcconfig"; sourceTree = "<group>"; };
 		E13AAD4F0494EB91821AAD46 /* AppSystemBarsPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppSystemBarsPlugin.swift; sourceTree = "<group>"; };
@@ -90,6 +92,7 @@
 				504EC3071FED79650016851F /* AppDelegate.swift */,
 				3DBAB5F8AF992C2EE0335229 /* AppViewController.swift */,
 				7852CBE3E39B40FFEF4B2DA4 /* TipJarPlugin.swift */,
+				9A7494CC086B404A93A60343 /* WorkbookStorePlugin.swift */,
 				504EC30E1FED79650016851F /* Assets.xcassets */,
 				85DA0F786315C293AE12C9C3 /* PrivacyInfo.xcprivacy */,
 				2FAD9762203C412B000D30F8 /* config.xml */,
@@ -225,6 +228,7 @@
 				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
 				36FDCDE2DC246EE2CA1F9E17 /* AppViewController.swift in Sources */,
 				D7C805B5F3F3377659BA5A30 /* TipJarPlugin.swift in Sources */,
+				DA39B633E0FA468596D2D59D /* WorkbookStorePlugin.swift in Sources */,
 				90FCD55204BCBD0C104C38BF /* AppSystemBarsPlugin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
