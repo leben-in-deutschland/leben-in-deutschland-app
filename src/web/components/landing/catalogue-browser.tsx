@@ -195,7 +195,7 @@ function QuestionCard({ question, t }: { question: Question; t: Translations }) 
                     </span>
                     <span className="rounded-full bg-content2 px-2.5 py-1 text-xs font-medium text-default-600">{t[category] ?? category}</span>
                 </header>
-                <p id={`q-${question.num}-text`} className="question-text mt-2 break-words font-display text-lg font-semibold leading-snug text-foreground">
+                <p id={`q-${question.num}-text`} lang="de" className="question-text mt-2 break-words font-display text-lg font-semibold leading-snug text-foreground">
                     <BreakableText text={question.question} />
                 </p>
                 {question.image && question.image !== "-" ? (
