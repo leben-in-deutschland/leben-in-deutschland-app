@@ -82,16 +82,6 @@ export function setUiMode(mode: UiMode): boolean {
     return saved;
 }
 
-/** Forgets the choice (used when the record is deleted, so a new learner starts modern). */
-export function clearUiMode(): void {
-    try {
-        window.localStorage.removeItem(UI_MODE_KEY);
-    } catch {
-        /* nothing stored */
-    }
-    window.dispatchEvent(new Event(CHANGE_EVENT));
-}
-
 function subscribe(onChange: () => void): () => void {
     window.addEventListener(CHANGE_EVENT, onChange);
     window.addEventListener("user", onChange);

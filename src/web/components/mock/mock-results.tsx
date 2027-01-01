@@ -11,6 +11,7 @@ import { ANSWER_OPTIONS } from "@/utils/question-bank";
 import { questionImageAlt } from "@/utils/question-pictures";
 import { passMarkOf } from "@/utils/user-defaults";
 import { AnswerOption } from "@/components/question/answer-option";
+import { WorkbookSample } from "@/components/workbook/sample";
 import { AppLink } from "@/components/ui/app-link";
 import { ChoiceChips } from "@/components/ui/choice-chips";
 import { InlineNotice } from "@/components/ui/feedback";
@@ -28,6 +29,7 @@ import {
 } from "@/components/ui/icons";
 import { ProgressBar, ProgressRing } from "@/components/ui/progress";
 import { PageHeader, SectionHeading, Surface } from "@/components/ui/surface";
+import { BreakableText } from "@/components/question/breakable-text";
 import {
     answerStates,
     durationOf,
@@ -347,9 +349,9 @@ export function MockResults({ test, entries, mode, timedOut = false, haptics = f
                                     aria-label={`${t.question_number_label} ${entry.num}`}
                                     startContent={<EntryIcon entry={entry} />}
                                     title={
-                                        <span lang="de" className="block">
+                                        <span lang="de" className="block break-words">
                                             <span className="mr-1.5 text-xs font-semibold tabular text-default-400">{entry.num}</span>
-                                            {question ? question.question : t.exam_question_missing}
+                                            {question ? <BreakableText text={question.question} /> : t.exam_question_missing}
                                         </span>
                                     }
                                     subtitle={
@@ -371,6 +373,7 @@ export function MockResults({ test, entries, mode, timedOut = false, haptics = f
                     </Accordion>
                 )}
             </section>
+            {!test.cancelled && <WorkbookSample />}
         </div>
     );
 }

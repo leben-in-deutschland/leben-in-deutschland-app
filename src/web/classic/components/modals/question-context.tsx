@@ -1,21 +1,22 @@
 import { useCallback, useEffect, useState } from "react";
 import { Question } from "@/types/question";
-import { Alert, Button, Modal, ModalBody, ModalContent, ModalFooter, ModalHeader, Select, SelectItem, Image } from "@heroui/react";
+import { Alert, Button, Modal, ModalBody, ModalContent, ModalFooter, ModalHeader, Select, SelectItem } from "@heroui/react";
 import { SoundOffIcon } from "@/classic/icons/SoundOffIcon";
 import { SoundIcon } from "@/classic/icons/SoundIcon";
 import { remark } from 'remark';
 import html from 'remark-html';
+import { TRANSLATION_LANGUAGES } from "@/components/practice/session-logic";
 import { loadQuestionContext } from "@/utils/question-loader";
 
 const targetLanguages = [
-    { langCode: 'de', displayName: 'Deutsch', isoLangCode: 'de-DE', img: "https://www.geonames.org/flags/x/de.gif" },
-    { langCode: 'en', displayName: 'English', isoLangCode: 'en-US', img: "https://www.geonames.org/flags/x/gb.gif" },
-    { langCode: 'tr', displayName: 'Türkçe', isoLangCode: 'tr-TR', img: "https://www.geonames.org/flags/x/tr.gif" },
-    { langCode: 'ru', displayName: 'Русский', isoLangCode: 'ru-RU', img: "https://www.geonames.org/flags/x/ru.gif" },
-    { langCode: 'fr', displayName: 'Français', isoLangCode: 'fr-FR', img: "https://www.geonames.org/flags/x/fr.gif" },
-    { langCode: 'ar', displayName: 'العربية', isoLangCode: 'ar-AE', img: "https://www.flagsarenotlanguages.com/flags/arab_league.png" },
-    { langCode: 'uk', displayName: 'Українська', isoLangCode: 'uk-UA', img: "https://www.geonames.org/flags/x/ua.gif", },
-    { langCode: 'hi', displayName: 'हिन्दी', isoLangCode: 'hi-IN', img: "https://www.geonames.org/flags/x/in.gif" }
+    { langCode: 'de', displayName: 'Deutsch', isoLangCode: 'de-DE' },
+    { langCode: 'en', displayName: 'English', isoLangCode: 'en-US' },
+    { langCode: 'tr', displayName: 'Türkçe', isoLangCode: 'tr-TR' },
+    { langCode: 'ru', displayName: 'Русский', isoLangCode: 'ru-RU' },
+    { langCode: 'fr', displayName: 'Français', isoLangCode: 'fr-FR' },
+    { langCode: 'ar', displayName: 'العربية', isoLangCode: 'ar-AE' },
+    { langCode: 'uk', displayName: 'Українська', isoLangCode: 'uk-UA' },
+    { langCode: 'hi', displayName: 'हिन्दी', isoLangCode: 'hi-IN' }
 ];
 
 export const QuestionContext = ({
@@ -42,6 +43,7 @@ export const QuestionContext = ({
     }, [isCapacitorNative, TextToSpeech]);
 
     useEffect(() => {
+        let cancelled = false;
         (async () => {
             await stopSpeak();
             const rawContext = await loadQuestionContext(question.num, currentLanguage);
@@ -50,11 +52,17 @@ export const QuestionContext = ({
                     .use(html)
                     .process(rawContext);
                 const contentHtml = processedContent.toString();
-                setCurrentQuestionContext(contentHtml);
-            } else {
+                // A slower answer for a language picked earlier must not replace the current one.
+                if (!cancelled) {
+                    setCurrentQuestionContext(contentHtml);
+                }
+            } else if (!cancelled) {
                 setCurrentQuestionContext(null);
             }
         })();
+        return () => {
+            cancelled = true;
+        };
     }, [currentLanguage, question.num, stopSpeak]);
 
     useEffect(() => {
@@ -102,6 +110,7 @@ export const QuestionContext = ({
         });
     };
 
+    const rtl = TRANSLATION_LANGUAGES.find((entry) => entry.code === currentLanguage)?.rtl ?? false;
     return (
         <Modal
             isOpen={isModelOpen}
@@ -119,7 +128,7 @@ export const QuestionContext = ({
                         className="w-1/2"
                         onChange={(e) => setCurrentLanguage(e.target.value)}
                     >
-                        {(lang) => <SelectItem startContent={<Image src={lang.img} width={20} alt={lang.displayName} />} key={lang.langCode} className="text-foreground">{lang.displayName}</SelectItem>}
+                        {(lang) => <SelectItem key={lang.langCode} textValue={lang.displayName} className="text-foreground"><span lang={lang.langCode}>{lang.displayName}</span></SelectItem>}
                     </Select>
                     {doesSupportLanguage && isCapacitorNative && TextToSpeech && (
                         isSpeaking ?
@@ -129,7 +138,7 @@ export const QuestionContext = ({
                     )}
                 </ModalHeader>
                 <ModalBody>
-                    <div className="text-foreground" dangerouslySetInnerHTML={{ __html: currentQuestionContext ?? "" }} />
+                    <div lang={currentLanguage} dir={rtl ? "rtl" : "ltr"} className="text-foreground" dangerouslySetInnerHTML={{ __html: currentQuestionContext ?? "" }} />
                 </ModalBody>
                 <ModalFooter>
                     <Alert

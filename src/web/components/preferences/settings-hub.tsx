@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { IconBadge } from "@/components/ui/icon-badge";
 import { ListRow } from "@/components/ui/list-row";
+import { enabled as workbookEnabled } from "@/services/workbook";
 import { PageHeader, SectionHeading, Surface } from "@/components/ui/surface";
 import { useAppLanguage, useIsNative, useTranslations, useUser } from "@/utils/user-store";
 import { isSettingsSectionId, SETTINGS_GROUPS, SETTINGS_SECTIONS, type SettingsSectionId } from "./settings-sections";
@@ -74,6 +75,14 @@ export function SettingsHub() {
                                         description={entry.summary(ctx)}
                                     />
                                 ))}
+                                {group.id === "learning" && workbookEnabled() && (
+                                    <ListRow
+                                        href="/workbook"
+                                        leading={<IconBadge icon="book-open" accent="primary" />}
+                                        title={language === "en" ? "Workbook" : "Arbeitsheft"}
+                                        description={language === "en" ? "Open or restore purchase" : "Öffnen oder Kauf wiederherstellen"}
+                                    />
+                                )}
                             </Surface>
                         </section>
                     );
