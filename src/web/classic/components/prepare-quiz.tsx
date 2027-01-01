@@ -7,6 +7,7 @@ import { Question } from "@/types/question";
 import { User, UserQuestionProgress } from "@/types/user";
 import { Button, Card, CardBody, CardFooter, CardHeader, Chip, Tooltip, Image, Alert } from "@heroui/react";
 import { useEffect, useState } from "react";
+import { buildQuestionsForAction, filterQuestionsForUser, getNextQuestion } from "@/classic/utils/prepare-logic";
 import { createUserStats } from "@/classic/utils/user-mapping";
 import { TranslateIcon } from "@/classic/icons/TranslateIcon";
 import { Translation } from "./modals/translation";
@@ -29,8 +30,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
         prepareQuestion: PrepareQuestionType,
         translations: any
     }) {
-    const isNumeric = (val: string): boolean => !isNaN(Number(val));
-    const [questions, setPrepareQuestions] = useState<Question[]>(originalQuestions.filter(x => x?.num.startsWith(user.state.stateCode) || isNumeric(x?.num)));
+    const [questions, setPrepareQuestions] = useState<Question[]>([]);
     const [currentQuestion, setCurrentQuestion] = useState<Question>();
     const [isPreviousEnabled, setPreviousEnable] = useState<boolean>(false);
     const [optionSelected, setOptionSelected] = useState<string | null>(null);
@@ -44,105 +44,24 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
     const [contextHtml, setContextHtml] = useState<string | null>(null);
     const router = useRouter();
     useEffect(() => {
-        if (currentAction === PrepareQuestionActions.Prepare) {
-            let tempQuestion: Question[] = [];
-            for (let i = 0; i < questions.length; i++) {
-                if (user.questionProgress.findIndex(x => x?.num === questions[i]?.num) > -1) {
-                    continue;
-                }
-                tempQuestion.push(questions[i]);
-            }
-            setCurrentQuestion(tempQuestion[0]);
-            setPrepareQuestions(tempQuestion);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.State) {
-            let stateQuestion: Question[] = [];
-            let current: Question[] = questions.filter(x => x?.num.startsWith(user.state.stateCode));
-
-            //Incorrect
-            let incorrectStatesQuestion = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && !x.answeredCorrectly);
-            for (let i = 0; i < incorrectStatesQuestion.length; i++) {
-                let incorrectQ = current.findIndex(x => x?.num === incorrectStatesQuestion[i]?.num);
-                if (incorrectQ > -1) {
-                    stateQuestion.push(current[incorrectQ]);
-                    current.splice(incorrectQ, 1);
-                }
-            }
-            //Skipped
-            let skippedStateQuestion = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && x.skipped);
-            let otherSkipped = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && x.answeredCorrectly === null && !x.flagged);
-            skippedStateQuestion = [...skippedStateQuestion, ...otherSkipped];
-            for (let i = 0; i < skippedStateQuestion.length; i++) {
-                let skippedQ = current.findIndex(x => x?.num === skippedStateQuestion[i]?.num);
-                if (skippedQ > -1) {
-                    stateQuestion.push(current[skippedQ]);
-                    current.splice(skippedQ, 1);
-                }
-            }
-            //Flagged
-            let flaggedStateQuestion = user.questionProgress.filter(x => x?.num.startsWith(user.state.stateCode) && x.flagged);
-            for (let i = 0; i < flaggedStateQuestion.length; i++) {
-                let flaggedQ = current.findIndex(x => x?.num === flaggedStateQuestion[i]?.num);
-                if (flaggedQ > -1) {
-                    stateQuestion.push(current[flaggedQ]);
-                    current.splice(flaggedQ, 1);
-                }
-            }
-            stateQuestion.push(...current);
-
-            setPrepareQuestions(stateQuestion);
-            setCurrentQuestion(stateQuestion[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Skipped) {
-            let tempSkipped: Question[] = [];
-            let otherSkipped = user.questionProgress.filter(x => x.answeredCorrectly === null && !x.flagged);
-            let skipped = user.questionProgress.filter(x => x.skipped);
-            skipped = [...otherSkipped, ...skipped];
-            for (let i = 0; i < skipped.length; i++) {
-                let indexSkipped = questions.findIndex(x => x?.num === skipped[i]?.num);
-                if (indexSkipped > -1) {
-                    tempSkipped.push(questions[indexSkipped]);
-                }
-            }
-            setPrepareQuestions(tempSkipped);
-            setCurrentQuestion(tempSkipped[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Flagged) {
-            let tempFlagged: Question[] = [];
-            let skipped = user.questionProgress.filter(x => x.flagged);
-            for (let i = 0; i < skipped.length; i++) {
-                let indexSkipped = questions.findIndex(x => x?.num === skipped[i]?.num);
-                if (indexSkipped > -1) {
-                    tempFlagged.push(questions[indexSkipped]);
-                }
-            }
-            setPrepareQuestions(tempFlagged);
-            setCurrentQuestion(tempFlagged[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Correct) {
-            let tempCorrect: Question[] = [];
-            let skipped = user.questionProgress.filter(x => x.answeredCorrectly);
-            for (let i = 0; i < skipped.length; i++) {
-                let indexSkipped = questions.findIndex(x => x?.num === skipped[i]?.num);
-                if (indexSkipped > -1) {
-                    tempCorrect.push(questions[indexSkipped]);
-                }
-            }
-            setPrepareQuestions(tempCorrect);
-            setCurrentQuestion(tempCorrect[0]);
-        }
-        if (prepareQuestion.action === PrepareQuestionActions.Incorrect) {
-            let tempIncorrect: Question[] = [];
-            let incorrect = user.questionProgress.filter(x => x.answeredCorrectly !== null && !x.answeredCorrectly);
-            for (let i = 0; i < incorrect.length; i++) {
-                let indexIncorrect = questions.findIndex(x => x?.num === incorrect[i]?.num);
-                if (indexIncorrect > -1) {
-                    tempIncorrect.push(questions[indexIncorrect]);
-                }
-            }
-            setPrepareQuestions(tempIncorrect);
-            setCurrentQuestion(tempIncorrect[0]);
-        }
+        // Always start from every question of the state: the list on screen
+        // belongs to the previous state or mode.
+        const list = buildQuestionsForAction(
+            prepareQuestion.action,
+            filterQuestionsForUser(originalQuestions, user.state.stateCode),
+            user.questionProgress,
+            user.state.stateCode
+        );
+        setPrepareQuestions(list);
+        setCurrentQuestion(list[0]);
+        setPreviousEnable(false);
+        setOptionSelected(null);
+        setShowSolution(false);
+        setNextEnabled(false);
+        setSubmitDisabled(true);
+        setBlockAnsweChange(false);
+        setFlagPressed(false);
+        setDisableSkip(false);
         setCurrentAction(prepareQuestion.action);
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [prepareQuestion.action, user.state.stateCode]);
@@ -166,7 +85,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
             }
         }
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [currentAction, currentQuestion]);
+    }, [currentAction, currentQuestion, questions]);
 
     useEffect(() => {
         if (showSolution && currentQuestion) {
@@ -192,20 +111,9 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
         }
     };
 
-    const nextQuestion = () => {
-        let indexCurrentQuestion = questions.findIndex((e) => e?.num === currentQuestion?.num);
-        if (indexCurrentQuestion >= 0) {
-            if (indexCurrentQuestion != questions.length - 1) {
-                let nextIndex = indexCurrentQuestion + 1;
-                return questions[nextIndex];
-            }
-        }
-        return null;
-    };
-
     const handleSkip = () => {
         if (!disableSkip) {
-            let newQuestion = nextQuestion();
+            const newQuestion = getNextQuestion(questions, currentQuestion!);
             if (newQuestion !== null) {
                 let quesIndex = user.questionProgress.findIndex(x => x?.num === currentQuestion?.num);
                 if (quesIndex > -1) {
@@ -320,7 +228,7 @@ export default function PrepareQuiz({ originalQuestions, user, prepareQuestion, 
             setSubmitDisabled(false);
             setFlagPressed(false);
             setDisableSkip(false);
-            let newQuestion = nextQuestion();
+            const newQuestion = getNextQuestion(questions, currentQuestion!);
             if (newQuestion !== null) {
                 setCurrentQuestion(newQuestion);
                 setPreviousEnable(true);
