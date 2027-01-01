@@ -145,11 +145,6 @@ export function registryByState(registry: RegistryCentre[], states: { code: stri
         .filter((state) => state.centres > 0);
 }
 
-/** State codes that have at least one centre in the file. */
-export function statesWithCentres(data: TermineData | null): Set<string> {
-    return new Set((data?.centres ?? []).map((centre) => centre.state));
-}
-
 /** True when the centre's dates are not confirmed: the last read failed or is older than a day and a half. */
 export function isUnconfirmed(centre: TerminCentre, now: Date): boolean {
     if (!centre.ok || !centre.checkedAt) {

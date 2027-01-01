@@ -3,6 +3,7 @@
 import clsx from "clsx";
 import type { ReactNode } from "react";
 import { CheckIcon, XIcon } from "@/components/ui/icons";
+import { BreakableText } from "./breakable-text";
 
 /**
  * How one answer looks:
@@ -108,7 +109,7 @@ export function AnswerOption({ letter, children, state = "idle", marker = "lette
                     {letter}
                 </span>
             )}
-            <span className="answer-text min-w-0 flex-1 pt-1 text-foreground">{children}</span>
+            <span lang="de" className="answer-text min-w-0 flex-1 break-words pt-1 text-foreground">{typeof children === "string" ? <BreakableText text={children} /> : children}</span>
             {state === "correct" || state === "reveal" ? (
                 <span
                     className="mt-1 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-success text-success-foreground motion-safe:animate-pop-in"
