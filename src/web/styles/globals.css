@@ -267,6 +267,7 @@
 
 .rich-text {
   line-height: 1.6;
+  overflow-wrap: break-word;
 }
 
 .rich-text > * + * {

@@ -20,8 +20,7 @@ export function checkIfQuestionAlreadyPresentInArray(
 
 /**
  * Generate 33 random quiz questions: 30 general + 3 state-specific.
- * Pure logic extracted from quiz.tsx — deterministic when given a
- * custom randomFn for testing.
+ * Deterministic when given a custom randomFn for testing.
  */
 export function generateRandomQuizQuestions(
   user: User,

@@ -9,7 +9,7 @@ import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { User } from "@/types/user";
 import { createNewUser, normalizeUser } from "@/utils/user-defaults";
-import { clearUiMode, MODERN_STATE, readUiMode, readUiModeChoice, resolveUiMode, setUiMode, UI_MODE_KEY, useUiMode } from "@/utils/ui-mode";
+import { MODERN_STATE, readUiMode, readUiModeChoice, resolveUiMode, setUiMode, UI_MODE_KEY, useUiMode } from "@/utils/ui-mode";
 import { writeUser } from "@/utils/user-store";
 import DEVICE_RECORD from "./fixtures/legacy-user-2.0-device.json";
 
@@ -91,20 +91,6 @@ describe("storage helpers", () => {
         }
     });
 
-    it("forgets the choice and announces that too", () => {
-        setUiMode("classic");
-        const onChange = vi.fn();
-        window.addEventListener("ui-mode", onChange);
-        try {
-            clearUiMode();
-            expect(window.localStorage.getItem(UI_MODE_KEY)).toBeNull();
-            expect(readUiModeChoice()).toBeNull();
-            expect(onChange).toHaveBeenCalledTimes(1);
-        } finally {
-            window.removeEventListener("ui-mode", onChange);
-        }
-    });
-
     it("ignores garbage under the key", () => {
         window.localStorage.setItem(UI_MODE_KEY, "fancy");
         expect(readUiModeChoice()).toBeNull();
@@ -135,7 +121,6 @@ describe("storage helpers", () => {
         try {
             expect(setUiMode("classic")).toBe(false);
             expect(onChange).toHaveBeenCalledTimes(1);
-            expect(() => clearUiMode()).not.toThrow();
         } finally {
             window.removeEventListener("ui-mode", onChange);
         }
@@ -201,7 +186,8 @@ describe("useUiMode", () => {
         expect(probeText()).toBe("classic:false");
 
         act(() => {
-            clearUiMode();
+            window.localStorage.removeItem(UI_MODE_KEY);
+            window.dispatchEvent(new StorageEvent("storage"));
         });
         expect(probeText()).toBe("classic:true");
 

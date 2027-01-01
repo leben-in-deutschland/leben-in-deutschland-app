@@ -1,20 +1,15 @@
 package org.lebenindeutschland.app;
 
-import android.app.Activity;
 import android.util.Log;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import com.android.billingclient.api.BillingClient;
 import com.android.billingclient.api.BillingClient.BillingResponseCode;
 import com.android.billingclient.api.BillingClient.ProductType;
-import com.android.billingclient.api.BillingClientStateListener;
-import com.android.billingclient.api.BillingFlowParams;
 import com.android.billingclient.api.BillingResult;
 import com.android.billingclient.api.ConsumeParams;
-import com.android.billingclient.api.PendingPurchasesParams;
 import com.android.billingclient.api.ProductDetails;
 import com.android.billingclient.api.Purchase;
-import com.android.billingclient.api.PurchasesUpdatedListener;
 import com.android.billingclient.api.QueryProductDetailsParams;
 import com.android.billingclient.api.QueryPurchasesParams;
 import com.getcapacitor.JSArray;
@@ -41,16 +36,12 @@ import org.json.JSONException;
  * and nothing else.
  */
 @CapacitorPlugin(name = "TipJar")
-public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
+public class TipJarPlugin extends Plugin {
 
     private static final String TAG = "TipJar";
     private static final List<String> TIP_IDS = Collections.unmodifiableList(
         Arrays.asList("tip_small", "tip_medium", "tip_large")
     );
-
-    private interface ResultCallback {
-        void onResult(@NonNull BillingResult result);
-    }
 
     private interface DetailsCallback {
         void onDetails(@NonNull BillingResult result, @NonNull List<ProductDetails> details);
@@ -60,28 +51,13 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
         void onCount(int count);
     }
 
+    private PlayBilling billing;
     private BillingClient client;
-    private final List<ResultCallback> waitingForConnection = new ArrayList<>();
-    private boolean connecting = false;
-
-    /** The call of the purchase flow that is currently open in Google Play, if any. */
-    @Nullable
-    private PluginCall purchaseCall;
 
     @Override
     public void load() {
-        client = BillingClient.newBuilder(getContext())
-            .setListener(this)
-            .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
-            .enableAutoServiceReconnection()
-            .build();
-    }
-
-    @Override
-    protected void handleOnDestroy() {
-        if (client != null) {
-            client.endConnection();
-        }
+        billing = ((MainActivity) getActivity()).billing();
+        client = billing.client;
     }
 
     /** Lists the given tips in the requested order; missing products are left out. */
@@ -97,7 +73,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
             call.resolve(productsResult(false, Collections.emptyList()));
             return;
         }
-        connect(connection -> {
+        billing.connect(connection -> {
             if (connection.getResponseCode() != BillingResponseCode.OK) {
                 call.resolve(productsResult(false, Collections.emptyList()));
                 return;
@@ -118,11 +94,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
             call.resolve(outcome("unavailable", null));
             return;
         }
-        if (purchaseCall != null) {
-            call.resolve(outcome("failed", "A purchase is already in progress"));
-            return;
-        }
-        connect(connection -> {
+        billing.connect(connection -> {
             if (connection.getResponseCode() != BillingResponseCode.OK) {
                 call.resolve(outcome("unavailable", connection.getDebugMessage()));
                 return;
@@ -132,7 +104,8 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
                     call.resolve(outcome("unavailable", "Product not found: " + id));
                     return;
                 }
-                launch(call, details.get(0));
+                ProductDetails product = details.get(0);
+                billing.launch(product, firstOffer(product), (update, purchases) -> onPurchase(call, update, purchases));
             });
         });
     }
@@ -140,7 +113,7 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
     /** Consumes tips that were paid for but never consumed and reports how many. */
     @PluginMethod
     public void recoverPurchases(PluginCall call) {
-        connect(connection -> {
+        billing.connect(connection -> {
             if (connection.getResponseCode() != BillingResponseCode.OK) {
                 call.resolve(countResult(0));
                 return;
@@ -149,18 +122,10 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
         });
     }
 
-    @Override
-    public void onPurchasesUpdated(@NonNull BillingResult result, @Nullable List<Purchase> purchases) {
-        PluginCall call = purchaseCall;
-        purchaseCall = null;
+    private void onPurchase(PluginCall call, BillingResult result, @Nullable List<Purchase> purchases) {
         int code = result.getResponseCode();
         Log.i(TAG, "purchase update: code " + code);
 
-        if (call == null) {
-            // No open flow, e.g. a pending payment completed in the background.
-            // Leave it unconsumed; recoverPurchases will consume and count it.
-            return;
-        }
         if (code == BillingResponseCode.OK && purchases != null && !purchases.isEmpty()) {
             settle(purchases, call);
         } else if (code == BillingResponseCode.USER_CANCELED) {
@@ -171,36 +136,6 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
         } else {
             call.resolve(outcome("failed", result.getDebugMessage()));
         }
-    }
-
-    private void launch(PluginCall call, ProductDetails product) {
-        Activity activity = getActivity();
-        if (activity == null) {
-            call.resolve(outcome("failed", "No activity"));
-            return;
-        }
-        BillingFlowParams.ProductDetailsParams.Builder item = BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(product);
-        ProductDetails.OneTimePurchaseOfferDetails offer = firstOffer(product);
-        if (offer != null && offer.getOfferToken() != null) {
-            item.setOfferToken(offer.getOfferToken());
-        }
-        BillingFlowParams params = BillingFlowParams.newBuilder().setProductDetailsParamsList(Collections.singletonList(item.build())).build();
-
-        purchaseCall = call;
-        activity.runOnUiThread(() -> {
-            BillingResult launched = client.launchBillingFlow(activity, params);
-            int code = launched.getResponseCode();
-            if (code == BillingResponseCode.OK) {
-                return; // The outcome arrives in onPurchasesUpdated.
-            }
-            purchaseCall = null;
-            Log.i(TAG, "launch failed: code " + code + " " + launched.getDebugMessage());
-            if (code == BillingResponseCode.ITEM_ALREADY_OWNED) {
-                recover(product.getProductId(), count -> call.resolve(outcome(count > 0 ? "purchased" : "failed", launched.getDebugMessage())));
-            } else {
-                call.resolve(outcome("failed", launched.getDebugMessage()));
-            }
-        });
     }
 
     /** Play consumes a whole token, never one item in a bundle. Only a single known tip is safe. */
@@ -283,43 +218,6 @@ public class TipJarPlugin extends Plugin implements PurchasesUpdatedListener {
             }
             callback.onDetails(result, ordered);
         });
-    }
-
-    /** Runs the callback once the client is connected; concurrent callers share one connection attempt. */
-    private void connect(ResultCallback callback) {
-        if (client.isReady()) {
-            callback.onResult(BillingResult.newBuilder().setResponseCode(BillingResponseCode.OK).build());
-            return;
-        }
-        synchronized (waitingForConnection) {
-            waitingForConnection.add(callback);
-            if (connecting) {
-                return;
-            }
-            connecting = true;
-        }
-        client.startConnection(
-            new BillingClientStateListener() {
-                @Override
-                public void onBillingSetupFinished(@NonNull BillingResult result) {
-                    Log.i(TAG, "connected: code " + result.getResponseCode());
-                    List<ResultCallback> callbacks;
-                    synchronized (waitingForConnection) {
-                        callbacks = new ArrayList<>(waitingForConnection);
-                        waitingForConnection.clear();
-                        connecting = false;
-                    }
-                    for (ResultCallback waiting : callbacks) {
-                        waiting.onResult(result);
-                    }
-                }
-
-                @Override
-                public void onBillingServiceDisconnected() {
-                    // Automatic reconnection is enabled; the next call connects again if needed.
-                }
-            }
-        );
     }
 
     @Nullable

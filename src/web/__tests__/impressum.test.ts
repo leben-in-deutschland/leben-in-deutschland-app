@@ -48,7 +48,12 @@ describe("legal pages (TASK-043)", () => {
 
     it("refreshes the privacy policy last-updated date", () => {
         const page = read("app/privacy-policy/page.tsx");
-        expect(page).toContain('const LAST_UPDATED = "November 22, 2026"');
+        expect(page).toContain('const LAST_UPDATED = "December 31, 2026"');
+        expect(page).toContain("Stripe Managed Payments");
+        expect(page).toContain("30 days");
+        expect(page).toContain("Resend");
+        expect(page).toContain("10 minutes");
+        expect(page).not.toContain("we collect no personal data");
     });
 
     it("names the payment handler of each app's optional tips (Google Play on Android, Apple on iOS)", () => {
