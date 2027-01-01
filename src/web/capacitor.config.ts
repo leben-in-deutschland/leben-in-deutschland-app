@@ -4,6 +4,8 @@ const config: CapacitorConfig = {
   appId: 'org.lebenindeutschland.app',
   appName: 'Einbürgerungstest',
   webDir: 'out',
+  // Bridge debug logs would include purchase proofs and downloaded material.
+  loggingBehavior: 'none',
   server: {
     androidScheme: "https",
     allowNavigation: ["lebenindeutschland.org", "www.lamplitlabs.com"]

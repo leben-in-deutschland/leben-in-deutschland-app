@@ -1,6 +1,7 @@
 // Creates or updates the tip-jar products in Google Play through the Play
 // Developer API (monetization.onetimeproducts) and activates them. The product
-// definition lives in metadata/android/one-time-products.json.
+// definition lives in metadata/android/one-time-products.json. --workbook
+// stages metadata/workbook.json instead, without activating it.
 //
 //   node src/store/play-products.mjs                    # dry run: validates the definition and prints the requests; needs no credentials
 //   node src/store/play-products.mjs --list             # what Play has today
@@ -14,37 +15,21 @@
 // The key is read, never printed, and must never be committed (lib/play-api.mjs).
 // Optional: PLAY_REGIONS_VERSION overrides the regions version that
 // pricing:convertRegionPrices reports.
-import { readFileSync } from "node:fs";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { loadDefinition, parseProductArgs, TIPS } from "./lib/product-definition.mjs";
 import { API, createPlayClient, explainError, fail, readPackageName, relative } from "./lib/play-api.mjs";
 
-const here = path.dirname(fileURLToPath(import.meta.url));
-const DEFINITION = path.join(here, "metadata/android/one-time-products.json");
 const REQUIRED_LANGUAGES = ["de-DE", "en-US"];
 const LIMITS = { title: 55, description: 200 };
 
-function parseArgs(argv) {
-    const args = { apply: false, list: false, help: false, products: [] };
-    for (let i = 0; i < argv.length; i++) {
-        const arg = argv[i];
-        if (arg === "--apply") args.apply = true;
-        else if (arg === "--list") args.list = true;
-        else if (arg === "--dry-run") args.apply = false;
-        else if (arg === "--help" || arg === "-h") args.help = true;
-        else if (arg === "--product") args.products.push(argv[++i]);
-        else fail(`unknown argument ${arg} (see --help)`);
-    }
-    return args;
-}
-
 function usage() {
     console.log(`Usage: node src/store/play-products.mjs [--apply | --list] [--product <id>]...
+       node src/store/play-products.mjs --workbook [--apply]
 
-  (no flag)   dry run: validate ${relative(DEFINITION)} and print the requests
+  (no flag)   dry run: validate ${relative(TIPS)} and print the requests
   --list      list the one-time products Play has for the app
-  --apply     create or update the products and activate their purchase option
-  --product   limit --apply or the dry run to one product id (repeatable)
+  --apply     create or update tips and activate their purchase options
+  --product   limit --apply or the dry run to one tip id (repeatable)
+  --workbook  instead use workbook_v1 only; --apply stages a draft, never activates it
 
 Environment: PLAY_SERVICE_ACCOUNT (service-account e-mail, keyless) or PLAY_ACCESS_TOKEN
 or PLAY_SERVICE_ACCOUNT_KEY, PLAY_PACKAGE_NAME (optional override),
@@ -86,12 +71,6 @@ function roundToPricePattern(price) {
     const value = Math.max(0.09, Math.round((amount(price) + 0.01) * 10) / 10 - 0.01);
     const units = Math.floor(value + 1e-9);
     return { currencyCode: price.currencyCode, units: String(units), nanos: Math.round((value - units) * 100) * 10_000_000 };
-}
-
-function loadDefinition() {
-    const definition = JSON.parse(readFileSync(DEFINITION, "utf8"));
-    definition.packageName = readPackageName();
-    return definition;
 }
 
 function validate(definition) {
@@ -223,8 +202,24 @@ function optionState(product, definition) {
     return (product.purchaseOptions ?? []).find((option) => option.purchaseOptionId === definition.purchaseOptionId)?.state;
 }
 
+function requireWorkbookDraft(current, definition) {
+    const options = current.purchaseOptions ?? [];
+    if (options.length !== 1 || !options[0].buyOption || optionState(current, definition) !== "DRAFT") {
+        fail("workbook_v1: expected one DRAFT buy option; check Play Console before making any changes");
+    }
+}
+
 async function applyProduct(request, definition, product) {
     console.log(`\n${product.productId}`);
+    const productPath = `/applications/${definition.packageName}/oneTimeProducts/${product.productId}`;
+    if (definition.workbook) {
+        // The normal PATCH is an upsert, even on active products. Never intentionally overwrite a live price.
+        try {
+            requireWorkbookDraft(await request("GET", productPath), definition);
+        } catch (error) {
+            if (error.status !== 404) throw error;
+        }
+    }
     const price = money(product.price, definition.defaultCurrency);
     const regional = await convertPrices(request, definition, price);
     console.log(`  ${formatMoney(price)} converted for ${regional.configs.length} regions (regions version ${regional.regionsVersion})`);
@@ -233,7 +228,9 @@ async function applyProduct(request, definition, product) {
         body: buildProduct(definition, product, regional),
     });
     console.log(`  saved; purchase option "${definition.purchaseOptionId}" is ${optionState(saved, definition) ?? "state unknown"}`);
-    if (optionState(saved, definition) !== "ACTIVE") {
+    if (definition.workbook) {
+        requireWorkbookDraft(saved, definition);
+    } else if (optionState(saved, definition) !== "ACTIVE") {
         await request("POST", `/applications/${definition.packageName}/oneTimeProducts/${product.productId}/purchaseOptions:batchUpdateStates`, {
             body: {
                 requests: [
@@ -249,8 +246,9 @@ async function applyProduct(request, definition, product) {
         });
         console.log("  activated");
     }
-    const current = await request("GET", `/applications/${definition.packageName}/oneTimeProducts/${product.productId}`);
+    const current = await request("GET", productPath);
     printProduct(current, definition);
+    if (definition.workbook) return requireWorkbookDraft(current, definition);
     const state = optionState(current, definition);
     if (state !== "ACTIVE") {
         fail(`${product.productId}: purchase option is ${state ?? "missing"}, expected ACTIVE`);
@@ -288,6 +286,10 @@ function dryRun(definition, products) {
         console.log(
             `  at apply time pricing:convertRegionPrices turns ${formatMoney(netOf(price, definition.defaultVatRate))} (tax-exclusive) into local prices for every Play region; euro countries keep ${formatMoney(price)}; the USD/EUR fallback for new regions is rounded to Play's pattern (ends in 9 cents, e.g. ${formatMoney(roundToPricePattern(netOf(price, definition.defaultVatRate)))})`,
         );
+        if (definition.workbook) {
+            console.log("  DRAFT only; no activation. Non-consumable: acknowledge, never consume.\n");
+            continue;
+        }
         console.log(
             `POST ${API}/applications/${definition.packageName}/oneTimeProducts/${product.productId}/purchaseOptions:batchUpdateStates {"requests":[{"activatePurchaseOptionRequest":{"purchaseOptionId":"${definition.purchaseOptionId}"}}]}\n`,
         );
@@ -295,18 +297,19 @@ function dryRun(definition, products) {
 }
 
 async function main() {
-    const args = parseArgs(process.argv.slice(2));
+    const args = parseProductArgs(process.argv.slice(2));
     if (args.help) {
         usage();
         return;
     }
-    const definition = loadDefinition();
+    const packageName = readPackageName();
+    const definition = { ...loadDefinition(args.workbook, packageName), packageName };
     const problems = validate(definition);
     if (problems.length > 0) {
         for (const problem of problems) {
             console.error(`  ✗ ${problem}`);
         }
-        fail(`${problems.length} problem(s) in ${relative(DEFINITION)}`);
+        fail(`${problems.length} problem(s) in ${relative(definition.file)}`);
     }
     const known = new Set(definition.products.map((product) => product.productId));
     for (const id of args.products) {
@@ -323,12 +326,16 @@ async function main() {
     }
     if (!args.apply) {
         dryRun(definition, selected);
-        console.log(`Definition valid: ${selected.length} product(s). Run with --apply to create them in Play.`);
+        console.log(args.workbook ? "Definition valid: 1 product. --workbook --apply stages it in Play after owner approval." : `Definition valid: ${selected.length} product(s). Run with --apply to create them in Play.`);
         return;
     }
     const client = await createPlayClient();
     for (const product of selected) {
         await applyProduct(client.request, definition, product);
+    }
+    if (args.workbook) {
+        console.log("\nworkbook_v1 staged as DRAFT. Review pricing and availability in Play Console; activation is manual.");
+        return;
     }
     console.log(`\nDone: ${selected.length} product(s) active in Play. Add your Google account under Play Console -> Settings -> License testing before trying a purchase.`);
 }
