@@ -420,6 +420,9 @@ daemon's own push credential.
 - **`question.json` is the single source of the shipped data.** Do not
   edit `questions-core.json` or `public/data/` by hand; regenerate them
   with `split-questions.js` and keep all three in the same commit. The
+  files in `public/data/` have one entry per line, so fixes to different
+  questions rarely conflict; when they do, merge `question.json` and
+  regenerate. The
   scraper's `question.json` has duplicate numbers and must never be copied
   into the app again (the workflow that did, `sync-question.yml`, was
   removed on 2026-11-01; the official PDF is the only source).

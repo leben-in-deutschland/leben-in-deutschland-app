@@ -146,7 +146,7 @@ const server = http.createServer(async (req, res) => {
             convertedOtherRegionsPrice: { usdPrice: { currencyCode: "USD", ...gross(0, 1.08) }, eurPrice: { currencyCode: "EUR", units: price.units, nanos: price.nanos } },
         });
     }
-    if ((m = new RegExp(`^${base}/onetimeproducts/([a-z_]+)$`).exec(p)) && req.method === "PATCH") {
+    if ((m = new RegExp(`^${base}/onetimeproducts/([a-z0-9_]+)$`).exec(p)) && req.method === "PATCH") {
         if (url.searchParams.get("allowMissing") !== "true") return error(res, 404, "product not found");
         if (url.searchParams.get("regionsVersion.version") !== "2025/01") return error(res, 400, "regionsVersion.version must be 2025/01");
         const product = JSON.parse(raw.toString());
@@ -165,7 +165,7 @@ const server = http.createServer(async (req, res) => {
         state.products[m[1]] = product;
         return json(res, 200, product);
     }
-    if ((m = new RegExp(`^${base}/oneTimeProducts/([a-z_]+)/purchaseOptions:batchUpdateStates$`).exec(p))) {
+    if ((m = new RegExp(`^${base}/oneTimeProducts/([a-z0-9_]+)/purchaseOptions:batchUpdateStates$`).exec(p))) {
         const { requests } = JSON.parse(raw.toString());
         for (const r of requests) {
             const a = r.activatePurchaseOptionRequest;
@@ -175,7 +175,7 @@ const server = http.createServer(async (req, res) => {
         }
         return json(res, 200, {});
     }
-    if ((m = new RegExp(`^${base}/oneTimeProducts/([a-z_]+)$`).exec(p)) && req.method === "GET") {
+    if ((m = new RegExp(`^${base}/oneTimeProducts/([a-z0-9_]+)$`).exec(p)) && req.method === "GET") {
         return state.products[m[1]] ? json(res, 200, state.products[m[1]]) : error(res, 404, "not found");
     }
     if (p === `${base}/oneTimeProducts` && req.method === "GET") {
@@ -323,6 +323,35 @@ expect(!log.slice(before).some((l) => l.includes("batchUpdateStates")), "no acti
 // 3. --list
 r = await run("play-products.mjs", ["--list"]);
 expect(r.status === 0 && /3 one-time product/.test(r.stdout) && !/missing:/.test(r.stdout), "--list shows the three products");
+
+// Workbook staging is separate from the tip jobs and can never activate an option.
+const workbookStart = log.length;
+r = await run("play-products.mjs", ["--workbook"], { PLAY_SERVICE_ACCOUNT_KEY: "" });
+expect(r.status === 0 && /workbook_v1/.test(r.stdout) && /4.99 EUR/.test(r.stdout) && !/tip_|batchUpdateStates/.test(r.stdout), "workbook dry run previews just the workbook, no activation");
+r = await run("play-products.mjs", ["--apply", "--product", "workbook_v1"]);
+expect(r.status === 1 && /unknown product/.test(r.stderr), "tips cannot select the workbook");
+r = await run("play-products.mjs", ["--workbook", "--apply", "--product", "tip_small"]);
+expect(r.status === 1 && /cannot be combined/.test(r.stderr), "workbook cannot select tips");
+r = await run("play-products.mjs", ["--workbook", "--apply"], { PLAY_PACKAGE_NAME: "org.example.other" });
+expect(r.status === 1 && /requires org.lebenindeutschland.app/.test(r.stderr) && log.length === workbookStart, "wrong app and dry run send nothing");
+r = await run("play-products.mjs", ["--workbook", "--apply"]);
+const workbook = state.products.workbook_v1;
+const buy = workbook?.purchaseOptions[0];
+const dePrice = buy?.regionalPricingAndAvailabilityConfigs.find((c) => c.regionCode === "DE")?.price;
+expect(r.status === 0 && buy?.state === "DRAFT" && buy.purchaseOptionId === "buy" && buy.buyOption?.multiQuantityEnabled === false, "single workbook purchase remains a draft");
+expect(dePrice?.currencyCode === "EUR" && dePrice.units === "4" && dePrice.nanos === 990000000, "workbook costs exactly 4.99 EUR in Germany");
+expect(workbook?.listings.length === 2 && workbook.listings.every((l) => l.title === "Deutsch für den Test"), "workbook has both locales");
+r = await run("play-products.mjs", ["--workbook", "--apply"]);
+expect(r.status === 0 && !log.slice(workbookStart).some((l) => /batchUpdateStates|tip_/.test(l)), "re-running stages only the workbook");
+const tipsStart = log.length;
+r = await run("play-products.mjs", ["--apply"]);
+expect(r.status === 0 && !log.slice(tipsStart).some((l) => /workbook_v1/.test(l)), "default apply still ignores an existing workbook draft");
+if (state.products.workbook_v1) {
+    state.products.workbook_v1.purchaseOptions[0].state = "ACTIVE";
+    const activeStart = log.length;
+    r = await run("play-products.mjs", ["--workbook", "--apply"]);
+    expect(r.status === 1 && /DRAFT buy option/.test(r.stderr) && !log.slice(activeStart).some((l) => l.startsWith("PATCH")), "refuses to overwrite an active workbook");
+}
 
 if (haveSets) {
     // 3b. keyless credential modes (the key file is blanked for these runs)
