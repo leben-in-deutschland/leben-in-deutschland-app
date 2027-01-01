@@ -13,6 +13,7 @@ import { FaqSection } from "./faq-section";
 import { ClosingCta, DownloadSection, ReviewsSection } from "./landing-download";
 import { FeatureGrid, HowItWorks } from "./landing-features";
 import { LandingHero } from "./landing-hero";
+import { WorkbookSample } from "@/components/workbook/sample";
 import { MaterialSection } from "./material-section";
 
 const SAMPLE_STATE = "Berlin";
@@ -61,6 +62,7 @@ export function LandingPage({ evaluation, states }: LandingPageProps) {
             <BamfEvaluation t={t} evaluation={evaluation} />
             <DownloadSection t={t} />
             <ReviewsSection t={t} />
+            <WorkbookSample />
             {process.env.NODE_ENV === "development" && process.env.NEXT_PUBLIC_MATERIAL_PREVIEW === "sandbox" && (
                 <MaterialSection t={t} />
             )}
