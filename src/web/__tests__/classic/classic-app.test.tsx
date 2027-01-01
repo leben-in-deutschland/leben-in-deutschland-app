@@ -20,7 +20,6 @@ vi.mock("next/navigation", () => ({
     useRouter: () => ({ push: mocks.push, replace: vi.fn(), prefetch: vi.fn() }),
     usePathname: () => mocks.pathname,
 }));
-vi.mock("@vercel/speed-insights/next", () => ({ SpeedInsights: () => null }));
 // jsdom has no canvas; the charts are drawn by chart.js, which is not under test here.
 vi.mock("react-chartjs-2", () => ({
     Line: () => <canvas data-testid="chart" />,

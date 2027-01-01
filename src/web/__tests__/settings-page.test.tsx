@@ -6,7 +6,7 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import type { User } from "@/types/user";
 import type { SettingsSectionId } from "@/components/preferences/settings-sections";
 
@@ -122,6 +122,14 @@ async function mount(...sections: SettingsSectionId[]) {
     );
 }
 
+// Load the two pages once before the first test. The first import transforms a
+// large module graph; on a loaded 4-core runner that took 14 of the test's 15 s,
+// and a timeout there failed eight following tests with "element not found".
+beforeAll(async () => {
+    await import("@/app/settings/page");
+    await import("@/components/preferences/settings-section-screen");
+}, 60_000);
+
 beforeEach(() => {
     (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
     window.localStorage.clear();
@@ -161,9 +169,21 @@ describe("settings hub", () => {
         expect(hrefs).toEqual(["/settings/profile", "/settings/practice", "/settings/exam", "/settings/streak", "/settings/notifications", "/settings/design", "/settings/data", "/settings/about"]);
         // The tip jar is a store feature; the web has no row for it.
         expect(text()).not.toContain("Trinkgeld");
+        expect(container!.querySelector('a[href="/workbook"]')).toBeNull();
         // No section content on the hub itself.
         expect(document.querySelector('[role="radiogroup"][aria-label="Tagesziel"]')).toBeNull();
         expect(document.getElementById("settings-exam-date")).toBeNull();
+    });
+
+    it("lets a returning buyer open or restore the workbook without completing a mock", async () => {
+        vi.stubEnv("NEXT_PUBLIC_WORKBOOK_MODE", "live");
+        vi.stubEnv("NEXT_PUBLIC_WORKBOOK_API", "https://shop.example.org");
+        try {
+            await mountHub();
+            expect(container!.querySelector('a[href="/workbook"]')?.textContent).toContain("Kauf wiederherstellen");
+        } finally {
+            vi.unstubAllEnvs();
+        }
     });
 
     it("forwards a legacy hash to the section page", async () => {
