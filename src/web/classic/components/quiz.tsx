@@ -286,7 +286,7 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
                                             <Chip size="sm" variant="flat" color="danger" className="font-bold">{quizQuestions.length}</Chip>
                                         </div>
                                     </div>
-                                    <p className="min-w-0 break-words font-bold text-lg md:text-xl text-foreground leading-snug"><BreakableText text={currentQuizQuestion.question} /></p>
+                                    <p lang="de" className="min-w-0 break-words font-bold text-lg md:text-xl text-foreground leading-snug"><BreakableText text={currentQuizQuestion.question} /></p>
                                 </CardHeader>
                                 <CardBody className="justify-center pt-2">
                                     <div className="grid gap-4">
@@ -315,7 +315,7 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
                                                             >
                                                                 {option.toUpperCase()}
                                                             </Chip>
-                                                            <span className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuizQuestion[option]} /></span>
+                                                            <span lang="de" className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuizQuestion[option]} /></span>
                                                         </div>
                                                     </CardBody>
                                                 </Card>
