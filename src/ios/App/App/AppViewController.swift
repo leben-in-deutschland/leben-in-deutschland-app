@@ -10,5 +10,6 @@ class AppViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(AppSystemBarsPlugin())
         bridge?.registerPluginInstance(TipJarPlugin())
+        bridge?.registerPluginInstance(WorkbookStorePlugin())
     }
 }

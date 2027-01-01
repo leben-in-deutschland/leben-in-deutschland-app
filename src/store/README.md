@@ -500,6 +500,63 @@ hand, the build (comes from TestFlight) and the submission itself. Re-running
 either script is safe: unchanged records are skipped. The agent-facing
 procedure is the `app-store-connect-publish` skill.
 
+## Optional workbook (ADR-056): separate from the tip jar
+
+`metadata/workbook.json` describes **Deutsch für den Test**, `workbook_v1`
+for `org.lebenindeutschland.app` only. One purchase per store for personal
+use: seven days of practice, two mock exams, journal and PDF. No subscription,
+classroom licence or paid files in this definition. The German target is
+€4.99; show the store's localized purchase price. The three consumable tips
+remain in their own file. Neither the existing Actions jobs nor an ordinary
+`--apply` writes the workbook. `--product workbook_v1` is intentionally
+rejected. `--list` is still an authenticated inventory of the whole app.
+
+Preview and rehearse offline, without store credentials:
+
+```bash
+node src/store/play-products.mjs --workbook
+node src/store/asc-products.mjs --workbook
+node src/store/play-rehearsal.mjs
+node src/store/asc-rehearsal.mjs
+```
+
+**Only after the owner authorizes writing store records**, use the respective
+credential setup above and run just the intended store command. These write
+drafts; never run them concurrently with edits or activation in the consoles.
+
+```bash
+node src/store/play-products.mjs --workbook --apply
+node src/store/asc-products.mjs --workbook --apply
+```
+
+- **Play Console → Monetize → Products → One-time products**: verify the
+  `workbook_v1` draft, both localizations, Germany €4.99, regional prices,
+  tax category and countries. If creating by hand, use one **Buy** option
+  `buy`, backwards compatible, multi-quantity off. The script uses the Play
+  converter as for tips and refuses to edit a non-draft option. It never
+  activates this one. Play has no non-consumable switch: the app must
+  acknowledge the verified purchase and **never consume it**. Activation
+  is manual; coordinate license testing on the internal track with new
+  offers disabled in production. An active product is not test-only.
+- **App Store Connect → app → Monetization → In-App Purchases**: verify
+  `workbook_v1` is **Non-Consumable**, Family Sharing off, base **Germany**
+  €4.99. Use the same values and `appStoreDescription` texts if creating
+  manually. Check the review note against the build. Upload an actual workbook
+  purchase-screen image under Review Information (or append
+  `--review-screenshot workbook.png` to the workbook apply command). Do not
+  use the generated tip-jar image. The script does not set availability or
+  submit for review. Select approved territories by hand, check the Paid Apps
+  Agreement, test in the sandbox, then include the IAP with the app version
+  when authorized to submit.
+
+Before live sales: obtain human German proofreading, legal/privacy/tax and
+product review, test real store purchase, pending, cancellation, restoration,
+refunds, failed delivery/retry, offline content and PDF, verify tips and free
+study are unaffected, and obtain explicit owner release approval. If a check
+fails, keep new offers off. For a rollback, stop new offers, preserve purchase
+recovery and local progress, and never delete the product ID. No edits to the
+app listings or releases are part of these product commands.
+
 ## Upload checklist
 
 ### Google Play Console
