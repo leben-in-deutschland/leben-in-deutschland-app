@@ -10,12 +10,30 @@ import com.getcapacitor.BridgeActivity;
 
 public class MainActivity extends BridgeActivity {
 
+    private PlayBilling billing;
+
+    PlayBilling billing() {
+        if (billing == null) {
+            billing = new PlayBilling(this);
+        }
+        return billing;
+    }
+
+    @Override
+    public void onDestroy() {
+        if (billing != null) {
+            billing.close();
+        }
+        super.onDestroy();
+    }
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         SplashScreen.installSplashScreen(this);
         EdgeToEdge.enable(this);
         registerPlugin(AppSystemBarsPlugin.class);
         registerPlugin(TipJarPlugin.class);
+        registerPlugin(WorkbookStorePlugin.class);
         super.onCreate(savedInstanceState);
 
         WindowInsetsControllerCompat insetsController = WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());

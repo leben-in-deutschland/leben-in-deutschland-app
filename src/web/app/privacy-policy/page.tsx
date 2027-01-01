@@ -3,14 +3,14 @@ import type { ReactNode } from "react";
 import { PrivacyIntro } from "@/components/landing/privacy-intro";
 import { Surface } from "@/components/ui/surface";
 
-const LAST_UPDATED = "November 22, 2026";
+const LAST_UPDATED = "December 31, 2026";
 const CONTACT_EMAIL = "hello@lamplitlabs.com";
 const CONTROLLER = "Manish Tiwari";
 const ADDRESS = "Am Potekamp 22, 40885 Ratingen, Germany";
 
 export const metadata: Metadata = {
     title: "Privacy Policy",
-    description: "Privacy notice of lebenindeutschland.org and the Einbürgerungstest app: no accounts, no tracking, no data collection.",
+    description: "Privacy notice of lebenindeutschland.org and the Einbürgerungstest app: free practice, local progress and optional purchases.",
     alternates: { canonical: "/privacy-policy" },
 };
 
@@ -83,17 +83,29 @@ export default function PrivacyPolicy() {
 
             <Section id="data-ownership" title={SECTIONS[2].title}>
                 <p>
-                    At lebenindeutschland, we do not collect, store, or share any personal information. We do not require any personal data for you to use
-                    our app. There are no forms to fill out, no accounts to create, and no data collection mechanisms in place. Your privacy is paramount,
-                    and as such, we do not use cookies, tracking technologies, or third-party services like Google Analytics to collect or monitor your
-                    activities.
+                    Free practice requires no account or payment. Answers, scores and journal entries stay on your device.
+                    Clearing site or app data removes local progress and cached material. Restoring a purchase restores access, not progress.
+                    Saved PDF files must be removed separately.
+                </p>
+                <p>
+                    Where optional paid material is available, we process purchase information to deliver and restore it (Art. 6(1)(b) GDPR).
+                    Our delivery service runs on Microsoft Azure. It checks the product and payment status, including refunds, with the payment provider.
+                    We do not receive your full card details.
+                </p>
+                <p>
+                    On the website, Stripe Managed Payments handles checkout and receipts. A necessary cookie identifies the checkout for up to 30 days.
+                    To restore access, we verify your checkout email against Stripe records. Resend delivers a single-use code. Our service keeps the
+                    verification request in memory for up to 10 minutes. We do not use the address for marketing.
+                </p>
+                <p>
+                    In the apps, the store handles payment. We send the purchase token to Google Play or the signed transaction to Apple to verify
+                    access. Use the original store account to restore it. Payment providers retain their own transaction records under their terms.
                 </p>
             </Section>
 
             <Section id="third-party" title={SECTIONS[3].title}>
                 <p>
-                    We do not share your data with any third parties. Our app does not send your learning data to any external services. We do not use
-                    third-party analytics, advertising networks, or tracking systems of any kind. Your data remains private and secure in your hands only.
+                    Our app does not send your learning data to external services. We do not use third-party analytics, advertising networks or tracking systems.
                 </p>
                 <p>
                     The Android app offers optional tips. If you choose to give a tip, the payment is handled entirely by Google Play&apos;s billing
@@ -137,7 +149,7 @@ export default function PrivacyPolicy() {
 
             <Section id="contact" title={SECTIONS[5].title}>
                 <p>
-                    Because we collect no personal data, the GDPR rights below normally have nothing to act on; still, you have the right of
+                    Subject to the applicable legal conditions, you have the right of
                     access, rectification, erasure, restriction of processing, data portability, and objection (Art. 15–21 GDPR), and the right
                     to lodge a complaint with a supervisory authority — for example the Landesbeauftragte für Datenschutz und
                     Informationsfreiheit Nordrhein-Westfalen (LDI NRW) or the authority at your place of residence.
