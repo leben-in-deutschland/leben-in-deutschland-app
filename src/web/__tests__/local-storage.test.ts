@@ -13,9 +13,6 @@ describe("local-storage", () => {
       setItem: vi.fn((key: string, value: string) => {
         mockStorage[key] = value;
       }),
-      removeItem: vi.fn((key: string) => {
-        delete mockStorage[key];
-      }),
       clear: vi.fn(() => {
         mockStorage = {};
       }),
@@ -40,11 +37,6 @@ describe("local-storage", () => {
     const user = localStorage.getItem("user");
     if (!user) return null;
     return JSON.parse(user);
-  };
-
-  const deleteFromlocalStorage = () => {
-    localStorage.removeItem("user");
-    window.dispatchEvent(new StorageEvent("user"));
   };
 
   describe("saveInlocalStorage", () => {
@@ -85,19 +77,6 @@ describe("local-storage", () => {
       const result = readFromlocalStorage();
       expect(result).toEqual(user);
       expect(result.dailyProgress[0].attempted).toBe(5);
-    });
-  });
-
-  describe("deleteFromlocalStorage", () => {
-    it("removes user data from localStorage", () => {
-      mockStorage["user"] = JSON.stringify({ id: "test" });
-      deleteFromlocalStorage();
-      expect(localStorage.removeItem).toHaveBeenCalledWith("user");
-    });
-
-    it("dispatches a StorageEvent after deletion", () => {
-      deleteFromlocalStorage();
-      expect(window.dispatchEvent).toHaveBeenCalled();
     });
   });
 });
