@@ -2,7 +2,8 @@
 // App Store Connect API (in-app purchases v2): the consumable itself, its
 // German and English texts, the price schedule from the EUR price, and
 // worldwide availability. The product definition is shared with Google Play:
-// metadata/android/one-time-products.json.
+// metadata/android/one-time-products.json. --workbook stages the non-consumable
+// in metadata/workbook.json instead, without setting availability or submitting it.
 //
 //   node src/store/asc-products.mjs                          # dry run: validates the definition and prints the requests; needs no credentials
 //   node src/store/asc-products.mjs --list                   # what App Store Connect has today
@@ -21,46 +22,25 @@
 import { createHash } from "node:crypto";
 import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { loadDefinition, parseProductArgs, TIPS } from "./lib/product-definition.mjs";
 import { API, createAscClient, explainError, fail, findApp, readBundleId, relative } from "./lib/asc-api.mjs";
 
-const here = path.dirname(fileURLToPath(import.meta.url));
-const DEFINITION = path.join(here, "metadata/android/one-time-products.json");
 const REQUIRED_LOCALES = ["de-DE", "en-US"];
 const LIMITS = { title: 30, appStoreDescription: 45, reviewNote: 4000 };
 const SUBMITTABLE = new Set(["READY_TO_SUBMIT", "WAITING_FOR_REVIEW", "IN_REVIEW", "APPROVED"]);
 
-function parseArgs(argv) {
-    const args = { apply: false, list: false, help: false, products: [], screenshot: null };
-    for (let i = 0; i < argv.length; i++) {
-        const arg = argv[i];
-        if (arg === "--apply") args.apply = true;
-        else if (arg === "--list") args.list = true;
-        else if (arg === "--dry-run") args.apply = false;
-        else if (arg === "--help" || arg === "-h") args.help = true;
-        else if (arg === "--product") args.products.push(argv[++i]);
-        else if (arg === "--review-screenshot") args.screenshot = argv[++i];
-        else fail(`unknown argument ${arg} (see --help)`);
-    }
-    return args;
-}
-
 function usage() {
     console.log(`Usage: node src/store/asc-products.mjs [--apply | --list] [--product <id>]... [--review-screenshot <png>]
+       node src/store/asc-products.mjs --workbook [--apply] [--review-screenshot <png>]
 
-  (no flag)            dry run: validate ${relative(DEFINITION)} and print the requests
+  (no flag)            dry run: validate ${relative(TIPS)} and print the requests
   --list               list the in-app purchases App Store Connect has for the app
-  --apply              create or update the products: texts, price schedule, availability
-  --product            limit --apply or the dry run to one product id (repeatable)
-  --review-screenshot  PNG or JPEG of the tip jar in the app, attached to every applied product for App Review
+  --apply              create or update tips: texts, price schedule, availability
+  --product            limit --apply or the dry run to one tip id (repeatable)
+  --workbook           instead use workbook_v1 only; --apply leaves availability and submission to the owner
+  --review-screenshot  PNG or JPEG of the selected product in the app, attached to every applied product for App Review
 
 Environment: ASC_KEY_ID, ASC_ISSUER_ID, ASC_API_KEY_PATH or ASC_API_KEY_BASE64, ASC_BUNDLE_ID (optional override).`);
-}
-
-function loadDefinition() {
-    const definition = JSON.parse(readFileSync(DEFINITION, "utf8"));
-    definition.bundleId = readBundleId();
-    return definition;
 }
 
 function validate(definition) {
@@ -127,7 +107,7 @@ function productAttributes(definition, product) {
     return {
         name: product.listings["de-DE"].title,
         productId: product.productId,
-        inAppPurchaseType: "CONSUMABLE",
+        inAppPurchaseType: definition.workbook ? product.inAppPurchaseType : "CONSUMABLE",
         reviewNote: definition.appStore.reviewNote ?? undefined,
         familySharable: false,
     };
@@ -185,7 +165,7 @@ async function findPricePoint(client, iapId, definition, price) {
             .filter((value) => Number.isFinite(value))
             .sort((a, b) => Math.abs(a - Number(price)) - Math.abs(b - Number(price)))
             .slice(0, 4);
-        fail(`no App Store price point for ${price} in ${definition.appStore.baseTerritory}; nearest: ${near.map((value) => value.toFixed(2)).join(", ")} - change the price in ${relative(DEFINITION)} for both stores`);
+        fail(`no App Store price point for ${price} in ${definition.appStore.baseTerritory}; nearest: ${near.map((value) => value.toFixed(2)).join(", ")} - review ${relative(definition.file)} before proceeding`);
     }
     return point;
 }
@@ -210,6 +190,14 @@ async function applyProduct(client, appId, definition, product, screenshot) {
     const existing = await existingProducts(client, appId);
     let iap = existing.get(id);
     if (iap) {
+        if (definition.workbook) {
+            if (iap.attributes.inAppPurchaseType !== product.inAppPurchaseType || iap.attributes.familySharable !== false) {
+                fail(`${id}: expected a personal NON_CONSUMABLE; check the product in App Store Connect`);
+            }
+            if (!["MISSING_METADATA", "READY_TO_SUBMIT"].includes(iap.attributes.state)) {
+                fail(`${id}: refusing to change a product in state ${iap.attributes.state}`);
+            }
+        }
         iap = (await client.request("PATCH", `/v2/inAppPurchases/${iap.id}`, {
             body: { data: { type: "inAppPurchases", id: iap.id, attributes: { name: productAttributes(definition, product).name, reviewNote: definition.appStore.reviewNote ?? undefined } } },
         })).data;
@@ -249,8 +237,9 @@ async function applyProduct(client, appId, definition, product, screenshot) {
         console.log(`  price: ${product.price} ${definition.defaultCurrency} in ${definition.appStore.baseTerritory}, other territories derived by Apple`);
     }
 
-    const availability = await client.request("GET", `/v2/inAppPurchases/${iap.id}/inAppPurchaseAvailability`, { allow404: true });
-    if (availability?.data) {
+    if (definition.workbook) {
+        console.log("  availability: not managed; review in App Store Connect");
+    } else if ((await client.request("GET", `/v2/inAppPurchases/${iap.id}/inAppPurchaseAvailability`, { allow404: true }))?.data) {
         console.log("  availability: unchanged");
     } else {
         const territories = await client.list("/v1/territories");
@@ -320,7 +309,8 @@ function dryRun(definition, products, screenshot) {
             console.log(`POST ${API}/v1/inAppPurchaseLocalizations ${JSON.stringify(localizationAttributes(product, locale))}`);
         }
         console.log(`POST ${API}/v1/inAppPurchasePriceSchedules  base ${definition.appStore.baseTerritory}, price point for ${product.price} ${definition.defaultCurrency} (looked up at apply time)`);
-        console.log(`POST ${API}/v1/inAppPurchaseAvailabilities  every territory, new territories included`);
+        if (definition.workbook) console.log("Availability and submission: manual in App Store Connect");
+        else console.log(`POST ${API}/v1/inAppPurchaseAvailabilities  every territory, new territories included`);
         if (screenshot) {
             console.log(`POST ${API}/v1/inAppPurchaseAppStoreReviewScreenshots  ${screenshot.fileName} (${screenshot.fileSize} bytes), then upload and commit`);
         }
@@ -329,18 +319,19 @@ function dryRun(definition, products, screenshot) {
 }
 
 async function main() {
-    const args = parseArgs(process.argv.slice(2));
+    const args = parseProductArgs(process.argv.slice(2), { allowScreenshot: true });
     if (args.help) {
         usage();
         return;
     }
-    const definition = loadDefinition();
+    const bundleId = readBundleId();
+    const definition = { ...loadDefinition(args.workbook, bundleId), bundleId };
     const problems = validate(definition);
     if (problems.length > 0) {
         for (const problem of problems) {
             console.error(`  ✗ ${problem}`);
         }
-        fail(`${problems.length} problem(s) in ${relative(DEFINITION)}`);
+        fail(`${problems.length} problem(s) in ${relative(definition.file)}`);
     }
     const known = new Set(definition.products.map((product) => product.productId));
     for (const id of args.products) {
@@ -359,7 +350,7 @@ async function main() {
     }
     if (!args.apply) {
         dryRun(definition, selected, screenshot);
-        console.log(`Definition valid: ${selected.length} product(s). Run with --apply to create them in App Store Connect.`);
+        console.log(args.workbook ? "Definition valid: 1 product. --workbook --apply stages it in App Store Connect after owner approval." : `Definition valid: ${selected.length} product(s). Run with --apply to create them in App Store Connect.`);
         return;
     }
     const client = await createAscClient();
@@ -367,6 +358,10 @@ async function main() {
     const states = [];
     for (const product of selected) {
         states.push([product.productId, await applyProduct(client, app.id, definition, product, screenshot)]);
+    }
+    if (args.workbook) {
+        console.log("\nworkbook_v1 staged, not submitted. Review territories, pricing and the workbook review screenshot in App Store Connect.");
+        return;
     }
     const pending = states.filter(([, state]) => !SUBMITTABLE.has(state));
     console.log(`\nDone: ${selected.length} product(s) in App Store Connect.`);

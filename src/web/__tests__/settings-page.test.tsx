@@ -169,9 +169,21 @@ describe("settings hub", () => {
         expect(hrefs).toEqual(["/settings/profile", "/settings/practice", "/settings/exam", "/settings/streak", "/settings/notifications", "/settings/design", "/settings/data", "/settings/about"]);
         // The tip jar is a store feature; the web has no row for it.
         expect(text()).not.toContain("Trinkgeld");
+        expect(container!.querySelector('a[href="/workbook"]')).toBeNull();
         // No section content on the hub itself.
         expect(document.querySelector('[role="radiogroup"][aria-label="Tagesziel"]')).toBeNull();
         expect(document.getElementById("settings-exam-date")).toBeNull();
+    });
+
+    it("lets a returning buyer open or restore the workbook without completing a mock", async () => {
+        vi.stubEnv("NEXT_PUBLIC_WORKBOOK_MODE", "live");
+        vi.stubEnv("NEXT_PUBLIC_WORKBOOK_API", "https://shop.example.org");
+        try {
+            await mountHub();
+            expect(container!.querySelector('a[href="/workbook"]')?.textContent).toContain("Kauf wiederherstellen");
+        } finally {
+            vi.unstubAllEnvs();
+        }
     });
 
     it("forwards a legacy hash to the section page", async () => {

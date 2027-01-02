@@ -3,6 +3,7 @@ import type { Question } from "@/types/question";
 import type { Translations } from "@/utils/i18n";
 import { normalizeCategory } from "@/utils/question-bank";
 import { questionImageAlt } from "@/utils/question-pictures";
+import { BreakableText } from "./breakable-text";
 
 type QuestionHeadingProps = {
     question: Question;
@@ -39,8 +40,8 @@ export function QuestionHeading({ question, t, position, id, className, variant 
                     <span className="rounded-full bg-default-100 px-2.5 py-0.5 text-xs font-medium text-default-600 ring-1 ring-inset ring-foreground/[0.05]">{t[category] ?? category}</span>
                 </div>
             )}
-            <h2 id={id} className="question-text font-display font-bold tracking-[-0.01em] text-foreground" lang="de">
-                {question.question}
+            <h2 id={id} className="question-text break-words font-display font-bold tracking-[-0.01em] text-foreground" lang="de">
+                <BreakableText text={question.question} />
             </h2>
             {hasImage ? (
                 // Pictures ship with the app (public/questions, written by src/catalogue/apply.mjs from the official BAMF PDF), so they show offline.
