@@ -11,6 +11,7 @@ import { fmt, type Translations } from "@/utils/i18n";
 import type { AnswerOption } from "@/utils/question-bank";
 import type { GoalProgress } from "@/utils/streak-logic";
 import type { SessionSummary } from "./session-logic";
+import { BreakableText } from "@/components/question/breakable-text";
 
 type SessionSummaryProps = {
     summary: SessionSummary;
@@ -84,11 +85,11 @@ export function SessionSummaryScreen({ summary, goal, onRetry, t }: SessionSumma
                                 <li key={question.num} className="flex gap-3 py-3">
                                     <span className="w-9 shrink-0 pt-0.5 text-xs font-semibold tabular text-default-500">{question.num}</span>
                                     <div className="min-w-0 flex-1">
-                                        <p className="text-sm font-medium leading-snug text-foreground" lang="de">
-                                            {question.question}
+                                        <p className="break-words text-sm font-medium leading-snug text-foreground" lang="de">
+                                            <BreakableText text={question.question} />
                                         </p>
-                                        <p className="mt-1 text-sm leading-snug text-success-700" lang="de">
-                                            <span className="font-semibold">{solution.toUpperCase()}.</span> {question[solution]}
+                                        <p className="mt-1 break-words text-sm leading-snug text-success-700" lang="de">
+                                            <span className="font-semibold">{solution.toUpperCase()}.</span> <BreakableText text={question[solution]} />
                                         </p>
                                     </div>
                                 </li>
