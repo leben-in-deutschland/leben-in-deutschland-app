@@ -11,6 +11,7 @@ import { modeHref } from "@/utils/study-modes";
 import { useTranslations } from "@/utils/user-store";
 import { LinkButton } from "./link-button";
 import { stateMastery, type AnswerState } from "./progress-stats";
+import { BreakableText } from "@/components/question/breakable-text";
 
 const MARKER: Record<AnswerState, { className: string; key: string }> = {
     correct: { className: "bg-success text-success-foreground", key: "common_correct" },
@@ -70,8 +71,8 @@ export function StateSection({ user }: StateSectionProps) {
                         <Marker state={state} />
                         <span className="sr-only">{t[MARKER[state].key]}</span>
                         <span className="w-5 shrink-0 text-right tabular text-default-400">{index + 1}</span>
-                        <span className="min-w-0 flex-1 leading-snug text-foreground" lang="de">
-                            {question.question}
+                        <span className="min-w-0 flex-1 break-words leading-snug text-foreground" lang="de">
+                            <BreakableText text={question.question} />
                         </span>
                     </li>
                 ))}
