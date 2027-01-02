@@ -58,6 +58,7 @@ for (const [price, pid] of [["1.99", "pp-199"], ["4.99", "pp-499"], ["9.99", "pp
 }
 
 function iapState(iapId) {
+    if (state.iaps[iapId].approved) return "APPROVED";
     const locs = Object.values(state.iapLocalizations).filter((l) => l.iap === iapId);
     const ok = locs.length > 0 && state.schedules[iapId] && state.availabilities[iapId] && state.screenshots[iapId]?.attributes.uploaded;
     return ok ? "READY_TO_SUBMIT" : "MISSING_METADATA";
@@ -351,6 +352,41 @@ r = await run("asc-products.mjs", ["--apply", "--product", "tip_small"]);
 expect(r.status === 0 && /tip_small/.test(r.stdout) && !/tip_large/.test(r.stdout), "--product limits the run");
 r = await run("asc-products.mjs", ["--apply", "--product", "nope"]);
 expect(r.status === 1 && /unknown product/.test(r.stderr), "unknown --product is refused");
+
+// The non-consumable is an opt-in draft. It must never inherit tip availability or screenshots.
+from = log.length;
+r = await run("asc-products.mjs", ["--workbook"], { ASC_KEY_ID: "", ASC_ISSUER_ID: "", ASC_API_KEY_PATH: "" });
+expect(r.status === 0 && /workbook_v1/.test(r.stdout) && /NON_CONSUMABLE/.test(r.stdout) && !/tip_|inAppPurchaseAvailabilities/.test(r.stdout), "workbook dry run previews only the non-consumable");
+r = await run("asc-products.mjs", ["--apply", "--product", "workbook_v1"]);
+expect(r.status === 1 && /unknown product/.test(r.stderr), "tips cannot select the workbook");
+r = await run("asc-products.mjs", ["--workbook", "--dry-run", "--apply"]);
+expect(r.status === 1 && /choose only one/.test(r.stderr), "cannot override --dry-run with --apply");
+r = await run("asc-products.mjs", ["--workbook", "--apply"], { ASC_BUNDLE_ID: "org.example.other" });
+expect(r.status === 1 && /requires org.lebenindeutschland.app/.test(r.stderr) && log.length === from, "wrong app and dry run send nothing");
+r = await run("asc-products.mjs", ["--workbook", "--apply"]);
+const workbook = Object.values(state.iaps).find((iap) => iap.attributes.productId === "workbook_v1");
+expect(r.status === 0 && workbook?.attributes.inAppPurchaseType === "NON_CONSUMABLE" && workbook.attributes.familySharable === false, "personal non-consumable staged");
+if (workbook) {
+    const schedule = state.schedules[workbook.id];
+    expect(schedule?.baseTerritory === "DEU" && schedule.pricePointId === "pp-499", "workbook uses the 4.99 EUR price point");
+    const texts = Object.values(state.iapLocalizations).filter((l) => l.iap === workbook.id);
+    expect(texts.length === 2 && texts.every((l) => l.attributes.name === "Deutsch für den Test"), "workbook has both locales");
+    expect(!state.availabilities[workbook.id] && !state.screenshots[workbook.id], "no territories set and no tip screenshot");
+    r = await run("asc-products.mjs", ["--workbook", "--apply", "--review-screenshot", shot]);
+    expect(r.status === 0 && state.screenshots[workbook.id]?.attributes.uploaded && !state.availabilities[workbook.id], "workbook screenshot can be staged separately without enabling sales");
+    workbook.attributes.inAppPurchaseType = "CONSUMABLE";
+    from = log.length;
+    r = await run("asc-products.mjs", ["--workbook", "--apply"]);
+    expect(r.status === 1 && /expected a personal NON_CONSUMABLE/.test(r.stderr) && !log.slice(from).some((l) => /^(POST|PATCH|DELETE) /.test(l)), "existing consumable conflict fails before writing");
+    workbook.attributes.inAppPurchaseType = "NON_CONSUMABLE";
+    workbook.approved = true;
+    from = log.length;
+    r = await run("asc-products.mjs", ["--workbook", "--apply"]);
+    expect(r.status === 1 && /state APPROVED/.test(r.stderr) && !log.slice(from).some((l) => /^(POST|PATCH|DELETE) /.test(l)), "refuses to update approved workbook");
+    from = log.length;
+    r = await run("asc-products.mjs", ["--apply"]);
+    expect(r.status === 0 && !log.slice(from).some((l) => l.includes(`/inAppPurchases/${workbook.id}`)), "default apply still ignores an existing workbook");
+}
 
 // 3. listing: apply, then a no-op
 from = log.length;

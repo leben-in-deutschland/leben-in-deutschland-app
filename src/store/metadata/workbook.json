@@ -1,0 +1,30 @@
+{
+  "$comment": "ADR-056. Shared personal workbook only; not a tip. See src/store/README.md before staging with --workbook. Play buy purchases are acknowledged, never consumed. The store price shown to the learner is authoritative.",
+  "defaultRegion": "DE",
+  "defaultCurrency": "EUR",
+  "defaultVatRate": 0.19,
+  "purchaseOptionId": "buy",
+  "appStore": {
+    "baseTerritory": "DEU",
+    "reviewNote": "Optional non-consumable for personal use. Finish a mock exam and open Deutsch für den Test to preview the workbook, buy it once or restore an existing purchase. After verification and download it works offline: seven days of practice, two mock tests, a learning journal and a PDF. No study account or subscription. All official questions remain free."
+  },
+  "products": [
+    {
+      "productId": "workbook_v1",
+      "inAppPurchaseType": "NON_CONSUMABLE",
+      "price": "4.99",
+      "listings": {
+        "de-DE": {
+          "title": "Deutsch für den Test",
+          "description": "Übungsheft für 7 Lerntage mit 2 Probeprüfungen, Lerntagebuch und PDF. Einmal kaufen und offline üben. Nur für den persönlichen Gebrauch.",
+          "appStoreDescription": "7 Tage üben, 2 Tests, Lerntagebuch und PDF"
+        },
+        "en-US": {
+          "title": "Deutsch für den Test",
+          "description": "A German workbook with a 7-day plan, 2 mock tests, a journal and a PDF. Buy once and practice offline. For personal use only.",
+          "appStoreDescription": "7-day plan, 2 mock tests, journal and PDF"
+        }
+      }
+    }
+  ]
+}
