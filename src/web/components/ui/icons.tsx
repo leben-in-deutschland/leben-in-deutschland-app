@@ -366,12 +366,6 @@ export const UploadIcon = createIcon(<>
     <line x1="12" x2="12" y1="3" y2="15" />
 </>);
 
-export const TrashIcon = createIcon(<>
-    <path d="M3 6h18" />
-    <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
-    <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
-</>);
-
 export const RotateCcwIcon = createIcon(<>
     <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
     <path d="M3 3v5h5" />
@@ -397,24 +391,10 @@ export const SearchIcon = createIcon(<>
     <path d="m21 21-4.3-4.3" />
 </>);
 
-export const FilterIcon = createIcon(<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />);
-
 export const ExternalLinkIcon = createIcon(<>
     <path d="M15 3h6v6" />
     <path d="M10 14 21 3" />
     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-</>);
-
-export const EyeIcon = createIcon(<>
-    <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
-    <circle cx="12" cy="12" r="3" />
-</>);
-
-export const EyeOffIcon = createIcon(<>
-    <path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" />
-    <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" />
-    <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" />
-    <path d="m2 2 20 20" />
 </>);
 
 export const GridIcon = createIcon(<>
@@ -424,25 +404,10 @@ export const GridIcon = createIcon(<>
     <rect width="7" height="7" x="3" y="14" rx="1" />
 </>);
 
-export const ListIcon = createIcon(<>
-    <path d="M3 12h.01" />
-    <path d="M3 18h.01" />
-    <path d="M3 6h.01" />
-    <path d="M8 12h13" />
-    <path d="M8 18h13" />
-    <path d="M8 6h13" />
-</>);
-
 export const MenuIcon = createIcon(<>
     <line x1="4" x2="20" y1="12" y2="12" />
     <line x1="4" x2="20" y1="6" y2="6" />
     <line x1="4" x2="20" y1="18" y2="18" />
-</>);
-
-export const MoreIcon = createIcon(<>
-    <circle cx="12" cy="12" r="1" />
-    <circle cx="19" cy="12" r="1" />
-    <circle cx="5" cy="12" r="1" />
 </>);
 
 export const UserIcon = createIcon(<>

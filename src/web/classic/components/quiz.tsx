@@ -11,6 +11,15 @@ import { useRouter } from "next/navigation";
 import { navigateTo } from "@/utils/navigation";
 import { MockResult } from "./modals/mock-result";
 import { ClipboardCheckIcon } from "@/classic/icons/ClipboardCheckIcon";
+import { BreakableText } from "@/components/question/breakable-text";
+import {
+    changeQuestionState,
+    didMockTestPass,
+    generateRandomQuizQuestions,
+    handleNextLogic,
+    handleOptionSelectedLogic,
+    syncUserCorrectIncorrectWithMock,
+} from "@/classic/utils/quiz-logic";
 
 export const Quiz = ({ user, questions, translation }: { user: User, questions: Question[], translation: any }) => {
     const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
@@ -72,23 +81,7 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
         }
 
         if (currentMockData) {
-            let index = currentMockData.questions.findIndex(x => x?.num === currentQuizQuestion?.num);
-            if (index > -1) {
-                let temp = currentMockData.questions[index];
-                temp.answeredCorrectly = currentQuizQuestion.solution === option;
-                temp.answerSelected = option;
-                temp.num = currentQuizQuestion?.num;
-            }
-            else {
-                currentMockData.questions.push({
-                    answeredCorrectly: currentQuizQuestion.solution === option,
-                    answerSelected: option,
-                    num: currentQuizQuestion?.num,
-                    skipped: false,
-                    flagged: false
-                });
-            }
-            setCurrentMockData(currentMockData);
+            setCurrentMockData(handleOptionSelectedLogic(currentMockData, currentQuizQuestion, option));
         }
         setOptionSelected(option);
     };
@@ -96,29 +89,10 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
     const handleNext = () => {
 
         if (currentMockData) {
-            let index = currentMockData.questions.findIndex(x => x?.num === currentQuizQuestion?.num);
-            if (index > -1) {
-                let temp = currentMockData.questions[index];
-                temp.answeredCorrectly = currentQuizQuestion.solution === optionSelected;
-                temp.answerSelected = optionSelected;
-                temp.skipped = optionSelected === "";
-                temp.flagged = flagPressed;
-            } else {
-                currentMockData.questions.push({
-                    answeredCorrectly: currentQuizQuestion.solution === optionSelected,
-                    answerSelected: optionSelected,
-                    num: currentQuizQuestion?.num,
-                    skipped: optionSelected === "",
-                    flagged: flagPressed
-                });
-            }
-            let indexCurrentQuestion = quizQuestions.findIndex((e) => e?.num === currentQuizQuestion?.num);
-            if (indexCurrentQuestion >= 0) {
-                if (indexCurrentQuestion != quizQuestions.length - 1) {
-                    let nextIndex = indexCurrentQuestion + 1;
-                    setCurrentQuizQuestion(quizQuestions[nextIndex]);
-                    setOptionSelected("");
-                }
+            const { nextIndex } = handleNextLogic(currentMockData, currentQuizQuestion, quizQuestions, optionSelected, flagPressed);
+            if (nextIndex > -1) {
+                setCurrentQuizQuestion(quizQuestions[nextIndex]);
+                setOptionSelected("");
             }
             setFlagPressed(false);
         }
@@ -126,31 +100,6 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
 
     const handleTimeComplete = () => {
         handleSubmit();
-    };
-
-    const syncUserCorrectIncorrectWithMock = (user: User, currentMockData: MockTestProgress) => {
-        if (user) {
-            if (currentMockData.questions && currentMockData.questions.length > 0) {
-                for (let question of currentMockData.questions) {
-                    let tempQuestionIndex = user.questionProgress.findIndex(x => x.num === question.num);
-                    if (tempQuestionIndex > -1) {
-                        if (question.answeredCorrectly !== null) {
-                            user.questionProgress[tempQuestionIndex].answeredCorrectly = question.answeredCorrectly;
-                        }
-                    }
-                    else {
-                        user.questionProgress.push({
-                            num: question.num,
-                            answeredCorrectly: question.answeredCorrectly,
-                            skipped: false,
-                            answerSelected: question.answerSelected,
-                            flagged: false
-                        });
-                    }
-                }
-            }
-        }
-        return user;
     };
 
     const handleSubmit = async () => {
@@ -171,37 +120,12 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
         navigateTo("/dashboard", router.push);
     };
 
-    const changeQuestionState = (userData: User) => {
-        const today = new Date().toDateString();
-        let dailyStats = userData.dailyProgress.find(
-            (dp) => new Date(dp.date).toDateString() === today
-        );
-        if (!dailyStats) {
-            dailyStats = { date: today, attempted: 0, correct: 0, incorrect: 0, skipped: 0, flagged: 0 };
-            userData.dailyProgress.push(dailyStats);
-        }
-        if (currentMockData?.questions) {
-            for (let question of currentMockData?.questions) {
-                dailyStats.attempted++;
-                if (question.answerSelected) {
-                    if (question.answeredCorrectly) {
-                        dailyStats.correct++;
-                    }
-                    else {
-                        dailyStats.incorrect++;
-                    }
-                }
-            }
-        }
-        return userData;
-    };
-
     const handleWarningSubmit = () => {
         if (currentMockData) {
-            currentMockData.passed = currentMockData.questions.filter(x => x.answeredCorrectly).length >= 17;
+            currentMockData.passed = didMockTestPass(currentMockData);
             currentMockData.timeTake = Math.floor((new Date().getTime() - startTime.getTime()) / 1000) + "";
             user.testProgress.push(currentMockData);
-            user = changeQuestionState(user);
+            user = changeQuestionState(user, currentMockData.questions);
             user = syncUserCorrectIncorrectWithMock(user, currentMockData);
             saveUserData(user);
             setResultOpen(true);
@@ -213,44 +137,13 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
             currentMockData.cancelled = true;
             currentMockData.timeTake = Math.floor((new Date().getTime() - startTime.getTime()) / 1000) + "";
             user.testProgress.push(currentMockData);
-            user = changeQuestionState(user);
+            user = changeQuestionState(user, currentMockData.questions);
             user = syncUserCorrectIncorrectWithMock(user, currentMockData);
             saveUserData(user);
             setResultOpen(true);
         }
     };
 
-    const isNumeric = (val: string): boolean => !isNaN(Number(val));
-    const checkIfQuestionAlreadyPresentInArray = (questions: Question[], current: Question) => {
-        return questions.findIndex(x => x?.num === current?.num) > -1;
-    };
-
-    const generateRandomQuizQuestions = (user: User, questions: Question[]) => {
-        let allNonStateQuestions = questions.filter(x => isNumeric(x?.num));
-        let allStateQuestions = questions.filter(x => x?.num.startsWith(user.state.stateCode));
-
-
-        let tempQuestions: Question[] = [];
-
-        for (let i = 0; i < 30;) {
-            const allNonStateQuestionsRandomIndex = Math.floor(Math.random() * allNonStateQuestions.length);
-            let currentRandom = allNonStateQuestions[allNonStateQuestionsRandomIndex];
-            if (!checkIfQuestionAlreadyPresentInArray(tempQuestions, currentRandom)) {
-                tempQuestions.push(currentRandom);
-                i++;
-            }
-        }
-
-        for (let i = 0; i < 3;) {
-            const allStateQuestionsRandomIndex = Math.floor(Math.random() * allStateQuestions.length);
-            let currentRandom = allStateQuestions[allStateQuestionsRandomIndex];
-            if (!checkIfQuestionAlreadyPresentInArray(tempQuestions, currentRandom)) {
-                tempQuestions.push(currentRandom);
-                i++
-            }
-        }
-        return tempQuestions;
-    };
     const onChangeFromProgressBar = (index: number) => {
         let temp = quizQuestions[index];
         if (currentMockData) {
@@ -285,7 +178,7 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
                                             <Chip size="sm" variant="flat" color="danger" className="font-bold">{quizQuestions.length}</Chip>
                                         </div>
                                     </div>
-                                    <p className="font-bold text-lg md:text-xl text-foreground leading-snug">{currentQuizQuestion.question}</p>
+                                    <p lang="de" className="min-w-0 break-words font-bold text-lg md:text-xl text-foreground leading-snug"><BreakableText text={currentQuizQuestion.question} /></p>
                                 </CardHeader>
                                 <CardBody className="justify-center pt-2">
                                     <div className="grid gap-4">
@@ -314,7 +207,7 @@ export const Quiz = ({ user, questions, translation }: { user: User, questions: 
                                                             >
                                                                 {option.toUpperCase()}
                                                             </Chip>
-                                                            <span className="text-foreground text-sm md:text-base">{currentQuizQuestion[option]}</span>
+                                                            <span lang="de" className="min-w-0 break-words text-foreground text-sm md:text-base"><BreakableText text={currentQuizQuestion[option]} /></span>
                                                         </div>
                                                     </CardBody>
                                                 </Card>
