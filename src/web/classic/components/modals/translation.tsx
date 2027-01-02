@@ -1,6 +1,7 @@
 import { Question, QuestionTranslation } from "@/types/question";
-import { Button, Modal, ModalBody, ModalContent, Image, ModalHeader, Select, SelectItem } from "@heroui/react";
+import { Modal, ModalBody, ModalContent, ModalHeader, Select, SelectItem } from "@heroui/react";
 import { useEffect, useState } from "react";
+import { TRANSLATION_LANGUAGES } from "@/components/practice/session-logic";
 import { loadQuestionTranslation } from "@/utils/question-loader";
 
 export const Translation = ({
@@ -10,52 +11,22 @@ export const Translation = ({
         handleClose: any,
         question: Question
     }) => {
-    const targetLanguages = [
-        {
-            langCode: 'en',
-            displayName: 'English',
-            img: "https://www.geonames.org/flags/x/gb.gif"
-        },
-        {
-            langCode: 'tr',
-            displayName: 'Türkçe',
-            img: "https://www.geonames.org/flags/x/tr.gif"
-        },
-        {
-            langCode: 'ru',
-            displayName: 'Русский',
-            img: "https://www.geonames.org/flags/x/ru.gif"
-        },
-        {
-            langCode: 'fr',
-            displayName: 'Français',
-            img: "https://www.geonames.org/flags/x/fr.gif"
-        },
-        {
-            langCode: 'ar',
-            displayName: 'العربية',
-            img: "https://www.flagsarenotlanguages.com/flags/arab_league.png"
-        },
-        {
-            langCode: 'uk',
-            displayName: 'Українська',
-            img: "https://www.geonames.org/flags/x/ua.gif",
-        },
-        {
-            langCode: 'hi',
-            displayName: 'हिन्दी',
-            img: "https://www.geonames.org/flags/x/in.gif",
-        }
-    ];
-
     const [currentLangTranslation, setCurrentLangTranslation] = useState<QuestionTranslation | null>(null);
     const [currentLanguage, setCurrentLanguage] = useState<string>("en");
     useEffect(() => {
+        let cancelled = false;
         (async () => {
             const translation = await loadQuestionTranslation(question.num, currentLanguage);
-            setCurrentLangTranslation(translation);
+            // A slower answer for a language picked earlier must not replace the current one.
+            if (!cancelled) {
+                setCurrentLangTranslation(translation);
+            }
         })();
+        return () => {
+            cancelled = true;
+        };
     }, [currentLanguage, question.num]);
+    const rtl = TRANSLATION_LANGUAGES.find((entry) => entry.code === currentLanguage)?.rtl ?? false;
     return (
         <Modal
             isOpen={isModelOpen}
@@ -66,21 +37,21 @@ export const Translation = ({
             <ModalContent>
                 <ModalHeader className="text-foreground">
                     <Select
-                        items={targetLanguages}
+                        items={TRANSLATION_LANGUAGES}
                         multiple={false}
                         selectedKeys={[currentLanguage]}
                         className="w-1/2"
                         onChange={(e) => setCurrentLanguage(e.target.value)}
                     >
-                        {(lang) => <SelectItem startContent={<Image src={lang.img} width={20} alt={lang.displayName} />} key={lang.langCode} className="text-foreground">{lang.displayName}</SelectItem>}
+                        {(lang) => <SelectItem key={lang.code} textValue={lang.label} className="text-foreground"><span lang={lang.code}>{lang.label}</span></SelectItem>}
                     </Select>
                 </ModalHeader>
-                <ModalBody>
-                    <p className="text-foreground"><span className="font-bold">{question?.num}.</span>  {currentLangTranslation?.question}</p>
-                    <p className="text-foreground"><span className="font-bold">A.</span>  {currentLangTranslation?.a}</p>
-                    <p className="text-foreground"><span className="font-bold">B.</span>  {currentLangTranslation?.b}</p>
-                    <p className="text-foreground"><span className="font-bold">C.</span>  {currentLangTranslation?.c}</p>
-                    <p className="text-foreground"><span className="font-bold">D.</span>  {currentLangTranslation?.d}</p>
+                <ModalBody lang={currentLanguage} dir={rtl ? "rtl" : "ltr"}>
+                    <p className="text-foreground"><span dir="ltr" className="font-bold">{question?.num}.</span>  {currentLangTranslation?.question}</p>
+                    <p className="text-foreground"><span dir="ltr" className="font-bold">A.</span>  {currentLangTranslation?.a}</p>
+                    <p className="text-foreground"><span dir="ltr" className="font-bold">B.</span>  {currentLangTranslation?.b}</p>
+                    <p className="text-foreground"><span dir="ltr" className="font-bold">C.</span>  {currentLangTranslation?.c}</p>
+                    <p className="text-foreground"><span dir="ltr" className="font-bold">D.</span>  {currentLangTranslation?.d}</p>
                 </ModalBody>
             </ModalContent>
 
