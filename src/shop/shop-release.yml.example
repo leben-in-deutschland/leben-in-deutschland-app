@@ -1,0 +1,181 @@
+# Inert here. See DEPLOY.md before installing through an owner-reviewed PR.
+name: Shop release
+
+'on':
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Publish and replace the existing shop image after approval
+        type: boolean
+        default: false
+        required: true
+
+permissions: {}
+concurrency:
+  group: shop-release
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - run: node --test src/shop/*.test.mjs
+      - name: Build once and start a fresh, isolated container
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker build --platform linux/amd64 --provenance=false --load -t shop:checked \
+            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" src/shop
+          id=$(docker run --detach --read-only --network none shop:checked)
+          trap 'docker rm -f "$id" >/dev/null' EXIT
+          docker exec "$id" node -e '
+            const base = "http://127.0.0.1:8080";
+            if (process.env.SHOP_MODE || process.env.SHOP_LIVE_CHECKOUT) throw Error("Unexpected shop settings");
+            (async () => {
+              for (let i = 0; i < 20; i++) {
+                const r = await fetch(base + "/health", {signal: AbortSignal.timeout(2000)}).catch(() => null);
+                if (r?.status === 200 && (await r.json()).ok === true) {
+                  const start = await fetch(base + "/api/material/start", {method: "POST", signal: AbortSignal.timeout(2000)});
+                  if (start.status !== 403) throw Error("Expected checkout off");
+                  return;
+                }
+                await new Promise(resolve => setTimeout(resolve, 500));
+              }
+              throw Error("Shop did not start");
+            })();'
+      - name: Save only the tested image
+        if: inputs.release
+        id: image
+        run: |
+          docker save -o shop.tar shop:checked
+          echo "checksum=$(sha256sum shop.tar | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: inputs.release
+        with:
+          name: shop-${{ github.run_id }}-${{ github.run_attempt }}
+          path: shop.tar
+          if-no-files-found: error
+          retention-days: 1
+    outputs:
+      checksum: ${{ steps.image.outputs.checksum }}
+
+  release:
+    needs: check
+    if: inputs.release && github.ref == 'refs/heads/main'
+    environment: shop-release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      packages: write
+      id-token: write
+    env:
+      AZURE_CORE_OUTPUT: none
+      AZURE_EXTENSION_USE_DYNAMIC_INSTALL: 'no'
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: shop-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify the handoff without rebuilding
+        env:
+          CHECKSUM: ${{ needs.check.outputs.checksum }}
+        run: |
+          echo "$CHECKSUM  shop.tar" | sha256sum --check --strict
+          docker load -i shop.tar
+      - uses: azure/login@a457da9ea143d694b1b9c7c869ebb04ebe844ef5 # v2, OIDC
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - name: Require a healthy rollback target, publish and verify the new revision
+        shell: bash
+        env:
+          APP: ${{ secrets.SHOP_CONTAINER_APP }}
+          GROUP: ${{ secrets.SHOP_RESOURCE_GROUP }}
+          GHCR_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          : "${APP:?Missing app}" "${GROUP:?Missing resource group}"
+          repo="ghcr.io/$(tr '[:upper:]' '[:lower:]' <<< "$GITHUB_REPOSITORY")-shop"
+          run="${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          target=(--resource-group "$GROUP" --name "$APP")
+
+          # Never dump Azure configuration, provider errors or a response body into public logs.
+          state() {
+            timeout 30 az containerapp show "${target[@]}" -o json 2>/dev/null | jq -ce '
+              .properties | select(.configuration.activeRevisionsMode == "Single" and
+                .configuration.ingress.external and .configuration.ingress.allowInsecure != true and
+                .configuration.ingress.targetPort == 8080 and
+                .template.scale.minReplicas == 1 and .template.scale.maxReplicas == 1 and
+                (.template.containers | length) == 1 and
+                all(.template.containers[0].env[]?; .name != "SHOP_LIVE_CHECKOUT")) |
+              {host:.configuration.ingress.fqdn, image:.template.containers[0].image,
+               latest:.latestRevisionName, ready:.latestReadyRevisionName, suffix:.template.revisionSuffix}'
+          }
+          healthy() {
+            local image=$1 revision=$2 current code
+            current=$(state) || return 1
+            jq -e --arg image "$image" --arg rev "$revision" --arg host "$host" \
+              '.image == $image and .latest == $rev and .ready == $rev and .host == $host' \
+              <<< "$current" >/dev/null || return 1
+            timeout 30 az containerapp revision show "${target[@]}" --revision "$revision" -o json 2>/dev/null |
+              jq -e --arg image "$image" '.properties | .active and .healthState == "Healthy" and
+                .template.containers[0].image == $image' >/dev/null || return 1
+            code=$(curl -fs --max-time 10 -H 'Cache-Control: no-cache, no-store' \
+              -o health.json -w '%{http_code}' "https://$host/health") || return 1
+            [[ $code == 200 ]] && jq -e '. == {ok:true}' health.json >/dev/null 2>&1
+          }
+          replace_image() {
+            local image=$1 suffix=$2 deadline
+            timeout 60 az containerapp update "${target[@]}" --image "$image" \
+              --revision-suffix "$suffix" --no-wait -o none 2>/dev/null || return 1
+            deadline=$((SECONDS + 240))
+            while (( SECONDS < deadline )); do
+              if healthy "$image" "$APP--$suffix"; then return 0; fi
+              sleep 5
+            done
+            return 1
+          }
+
+          baseline=$(state) || { echo '::error::Check app configuration and checkout lock.'; exit 1; }
+          host=$(jq -er .host <<< "$baseline")
+          old=$(jq -er .image <<< "$baseline")
+          revision=$(jq -er .ready <<< "$baseline")
+          [[ $host =~ ^[a-z0-9.-]+\.azurecontainerapps\.io$ ]]
+          [[ $old == "$repo@"* && ${old#*@} =~ ^sha256:[a-f0-9]{64}$ ]]
+          healthy "$old" "$revision" || { echo '::error::No healthy rollback target.'; exit 1; }
+
+          tag="$repo:$GITHUB_SHA-$run"
+          docker tag shop:checked "$tag"
+          echo "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          trap 'docker logout ghcr.io >/dev/null' EXIT
+          digest=$(timeout 300 docker push "$tag" | awk '$2 == "digest:" {print $3}')
+          [[ $digest =~ ^sha256:[a-f0-9]{64}$ ]]
+          [[ $(state) == "$baseline" ]] || { echo '::error::Target changed; stopping.'; exit 1; }
+          if replace_image "$repo@$digest" "s$run"; then
+            echo 'New revision and live health verified.'
+            exit 0
+          fi
+
+          echo '::error::Release failed. Checking rollback.'
+          current=$(state) || { echo '::error::Unknown app state; manual recovery required.'; exit 1; }
+          if healthy "$old" "$revision"; then
+            echo 'Previous revision still healthy. Confirm no delayed update in Azure.'
+          elif jq -e --arg image "$repo@$digest" --arg suffix "s$run" \
+               '.image == $image and .suffix == $suffix' <<< "$current" >/dev/null &&
+               replace_image "$old" "r$run"; then
+            echo 'Previous digest restored and live health verified.'
+          else
+            echo '::error::Rollback not verified; manual recovery required.'
+          fi
+          exit 1
